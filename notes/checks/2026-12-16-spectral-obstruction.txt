@@ -1,0 +1,2 @@
+q=4 lines=256 ordered_cycles=27648 true_pair=0.421875 proxy_pair=0 proxy_residual=-0.3164062 second_abs=0.5 fourier_m3=1.17188
+q=5 lines=625 ordered_cycles=200000 true_pair=0.512 proxy_pair=0 proxy_residual=-0.4096 second_abs=0.4 fourier_m3=1.312

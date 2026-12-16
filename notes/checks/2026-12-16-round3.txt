@@ -1,0 +1,31 @@
+=== verify_direction_round3 ===
+q=3: 29 transfer ratios and 3 direction moment tests passed
+q=4: 50 transfer ratios and 3 direction moment tests passed
+q=5: 75 transfer ratios and 3 direction moment tests passed
+q=7: 114 transfer ratios and 3 direction moment tests passed
+q=8: 148 transfer ratios and 3 direction moment tests passed
+q=9: 140 transfer ratios and 3 direction moment tests passed
+=== verify_a2_round3 ===
+q=8 checked 3648 crosses, 63 fourth traces, 21 linear blocks
+q=16 checked 27136 crosses, 135 fourth traces, 45 linear blocks
+q=8 checked quadratic labels and reflected steps for all 8 offsets
+q=16 checked quadratic labels and reflected steps for all 16 offsets
+=== verify_pair_barrier ===
+q=4: 80 lines, no two-row C4, 6 four-row witness choices checked
+q=8: 1152 lines, no two-row C4, 42 four-row witness choices checked
+q=16: 17408 lines, no two-row C4, 210 four-row witness choices checked
+=== verify_cone_quadratic ===
+q=3: 972 actual intersections, 0 four-row squares, 237 greedy lines
+q=4: 6144 actual intersections, 384 four-row squares, 526 greedy lines
+q=5: 25000 actual intersections, 1000 four-row squares, 756 greedy lines
+q=7: 201684 actual intersections, 4116 four-row squares, 1015 greedy lines
+q=8: 458752 actual intersections, 7168 four-row squares, 1099 greedy lines
+q=9: 944784 actual intersections, 11664 four-row squares, 1135 greedy lines
+=== verify_conlon_B_v2 ===
+[OK] Sec 6 3D bilinear model F_3^3 (lam=2): 2*3^2 lines, C4-free, 6 unique skew endpoints/line
+[OK] Sec 6 3D bilinear model F_5^3 (lam=2): 2*5^2 lines, C4-free, 20 unique skew endpoints/line
+[OK] Sec 6 3D bilinear model F_7^3 (lam=2): 2*7^2 lines, C4-free, 42 unique skew endpoints/line
+[OK] F_2^4 B_v2 checks: u=30, I=88, P=24, walk_taxonomy={'backtrack': 176, 'same_vertex': 378, 'skew_extra_transversal': 132, 'coplanar_triangle': 36, 'skew_unique': 294, 'coplanar_parallel': 40}
+[OK] F_3^4 B_v2 checks: u=86, I=316, P=93, walk_taxonomy={'backtrack': 632, 'same_vertex': 1140, 'skew_unique': 2108, 'skew_extra_transversal': 660, 'coplanar_triangle': 210, 'coplanar_parallel': 54}
+[OK] F_3^4 B_v2 checks: u=88, I=338, P=107, walk_taxonomy={'backtrack': 676, 'same_vertex': 1284, 'skew_unique': 2338, 'skew_extra_transversal': 710, 'coplanar_triangle': 228, 'coplanar_parallel': 88}
+ALL ROUTE B v2 CHECKS PASSED!

@@ -1,0 +1,5 @@
+q=4: nonsymmetric matrices=1920, distinct cycle sets=0, nonempty hosts=0/10, masks=300
+q=5: nonsymmetric matrices=5000, distinct cycle sets=17, nonempty hosts=10/10, masks=300
+q=7: nonsymmetric matrices=20580, distinct cycle sets=442, nonempty hosts=10/10, masks=300
+q=8: nonsymmetric matrices=35840, distinct cycle sets=906, nonempty hosts=10/10, masks=300
+q=9: nonsymmetric matrices=58320, distinct cycle sets=1860, nonempty hosts=10/10, masks=300

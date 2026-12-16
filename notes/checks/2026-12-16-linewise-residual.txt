@@ -1,0 +1,4 @@
+q=4 cap=4 lines=63 subsets=693 paths=2270 active_eigenvalues=11 masked_pair=-0.0362247
+q=4 cap=8 lines=63 subsets=693 paths=6654 active_eigenvalues=3 masked_pair=-0.0394855
+q=5 cap=5 lines=72 subsets=1872 paths=2212 active_eigenvalues=28 masked_pair=-0.0218361
+q=5 cap=8 lines=72 subsets=1872 paths=8374 active_eigenvalues=7 masked_pair=-0.013329

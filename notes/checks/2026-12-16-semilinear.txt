@@ -1,0 +1,20 @@
+GF( 3) affine pairs=6 commutators=36 ratios=3 grid flags=108 quotient checks=800 hermitian levels=None
+GF( 4) affine pairs=12 commutators=144 ratios=4 grid flags=576 quotient checks=800 hermitian levels=2
+GF( 5) affine pairs=20 commutators=400 ratios=5 grid flags=2000 quotient checks=800 hermitian levels=None
+GF( 7) affine pairs=42 commutators=1764 ratios=7 grid flags=12348 quotient checks=800 hermitian levels=None
+GF( 8) affine pairs=56 commutators=3136 ratios=8 grid flags=25088 quotient checks=800 hermitian levels=None
+GF( 9) affine pairs=72 commutators=5184 ratios=9 grid flags=46656 quotient checks=800 hermitian levels=3
+GF(11) affine pairs=110 commutators=12100 ratios=11 grid flags=133100 quotient checks=800 hermitian levels=None
+GF(13) affine pairs=156 commutators=24336 ratios=13 grid flags=316368 quotient checks=800 hermitian levels=None
+GF(16) affine pairs=240 commutators=57600 ratios=16 grid flags=921600 quotient checks=800 hermitian levels=4
+GF(4) exponent=2 fixed=2 pairs=120 good step pairs=6 degenerate=3 max differential=2
+GF(8) exponent=2 fixed=2 pairs=2016 good step pairs=42 degenerate=7 max differential=2
+GF(8) exponent=4 fixed=2 pairs=2016 good step pairs=42 degenerate=7 max differential=2
+GF(9) exponent=3 fixed=3 pairs=3240 good step pairs=48 degenerate=16 max differential=3
+GF(16) exponent=2 fixed=2 pairs=32640 good step pairs=210 degenerate=15 max differential=2
+GF(16) exponent=4 fixed=4 pairs=32640 good step pairs=180 degenerate=45 max differential=4
+GF(16) exponent=8 fixed=2 pairs=32640 good step pairs=210 degenerate=15 max differential=2
+GF(131072) exponent=2 fixed=2 image=131072 max differential=2 sum of squares=262144
+GF(131072) exponent=16 fixed=2 image=131072 max differential=2 sum of squares=262144
+GF(131072) exponent=128 fixed=2 image=131072 max differential=2 sum of squares=262144
+GF(131072) exponent=256 fixed=2 image=131072 max differential=2 sum of squares=262144

@@ -1,0 +1,9 @@
+q=3: reflection compositions=27, true cycles=36, variance tests=48
+q=4: reflection compositions=96, true cycles=144, variance tests=48
+q=5: reflection compositions=200, true cycles=320, variance tests=48
+q=7: reflection compositions=294, true cycles=504, variance tests=48
+q=8: reflection compositions=384, true cycles=672, variance tests=48
+q=9: reflection compositions=1215, true cycles=2160, variance tests=48
+q=11: reflection compositions=2541, true cycles=4620, variance tests=48
+q=13: reflection compositions=4563, true cycles=8424, variance tests=48
+q=16: reflection compositions=7680, true cycles=14400, variance tests=48

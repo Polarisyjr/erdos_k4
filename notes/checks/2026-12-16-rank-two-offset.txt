@@ -1,0 +1,12 @@
+GF( 3) pairs meeting=    6 commuting cycles=  0 energy=  6 bad W=13,22 W containing L=4
+GF( 4) pairs meeting=   24 commuting cycles=  0 energy= 21 bad W=21,37 W containing L=5
+GF( 5) pairs meeting=   60 commuting cycles=  8 energy= 36 bad W=31,56 W containing L=6
+GF( 7) pairs meeting=  210 commuting cycles= 32 energy= 90 bad W=57,106 W containing L=8
+GF( 8) pairs meeting=  336 commuting cycles= 48 energy=133 bad W=73,137 W containing L=9
+GF( 9) pairs meeting=  504 commuting cycles= 72 energy=168 bad W=91,172 W containing L=10
+GF(11) pairs meeting=  990 commuting cycles=128 energy=270 bad W=133,254 W containing L=12
+GF(13) pairs meeting= 1716 commuting cycles=200 energy=396 bad W=183,352 W containing L=14
+GF(16) pairs meeting= 3360 commuting cycles=336 energy=645 bad W=273,529 W containing L=17
+q 3 directions 40 secants 130 sets 7 ok
+q 4 directions 85 secants 357 sets 7 ok
+q 5 directions 156 secants 806 sets 7 ok

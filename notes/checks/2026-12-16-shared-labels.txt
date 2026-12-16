@@ -1,0 +1,4 @@
+q=2: lines=23, slices=30, active witness rows=27, ||B||^2=1.43226 <= lambda_max(W)=2.24227; bad centering rejected; downweighted=3, matrix variance OK
+q=3: lines=64, slices=120, active witness rows=112, ||B||^2=1.33904 <= lambda_max(W)=2.31793; bad centering rejected; downweighted=3, matrix variance OK
+q=5: lines=64, slices=780, active witness rows=61, ||B||^2=0.52977 <= lambda_max(W)=0.53182; bad centering rejected; downweighted=3, matrix variance OK
+q=7: lines=64, slices=2800, active witness rows=28, ||B||^2=0.35388 <= lambda_max(W)=0.35390; bad centering rejected; downweighted=3, matrix variance OK

@@ -1,0 +1,6 @@
+q=4: regular=33, concurrent=24, coefficient cancellations=38, diagonal bijections=25
+q=5: regular=74, concurrent=46, coefficient cancellations=55, diagonal bijections=56
+q=7: regular=167, concurrent=78, coefficient cancellations=56, diagonal bijections=143
+q=8: regular=211, concurrent=120, coefficient cancellations=59, diagonal bijections=222
+q=9: regular=243, concurrent=123, coefficient cancellations=62, diagonal bijections=255
+q=11: regular=303, concurrent=137, coefficient cancellations=55, diagonal bijections=339

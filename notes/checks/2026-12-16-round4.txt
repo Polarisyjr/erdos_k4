@@ -1,0 +1,55 @@
+python3 experiments/verify_cone_quartic.py
+q= 4  group and line checks=1838, intersections=363, origin frequencies=32, Fourier expansions=80
+q= 8  group and line checks=2109, intersections=209, origin frequencies=64, Fourier expansions=80
+q=16  group and line checks=2250, intersections=125, origin frequencies=128, Fourier expansions=80
+python3 experiments/verify_cone_quadratic.py
+q=3: 972 actual intersections, 0 four-row squares, 237 greedy lines
+q=4: 6144 actual intersections, 384 four-row squares, 526 greedy lines
+q=5: 25000 actual intersections, 1000 four-row squares, 756 greedy lines
+q=7: 201684 actual intersections, 4116 four-row squares, 1015 greedy lines
+q=8: 458752 actual intersections, 7168 four-row squares, 1099 greedy lines
+q=9: 944784 actual intersections, 11664 four-row squares, 1135 greedy lines
+python3 experiments/verify_a2_round3.py
+q=8 checked 3648 crosses, 63 fourth traces, 21 linear blocks
+q=16 checked 27136 crosses, 135 fourth traces, 45 linear blocks
+q=8 checked quadratic labels and reflected steps for all 8 offsets
+q=16 checked quadratic labels and reflected steps for all 16 offsets
+python3 experiments/verify_direction_round3.py
+q=3: 29 transfer ratios and 3 direction moment tests passed
+q=4: 50 transfer ratios and 3 direction moment tests passed
+q=5: 75 transfer ratios and 3 direction moment tests passed
+q=7: 114 transfer ratios and 3 direction moment tests passed
+q=8: 148 transfer ratios and 3 direction moment tests passed
+q=9: 140 transfer ratios and 3 direction moment tests passed
+python3 experiments/verify_path_bounds.py
+F_2^2: 54 C4-free families, 649 point subsets on supports
+F_3^2: 704 C4-free families, 152097 point subsets on supports
+F_2^3: four greedy samples passed
+F_3^3: four greedy samples passed
+F_5^3: four greedy samples passed
+F_3^4: four greedy samples passed
+F_11^3: IV.3(2) fails, ordered paths 38510 > 24645
+python3 experiments/verify_sparse_spreads.py
+q params[0] params[1] I W_unique
+4 1 2 18 54
+5 2 1 36 148
+7 3 2 94 556
+8 3 4 140 980
+11 2 3 362 3668
+13 2 3 588 7088
+16 1 8 1080 16200
+17 3 3 1296 20800
+19 2 1 1800 32480
+23 5 2 3166 69724
+29 2 1 6300 176592
+31 3 2 7682 230752
+32 2 4 8432 261392
+37 2 3 12996 468188
+41 3 2 17640 705992
+43 2 1 20326 854048
+python3 experiments/verify_symplectic_round4.py
+q=4: 1200 layer checks, 325 closures, 20 collision bijections
+q=5: 1500 layer checks, 335 closures, 20 collision bijections
+q=7: 2100 layer checks, 330 closures, 20 collision bijections
+q=8: 2400 layer checks, 365 closures, 20 collision bijections
+q=9: 2700 layer checks, 337 closures, 20 collision bijections

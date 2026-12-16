@@ -1,0 +1,4 @@
+q=2 lines=23 skew_pairs=348 charts=15 skew_energy_sum=5728 cases={'same': 3408, 'parallel': 1344, 'crossing': 976} parallel_pairs=48
+q=3 lines=27 skew_pairs=558 charts=40 skew_energy_sum=15876 cases={'same': 12180, 'crossing': 1392, 'parallel': 2304} parallel_pairs=50
+q=4 lines=31 skew_pairs=762 charts=85 skew_energy_sum=115448 cases={'same': 90944, 'crossing': 1288, 'parallel': 23216} parallel_pairs=62
+q=5 lines=35 skew_pairs=972 charts=156 skew_energy_sum=151728 cases={'same': 126840, 'crossing': 768, 'parallel': 24120} parallel_pairs=84

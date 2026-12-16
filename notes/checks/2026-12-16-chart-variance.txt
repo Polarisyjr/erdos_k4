@@ -1,0 +1,3 @@
+q=2, lines=19, charts with direction=105, rank counts=[260, 536, 416]
+q=3, lines=31, charts with direction=520, rank counts=[420, 1200, 1492]
+q=4, lines=30, charts with direction=1701, rank counts=[744, 704, 640]

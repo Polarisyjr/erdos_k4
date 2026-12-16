@@ -1,0 +1,2 @@
+q=4 lines=63 parallel=82 dual_squares=3700 q_sum_variance=3887 blocks=420 max_error=1.73e-18
+q=5 lines=72 parallel=40 dual_squares=784 q_sum_variance=8888 blocks=930 max_error=8.24e-18

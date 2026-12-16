@@ -1,0 +1,6 @@
+GF(3) maximize=imbalance lines=43 directions=40 starts=69 unique=696 ambiguous=24 red-blue=162 adaptive projected matches=0 exact=0
+GF(3) maximize=overlap lines=43 directions=40 starts=69 unique=696 ambiguous=24 red-blue=162 adaptive projected matches=22 exact=0
+GF(4) maximize=imbalance lines=51 directions=85 starts=143 unique=1422 ambiguous=0 red-blue=369 adaptive projected matches=0 exact=0
+GF(4) maximize=overlap lines=51 directions=85 starts=143 unique=1422 ambiguous=0 red-blue=369 adaptive projected matches=17 exact=0
+GF(5) maximize=imbalance lines=53 directions=156 starts=167 unique=1760 ambiguous=0 red-blue=432 adaptive projected matches=0 exact=0
+GF(5) maximize=overlap lines=53 directions=156 starts=167 unique=1760 ambiguous=0 red-blue=432 adaptive projected matches=9 exact=0

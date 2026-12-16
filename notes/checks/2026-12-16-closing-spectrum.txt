@@ -1,0 +1,2 @@
+q=4 lines=20 paths=92 degenerate=12 closing_lines=40 frequencies=4096 factorization_checks=23 pairing_error=2.3e-16 max_nonzero=0.6
+q=5 lines=20 paths=276 degenerate=0 closing_lines=134 frequencies=15625 factorization_checks=23 pairing_error=1.2e-15 max_nonzero=0.39217

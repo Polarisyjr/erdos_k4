@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Compiled C/C++ binaries and objects
+*.o
+*.so
+*.out
+a.out
+experiments/probe_3d_dispersed
+experiments/search_c4free
+experiments/probe_channelB_cross_slice
+experiments/probe_m3_gb_core
+experiments/probe_redteam_algebraic_constructions
+
+# OS / Editor
+.DS_Store
+*.swp
+*~

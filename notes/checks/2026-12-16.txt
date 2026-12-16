@@ -1,0 +1,244 @@
+=== verify_b3_local.py ===
+q= 3  reach -> lines {0: 3, 2: 6}  total=12
+q= 4  reach -> lines {4: 12, 6: 4}  total=72
+q= 5  reach -> lines {8: 10, 10: 10, 12: 5}  total=240
+q= 7  reach -> lines {24: 21, 26: 21, 30: 7}  total=1260
+q= 8  reach -> lines {36: 56, 42: 8}  total=2352
+q= 9  reach -> lines {48: 36, 50: 36, 56: 9}  total=4032
+q=11  reach -> lines {80: 55, 82: 55, 90: 11}  total=9900
+q=13  reach -> lines {120: 78, 122: 78, 132: 13}  total=20592
+q=16  reach -> lines {196: 240, 210: 16}  total=50400
+
+=== verify_conlon_B_v1.py ===
+[OK] F_2^4 seed=7: M=26, I=77, T_cap=2, W=62, varD_ratio=0.338, varZ_ratio=0.154
+[OK] F_2^4 seed=7: M=26, I=77, T_cap=3, W=77, varD_ratio=0.369, varZ_ratio=0.158
+[OK] F_2^4 seed=7: M=26, I=77, T_cap=3, W=77, varD_ratio=0.369, varZ_ratio=0.158
+[OK] F_2^4 seed=42: M=30, I=86, T_cap=2, W=71, varD_ratio=0.266, varZ_ratio=0.053
+[OK] F_2^4 seed=42: M=30, I=86, T_cap=3, W=86, varD_ratio=0.240, varZ_ratio=0.068
+[OK] F_2^4 seed=42: M=30, I=86, T_cap=3, W=86, varD_ratio=0.240, varZ_ratio=0.068
+[OK] Sec 6 single-direction example F_2^4: M=8, Delta_D=4, unique_D_fiber_pairs=8
+[OK] F_3^4 seed=7: M=89, I=344, T_cap=2, W=314, varD_ratio=0.230, varZ_ratio=0.063
+[OK] F_3^4 seed=7: M=89, I=344, T_cap=3, W=344, varD_ratio=0.233, varZ_ratio=0.055
+[OK] F_3^4 seed=7: M=89, I=344, T_cap=4, W=344, varD_ratio=0.233, varZ_ratio=0.055
+[OK] F_3^4 seed=42: M=85, I=321, T_cap=2, W=291, varD_ratio=0.224, varZ_ratio=0.074
+[OK] F_3^4 seed=42: M=85, I=321, T_cap=3, W=321, varD_ratio=0.237, varZ_ratio=0.077
+[OK] F_3^4 seed=42: M=85, I=321, T_cap=4, W=321, varD_ratio=0.237, varZ_ratio=0.077
+[OK] Sec 6 single-direction example F_3^4: M=27, Delta_D=18, unique_D_fiber_pairs=108
+[OK] F_5^4 seed=7: M=160, I=418, T_cap=2, W=409, varD_ratio=0.267, varZ_ratio=0.055
+[OK] F_5^4 seed=7: M=160, I=418, T_cap=3, W=418, varD_ratio=0.257, varZ_ratio=0.055
+[OK] F_5^4 seed=7: M=160, I=418, T_cap=6, W=418, varD_ratio=0.257, varZ_ratio=0.055
+[OK] F_5^4 seed=42: M=160, I=424, T_cap=2, W=409, varD_ratio=0.264, varZ_ratio=0.059
+[OK] F_5^4 seed=42: M=160, I=424, T_cap=3, W=424, varD_ratio=0.265, varZ_ratio=0.057
+[OK] F_5^4 seed=42: M=160, I=424, T_cap=6, W=424, varD_ratio=0.265, varZ_ratio=0.057
+[OK] Sec 6 single-direction example F_5^4: M=125, Delta_D=100, unique_D_fiber_pairs=2000
+ALL ROUTE B v1 CHECKS PASSED!
+
+=== verify_conlon_B_v2.py ===
+[OK] Sec 6 3D bilinear model F_3^3 (lam=2): 2*3^2 lines, C4-free, 6 unique skew endpoints/line
+[OK] Sec 6 3D bilinear model F_5^3 (lam=2): 2*5^2 lines, C4-free, 20 unique skew endpoints/line
+[OK] Sec 6 3D bilinear model F_7^3 (lam=2): 2*7^2 lines, C4-free, 42 unique skew endpoints/line
+[OK] F_2^4 B_v2 checks: u=30, I=88, P=24, walk_taxonomy={'backtrack': 176, 'same_vertex': 378, 'skew_extra_transversal': 132, 'coplanar_triangle': 36, 'skew_unique': 294, 'coplanar_parallel': 40}
+[OK] F_3^4 B_v2 checks: u=86, I=316, P=93, walk_taxonomy={'backtrack': 632, 'same_vertex': 1140, 'skew_unique': 2108, 'skew_extra_transversal': 660, 'coplanar_triangle': 210, 'coplanar_parallel': 54}
+[OK] F_3^4 B_v2 checks: u=88, I=338, P=107, walk_taxonomy={'backtrack': 676, 'same_vertex': 1284, 'skew_unique': 2338, 'skew_extra_transversal': 710, 'coplanar_triangle': 228, 'coplanar_parallel': 88}
+ALL ROUTE B v2 CHECKS PASSED!
+
+=== verify_conlon_v1.py ===
+5 160 odd transfer OK
+7 1008 odd transfer OK
+11 8800 odd transfer OK
+13 18720 odd transfer OK
+17 60928 odd transfer OK
+19 98496 odd transfer OK
+4 36 even intersection OK
+8 392 even intersection OK
+16 3600 even intersection OK
+
+=== verify_conlon_v6.py ===
+[OK] Unitary Fourier identity for slice-transition matrix N_{u,v} verified on F_3^6
+[OK] Exact 6D Fourier formula for non-backtracking skew-corners P^{(lambda)} verified on F_3^6
+[OK] Monster A Full Latin Square (F_5, M=625): Lambda_distinct = 0, Tr_J4 identity exact (75000), Lambda_rep = 200000 (= p(p-1)*p^4*(p-1)^2 = 200000)
+
+=== verify_conlon_v7.py ===
+[OK] F_2: 102/102 alternating pencils -> common 3D isotropic U & linear K^6 chart verified!
+[OK] F_3: 102/102 alternating pencils -> common 3D isotropic U & linear K^6 chart verified!
+[OK] F_4: 102/102 alternating pencils -> common 3D isotropic U & linear K^6 chart verified!
+[OK] F_5: 102/102 alternating pencils -> common 3D isotropic U & linear K^6 chart verified!
+[OK] F_7: 102/102 alternating pencils -> common 3D isotropic U & linear K^6 chart verified!
+[OK] F_8: 102/102 alternating pencils -> common 3D isotropic U & linear K^6 chart verified!
+[OK] Nonlinear Plücker congruence in F_5^4: |C| = 625 (~5^4=625), distinct directions = 117/125 (~p^3!), genuinely non-linear in F_5^6!
+[OK] Theorem 2 bounded-bad-degree assertions (<=2 for v1, <=4 for v2) verified!
+
+=== verify_degree_free_quadratic_arbitrary_hosts.py ===
+[Theorem A.4] F_5 (p=5^r=1) PASSED: sum_V=226, verified_C4s=0, max||C_xi||=2.000<=6.472, max||T_xi||=3.236<=4.472
+[Theorem A.4] F_7 (p=7^r=1) PASSED: sum_V=1474, verified_C4s=32, max||C_xi||=3.604<=7.292, max||T_xi||=4.494<=5.292
+[Theorem A.4] F_11 (p=11^r=1) PASSED: sum_V=5076, verified_C4s=50, max||C_xi||=6.457<=8.633, max||T_xi||=5.717<=6.633
+[Theorem A.4] F_9 (p=3^r=2) PASSED: sum_V=5032, verified_C4s=50, max||C_xi||=6.000<=8.000, max||T_xi||=5.000<=6.000
+[Theorem A.5] F_8 (p=2^r=3) PASSED: sum_V=3592, verified_C4s=52, max||C_xi||=5.000<=6.657, max||T_xi||=5.000<=6.657
+[Theorem A.5] F_16 (p=2^r=4) PASSED: sum_V=120138, verified_C4s=60, max||C_xi||=9.000<=9.000, max||T_xi||=9.000<=9.000
+ALL DEGREE-FREE QUADRATIC-PARTNER ARBITRARY-FUNCTION TESTS PASSED (EXIT 0).
+
+=== verify_f3_theorem.py ===
+F_3^3 [greedy     ] | M=20, I= 46, B_sbad= 24 <=  169.4, |P2_good|=  68 <= C(M,2)= 190 | DISJOINT OK
+F_3^3 [star+greedy] | M=20, I= 99, B_sbad= 42 <=  248.5, |P2_good|=   0 <= C(M,2)= 190 | DISJOINT OK
+F_5^3 [greedy     ] | M=42, I=121, B_sbad= 72 <=  547.8, |P2_good|= 203 <= C(M,2)= 861 | DISJOINT OK
+F_5^3 [star+greedy] | M=49, I=555, B_sbad=180 <= 1173.2, |P2_good|=   0 <= C(M,2)=1176 | DISJOINT OK
+F_3^4 Sidon-v1 (A=[0, 1, 2]) | M=81 (ratio M/q^(7/2)=1.732) | C3=0, C4=0 OK
+F_5^4 Sidon-v1 (A=[0, 1, 2]) | M=375 (ratio M/q^(7/2)=1.342) | C3=0, C4=0 OK
+
+=== verify_nonlinear_b2_and_cubic_hosts.py ===
+[Theorem 1] GF(4) H_{m^2, b^2} subgroup & slice-injectivity OK: |E|=106 <= 147.38
+[Theorem 2] F_7 H_{m^2, b^2} V_kappa^* (N=168): M0 top2=[4.00, 4.00], max ||M_xi||_op=3.39 << p^(7/4)=30.12
+[Theorem 2] F_11 H_{m^2, b^2} V_kappa^* (N=880): M0 top2=[32.51, 13.78], max ||M_xi||_op=13.43 << p^(7/4)=66.44
+[Theorem 2] Universal quadratic secant law verified 100%!
+[Theorem 3] F_7 H_{m^3, b} elliptic equation & Hermitian v-slice cancellation OK!
+[Theorem 3] F_11 H_{m^3, b} elliptic equation & Hermitian v-slice cancellation OK!
+[Theorem 3] F_29 A_0^3 zero_frac=0.000042 (28/659344), median=15, top2=[24.13, 10.23]
+[Theorem 3] ALL-PRIME EXACT INTEGER CERTIFICATE VERIFIED: Res GCD = 2^70*3^5, Minor GCD = 2^577*3^405*5^8*7^3*11, and nullity == 1 at p=5,7,11,13!
+
+ALL REGION II NONLINEAR-INTERCEPT & CUBIC HOST PROOFS VERIFIED WITH ZERO GAPS!
+
+=== verify_path_bounds.py ===
+F_2^2: 54 C4-free families, 649 point subsets on supports
+F_3^2: 704 C4-free families, 152097 point subsets on supports
+F_2^3: four greedy samples passed
+F_3^3: four greedy samples passed
+F_5^3: four greedy samples passed
+F_3^4: four greedy samples passed
+F_11^3: IV.3(2) fails, ordered paths 38510 > 24645
+
+=== verify_region2_and_region4_advances.py ===
+[OK] Region II Theorems II.1, II.2, II.3 verified exhaustively on F_3^4!
+[OK] Region II Theorems II.1, II.2, II.3 verified exhaustively on F_5^4!
+[OK] Region IV Pairing-2 Fourier-Position Identity exact on F_3^6: val=2.041619e-03 (count=1085)
+[OK] Theorem IV.2 (Mean-Zero Radon-Slice & Boolean P^(lam)) verified on F_3^4 (|E|=80, err=1.39e-16)!
+[OK] Theorem IV.3 (Exact 3D Dual Identity & C4-free Bound) verified on F_5^3 (MH=41, IH=99, LHS=726)!
+ALL REGION II & REGION IV VERIFICATIONS PASSED!
+
+=== verify_route1_and_route2_advances.py ===
+[Route 1] T_q Klein factorization, Planar identity (LHS=178), & Klein-Cone Fourier identity (err=5.68e-14) OK!
+[Route 2 Theorem A.1] GF(16) random lookup-table g (168 C4 rectangles verified): max ||M_chi||_op = 31.64 <= 176.00 OK!
+[Route 2 Theorems A.2 & A.3] F_7 planar-collision transfers (8 verified) & F_5^4 unitary gain formula (2*I=1514, err=1.36e-12) OK!
+
+ALL ROUTE 1 AND ROUTE 2 VERIFICATIONS PASSED WITH ZERO GAPS!
+
+=== verify_route1_dispersed_and_4d_rescue.py ===
+=== [1] Verifying Theorem 1: M_2(F_p) Determinantal Law & Cubic Fourier Identity ===
+  p=5: M_H=20, I_H=43, T_H=7, W2_skew=212, CubicFourier LHS=1342 (err=5.00e-12), sign-fix caught 152 paths OK!
+  p=7: M_H=39, I_H=102, T_H=16, W2_skew=814, CubicFourier LHS=4996 (err=8.37e-11), sign-fix caught 594 paths OK!
+
+=== [2] Verifying Theorem 2: Planar Clique Trace Vanishing & Exact Tr(A_H^4) ===
+  [Greedy C4-free w/ triangles & d>=4] p=5: M=43, T_H=17, max_pt_deg=4, Tr(A^4)=2600 == exact formula OK!
+  [Twisted Cubic T_p] p=5: M=25, T_H=0, max_pt_deg=3, Tr(A^4)=700 == exact formula OK!
+  [Twisted Cubic T_p] p=7: M=49, T_H=0, max_pt_deg=3, Tr(A^4)=3234 == exact formula OK!
+  [Twisted Cubic T_p] p=11: M=121, T_H=0, max_pt_deg=3, Tr(A^4)=22990 == exact formula OK!
+
+=== [3] Verifying Half-Star + Half-Regular-Spread Counterexample (P_H=0, C4=0, W2_skew ~ 0.25 p^5) ===
+  p= 5: M= 24 (P_H=0, C4=0), W2_skew=     546 ( 0.87 p^4 = 0.175 p^5), W2_uniq=    92 (0.147 p^4)
+  p= 7: M= 48 (P_H=0, C4=0), W2_skew=    3432 ( 1.43 p^4 = 0.204 p^5), W2_uniq=   252 (0.105 p^4)
+  p=11: M=120 (P_H=0, C4=0), W2_skew=   33516 ( 2.29 p^4 = 0.208 p^5), W2_uniq=  1286 (0.088 p^4)
+  p=13: M=168 (P_H=0, C4=0), W2_skew=   79362 ( 2.78 p^4 = 0.214 p^5), W2_uniq=  2610 (0.091 p^4)
+  p=17: M=288 (P_H=0, C4=0), W2_skew=  318334 ( 3.81 p^4 = 0.224 p^5), W2_uniq=  8456 (0.101 p^4)
+  p=19: M=360 (P_H=0, C4=0), W2_skew=  565252 ( 4.34 p^4 = 0.228 p^5), W2_uniq= 13658 (0.105 p^4)
+
+=== [4] Verifying PGL_4(F_p) Exclusion of T_p, Hit1 over GF(5^2)=GF(25), & Random P_H=0 ===
+  [g(T_7)] M=35, max_par_class=2<=3, P_H=8<=3p^2, finite_C4=276 >= 150 (0.115 p^4) OK!
+  [g(T_11)] M=121, max_par_class=3<=3, P_H=50<=3p^2, finite_C4=6293 >= 1620 (0.430 p^4) OK!
+  [g(T_13)] M=143, max_par_class=3<=3, P_H=50<=3p^2, finite_C4=8430 >= 3630 (0.295 p^4) OK!
+  [Hit1 over GF(5^2)=GF(25)] M=625, P_H=0, max_pt_deg=2, I=7200 (0.461 q^3), C4=31125 (0.0797 q^4 >> 0!), W2_uniq=136250 (0.349 q^4) OK!
+  [Random P_H=0, p=19] M=361, max_pt_deg=7, C4=12396, W2_uniq=45402 (0.348 p^4 vs 1/e=0.368) OK!
+
+=== [5] Verifying Theorem 4: Degree-Free O(q^{8/5}) / O(q^{5/3}) Bound on L_{f,g}(Omega) ===
+  [GF(7) random lookup f, g] Verified 375 C4-rectangles (phi_f!=phi_g) & 66 concurrent rectangles (phi_f==phi_g) with 0 exceptions!
+  [GF(16) random lookup f, g] Verified 722 C4-rectangles (phi_f!=phi_g) & 62 concurrent rectangles (phi_f==phi_g) with 0 exceptions!
+  [L_{f,g} greedy d<=3] p= 7: M_H= 15 (0.67 p^(8/5), 0.31 p^2), I_H= 26, 2*Rect= 0 <= I_H OK!
+  [L_{f,g} greedy d<=3] p=11: M_H= 29 (0.63 p^(8/5), 0.24 p^2), I_H= 66, 2*Rect= 0 <= I_H OK!
+  [L_{f,g} greedy d<=3] p=13: M_H= 32 (0.53 p^(8/5), 0.19 p^2), I_H= 74, 2*Rect= 0 <= I_H OK!
+  [L_{f,g} greedy d<=3] p=17: M_H= 44 (0.47 p^(8/5), 0.15 p^2), I_H=106, 2*Rect= 0 <= I_H OK!
+  [L_{f,g} greedy d<=3] p=19: M_H= 50 (0.45 p^(8/5), 0.14 p^2), I_H=126, 2*Rect= 0 <= I_H OK!
+
+=== [6] Verifying Theorem 5: Baer Subplane PG(2, sqrt(q)) Barrier & Corradi Slice Cap ===
+  [GF(9) Baer PG(2,3)] |D_X|=13, max_line_cap=4 (sqrt(q)+1), MIN slice point-degree on 100% of pairs & planes = 4 == sqrt(q)+1 OK!
+  [GF(16) Baer PG(2,4)] |D_X|=21, max_line_cap=5 (sqrt(q)+1), MIN slice point-degree on 100% of pairs & planes = 5 == sqrt(q)+1 OK!
+
+ALL SUBAGENT ROUTE 1 VERIFICATIONS AND ADVERSARIAL PROBES PASSED WITH ZERO GAPS!
+
+=== verify_route2_arbitrary_fg_and_bivariate.py ===
+=== Test 1: Universal g-Independent Classification, E_+(Gamma_f) Identity & Half-Domain Barrier ===
+  F_7  m^2             : sum|C_k| = E_+ - (2q^2-q) =     0, |Family II| =   168
+  F_7  m^3             : sum|C_k| = E_+ - (2q^2-q) =    36, |Family II| =     0
+  F_11 m^2             : sum|C_k| = E_+ - (2q^2-q) =     0, |Family II| =   880
+  F_11 m^3             : sum|C_k| = E_+ - (2q^2-q) =   100, |Family II| =     0
+  F_16 m^2             : sum|C_k| = E_+ - (2q^2-q) =  3600, |Family II| =  3360
+  F_16 m^3             : sum|C_k| = E_+ - (2q^2-q) =   240, |Family II| =     0
+  F_16 m^4             : sum|C_k| = E_+ - (2q^2-q) =  3600, |Family II| =  3360
+  F_16 rand            : sum|C_k| = E_+ - (2q^2-q) =   384, |Family II| =   144
+  F_27 m^2             : sum|C_k| = E_+ - (2q^2-q) =     0, |Family II| = 16848
+  F_27 m^3             : sum|C_k| = E_+ - (2q^2-q) = 18252, |Family II| =     0
+  F_27 m^4             : sum|C_k| = E_+ - (2q^2-q) =     0, |Family II| =   624
+  F_27 rand            : sum|C_k| = E_+ - (2q^2-q) =   580, |Family II| =   600
+  F_27 m^10 (DO planar): sum|C_k| = E_+ - (2q^2-q) =     0, |Family II| =   624
+  Half-Domain Barrier F_ 7: |E_half| =  1029 (~0.5 p^4), Family I = 0, Family II = 0 [OK]
+  Half-Domain Barrier F_11: |E_half| =  6655 (~0.5 p^4), Family I = 0, Family II = 0 [OK]
+  Half-Domain Barrier F_13: |E_half| = 13182 (~0.5 p^4), Family I = 0, Family II = 0 [OK]
+  F_243 m^14 (Coulter-Matthews non-DO planar): sum|C_k| = 0, |Family II|_{S=0} = 58080 = (q-1)(q-3) [OK]
+
+=== Test 2: Level-Set 3D Hyperplane Direction Cap D <= q on H_{f(m), g(b)} ===
+  F_5: verified all level-set hyperplanes H_{y_g, e} have <= 5 3D directions regardless of |g^{-1}(y_g)| [OK]
+  F_7: verified all level-set hyperplanes H_{y_g, e} have <= 7 3D directions regardless of |g^{-1}(y_g)| [OK]
+
+=== Test 3: Theorem 2B.1 Bivariate H_{A_1(m)+g_1(b), A_2(m)+g_2(b)} Spectral Bound (All Char p >= 2) ===
+  F_16 (char 2, A1=m^4+m^2, A2=m^8)    : main_eig=(q-1)^2= 225, max ||M_chi||_op= 47.03 <= bound 656.00 [OK]
+  F_9  (char 3, A1=m^3, A2=0)          : main_eig=(q-1)^2=  64, max ||M_chi||_op= 23.04 <= bound 144.00 [OK]
+  F_27 (char 3, A1=m^3, A2=m^9)        : main_eig=(q-1)^2= 676, max ||M_chi||_op= 77.28 <= bound 1570.26 [OK]
+  F_25 (char 5, A1=m^5, A2=0)          : main_eig=(q-1)^2= 576, max ||M_chi||_op= 69.59 <= bound 900.00 [OK]
+
+=== Test 4: Proposition 2A.4 Exact F_{p^2} Subfield Spectral Barrier at Fiber Size s = p = sqrt(q) ===
+  F_ 9 (p=3): g(b)=b^3 bijection, |S|=3, L_max(S)=2 -> M_(0,xi_e) == M_(0,0) identically, ||M||_op = 16.0 = (q-1)(p-1) [OK]
+  F_25 (p=5): g(b)=b^5 bijection, |S|=5, L_max(S)=2 -> M_(0,xi_e) == M_(0,0) identically, ||M||_op = 96.0 = (q-1)(p-1) [OK]
+
+=== Test 5: Bivariate G_{b1,b2} Unitary Diagonalization & Single-Pair (1/36)p^4 Interval Barrier ===
+  F_5 arbitrary bivariate (F,G): all 125 singular values of B_{b1,b2} match direct sum of 25 (5x5) blocks B_{b1,b2}(xi) to 1e-12 [OK]
+  Single-Pair Interval Barrier F_13: |U1|=  338, |U2|=  169, induced edges =    338 (ratio e/p^4 = 0.0118), C_4 count = 0 [OK]
+  Single-Pair Interval Barrier F_17: |U1|=  578, |U2|=  578, induced edges =   1156 (ratio e/p^4 = 0.0138), C_4 count = 0 [OK]
+  Single-Pair Interval Barrier F_19: |U1|= 1083, |U2|=  722, induced edges =   2166 (ratio e/p^4 = 0.0166), C_4 count = 0 [OK]
+  Single-Pair Interval Barrier F_23: |U1|= 1587, |U2|= 1587, induced edges =   4761 (ratio e/p^4 = 0.0170), C_4 count = 0 [OK]
+
+ALL ROUTE 2 VERIFICATION TESTS PASSED SUCCESSFULLY!
+
+=== verify_twisted_cubic_and_pgl4_barriers.py ===
+[OK] T_3 in F_3^3: M=9, I=9, C3=0, C4=0, max_pt=3, m_Pi=2, skew_uniq=12, max_dirline=6
+[OK] T_5 in F_5^3: M=25, I=50, C3=0, C4=0, max_pt=3, m_Pi=2, skew_uniq=240, max_dirline=10
+[OK] T_7 in F_7^3: M=49, I=147, C3=0, C4=0, max_pt=3, m_Pi=2, skew_uniq=1260, max_dirline=14
+[OK] T_11 in F_11^3: M=121, I=605, C3=0, C4=0, max_pt=3, m_Pi=2, skew_uniq=9900, max_dirline=22
+[OK] T_13 in F_13^3: M=169, I=1014, C3=0, C4=0, max_pt=3, m_Pi=2, skew_uniq=20592, max_dirline=26
+[OK] T_9 in F_9^3 (prime power 3^2): M=81, C3=0, C4=0, max_pt=3, skew_uniq=4032
+[OK] PGL_4(F_5) transform of B_5: aff_lines=47/50, finite_C4_walks=781800 (~ 1250.88 p^4)
+[OK] PGL_4(F_7) transform of B_7: aff_lines=95/98, finite_C4_walks=19539240 (~ 8137.96 p^4)
+ALL TWISTED CUBIC & PGL4 BARRIER VERIFICATIONS PASSED!
+
+=== verify_quadratic_two_offsets.py ===
+q=4  pairs=768  edges=144  lifted cycles=288
+q=5  pairs=2500  edges=400  lifted cycles=800
+q=7  pairs=14406  edges=1764  lifted cycles=7056
+q=8  pairs=28672  edges=3136  lifted cycles=18816
+q=9  pairs=52488  edges=5184  lifted cycles=31104
+
+=== verify_b3_many_slices.py ===
+q=3  cone=9  split=12  grids=6  infinity planes=39  OK
+q=4  cone=16  split=24  grids=12  infinity planes=84  OK
+q=5  cone=25  split=40  grids=20  infinity planes=155  OK
+q=7  cone=49  split=84  grids=42  infinity planes=399  OK
+q=8  cone=64  split=112  grids=56  infinity planes=584  OK
+q=9  cone=81  split=144  grids=72  infinity planes=819  OK
+
+=== verify_tangent_dense.py ===
+q=3  split  bijections=4  equal planes=0  quadrangles=24
+q=3  cone  bijections=18  equal planes=0  quadrangles=162
+q=4  split  bijections=24  equal planes=0  quadrangles=288
+q=4  cone  bijections=24  equal planes=1  quadrangles=368
+q=5  split  bijections=24  equal planes=0  quadrangles=480
+q=5  cone  bijections=24  equal planes=0  quadrangles=575
+q=8  split  bijections=24  equal planes=0  quadrangles=1344
+q=8  cone  bijections=24  equal planes=1  quadrangles=1472
+q=9  split  bijections=24  equal planes=0  quadrangles=1728
+q=9  cone  bijections=24  equal planes=0  quadrangles=1818

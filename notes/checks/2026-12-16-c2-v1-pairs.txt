@@ -1,0 +1,7 @@
+q=2 H=1 C=1 ordered_cycles_at_unit_difference=0 good_triples=0/8 max_good_fiber=0
+q=4 H=1 C=1 ordered_cycles_at_unit_difference=12 good_triples=12/64 max_good_fiber=2
+q=4 H=0 C=2 ordered_cycles_at_unit_difference=12 good_triples=12/64 max_good_fiber=1
+q=8 H=1 C=2 ordered_cycles_at_unit_difference=252 good_triples=252/512 max_good_fiber=3
+q=16 H=1 C=1 ordered_cycles_at_unit_difference=2940 good_triples=2940/4096 max_good_fiber=4
+q=16 H=0 C=2 ordered_cycles_at_unit_difference=2940 good_triples=2940/4096 max_good_fiber=4
+q=32 H=1 C=1 ordered_cycles_at_unit_difference=27900 good_triples=27900/32768 max_good_fiber=4

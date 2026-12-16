@@ -1,0 +1,45 @@
+=== verify_sparse_spreads ===
+q params[0] params[1] I W_unique
+4 1 2 18 54
+5 2 1 36 148
+7 3 2 94 556
+8 3 4 140 980
+11 2 3 362 3668
+13 2 3 588 7088
+16 1 8 1080 16200
+17 3 3 1296 20800
+19 2 1 1800 32480
+23 5 2 3166 69724
+29 2 1 6300 176592
+31 3 2 7682 230752
+32 2 4 8432 261392
+37 2 3 12996 468188
+41 3 2 17640 705992
+43 2 1 20326 854048
+=== verify_cone_rows ===
+q=4: all row adjacency and square checks passed, max nonconstant eigenvalue=4
+q=8: all row adjacency and square checks passed, max nonconstant eigenvalue=4
+q=16: all row adjacency and square checks passed, max nonconstant eigenvalue=8
+=== verify_centers ===
+F_3^3: 200 assignments passed, 226 collisions
+F_5^3: 200 assignments passed, 322 collisions
+F_3^4: 200 assignments passed, 683 collisions
+=== verify_path_bounds ===
+F_2^2: 54 C4-free families, 649 point subsets on supports
+F_3^2: 704 C4-free families, 152097 point subsets on supports
+F_2^3: four greedy samples passed
+F_3^3: four greedy samples passed
+F_5^3: four greedy samples passed
+F_3^4: four greedy samples passed
+F_11^3: IV.3(2) fails, ordered paths 38510 > 24645
+=== verify_tangent_dense ===
+q=3  split  bijections=4  equal planes=0  quadrangles=24
+q=3  cone  bijections=18  equal planes=0  quadrangles=162
+q=4  split  bijections=24  equal planes=0  quadrangles=288
+q=4  cone  bijections=24  equal planes=1  quadrangles=368
+q=5  split  bijections=24  equal planes=0  quadrangles=480
+q=5  cone  bijections=24  equal planes=0  quadrangles=575
+q=8  split  bijections=24  equal planes=0  quadrangles=1344
+q=8  cone  bijections=24  equal planes=1  quadrangles=1472
+q=9  split  bijections=24  equal planes=0  quadrangles=1728
+q=9  cone  bijections=24  equal planes=0  quadrangles=1818

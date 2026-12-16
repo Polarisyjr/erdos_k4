@@ -1,0 +1,3 @@
+GF(3) lines=1210 common neighbors by third line={1: 864, 4: 264, 6: 16, 7: 64} restriction ranks checked=160
+GF(4) lines=5797 common neighbors by third line={1: 4800, 5: 820, 8: 25, 9: 150} restriction ranks checked=340
+GF(5) lines=20306 common neighbors by third line={1: 18000, 6: 1980, 10: 36, 11: 288} restriction ranks checked=624

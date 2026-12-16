@@ -1,0 +1,8 @@
+q=4: fixed point types=[0, 2], oriented edges=30, parallelograms at identity=0, character identities=4
+q=5: fixed point types=[0, 1, 2], oriented edges=128, parallelograms at identity=4, character identities=21
+q=7: fixed point types=[0, 1, 2], oriented edges=516, parallelograms at identity=28, character identities=60
+q=8: fixed point types=[0, 2], oriented edges=574, parallelograms at identity=32, character identities=60
+q=9: fixed point types=[0, 1, 2], oriented edges=1312, parallelograms at identity=76, character identities=133
+q=11: fixed point types=[0, 1, 2], oriented edges=2660, parallelograms at identity=148, character identities=216
+q=13: fixed point types=[0, 1, 2], oriented edges=4704, parallelograms at identity=244, character identities=330
+q=16: fixed point types=[0, 2], oriented edges=6270, parallelograms at identity=288, character identities=364

@@ -1,0 +1,4 @@
+q=4 lines=63 cap=4 kept=596 projection_err=0 mixed_pair=0.00454387 rank1_pair=0.000307217 signed_pair=-0.05257
+q=4 lines=63 cap=256 kept=1452 projection_err=0 mixed_pair=0.0137483 rank1_pair=0.000589237 signed_pair=-0.0676984
+q=5 lines=72 cap=5 kept=940 projection_err=7e-18 mixed_pair=0.000981468 rank1_pair=4.03325e-05 signed_pair=-0.0278571
+q=5 lines=72 cap=625 kept=3132 projection_err=7e-18 mixed_pair=0.00268162 rank1_pair=0.000113087 signed_pair=-0.02169

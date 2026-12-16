@@ -1,0 +1,2 @@
+q=4 matrices=65536 planes=357 parameters=5355 copies=12 full_err=0 threshold=3 split=149 tail_squares=832 m3=0.04089 G3_over_q10=0.06591
+q=5 matrices=390625 planes=806 parameters=19344 copies=20 full_err=5.96e-17 threshold=2 split=298 tail_squares=1502 m3=0.00888 G3_over_q10=0.01357
