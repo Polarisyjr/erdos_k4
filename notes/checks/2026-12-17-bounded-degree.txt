@@ -1,0 +1,24 @@
+Critical-value parity test, r <= 40, r < p <= 150: [(4, 11)]
+F11 quartic: specialization and odd discriminant multiplicity OK
+r=4..12: k=0, k=1, leading coefficient, both time ratios and pole jets OK
+Small odd characteristic, 1454 admissible (p,r): parity and simple zeros OK
+GF(5) r=4 binary: 52 four-time edges, difference 0
+GF(5) r=4 transverse: 40 four-time edges, difference 0
+GF(7) r=4 binary: 396 four-time edges, difference 0
+GF(7) r=4 transverse: 343 four-time edges, difference 0
+GF(7) r=5 binary: 336 four-time edges, difference 0
+GF(7) r=5 transverse: 359 four-time edges, difference 0
+GF(7) r=6 binary: 358 four-time edges, difference 0
+GF(7) r=6 transverse: 358 four-time edges, difference 0
+GF(11) r=4 binary: 3562 four-time edges, difference 0
+GF(11) r=4 transverse: 3588 four-time edges, difference 0
+GF(11) r=7 binary: 3589 four-time edges, difference 0
+GF(11) r=7 transverse: 3620 four-time edges, difference 0
+GF(11) r=10 binary: 3658 four-time edges, difference 0
+GF(11) r=10 transverse: 3572 four-time edges, difference 0
+GF(13) r=12 binary: 7796 four-time edges, difference 0
+GF(13) r=12 transverse: 7935 four-time edges, difference 0
+GF(5) r=7 binary: 49 four-time edges, difference 0
+GF(5) r=7 transverse: 48 four-time edges, difference 0
+GF(7) r=9 binary: 361 four-time edges, difference 0
+GF(7) r=9 transverse: 334 four-time edges, difference 0

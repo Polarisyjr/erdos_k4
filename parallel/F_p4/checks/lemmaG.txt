@@ -1,0 +1,5 @@
+q5_cpsat_pool.txt: n=433 max(U-bound)=-258.5 (<=0 ok) mean rho=0.284 max rho=0.432 sumU/(q^7)=0.284
+g_all_q5_s1.txt: n=321 max(U-bound)=-275.5 (<=0 ok) mean rho=0.154 max rho=0.312 sumU/(q^7)=0.154
+q7_cpsat_pool.txt: n=1480 max(U-bound)=-471.2 (<=0 ok) mean rho=0.255 max rho=0.376 sumU/(q^7)=0.255
+g_all_q7_s1.txt: n=785 max(U-bound)=-550.2 (<=0 ok) mean rho=0.066 max rho=0.152 sumU/(q^7)=0.066
+proj_q7_clean_s1.txt: n=484 max(U-bound)=-535.2 (<=0 ok) mean rho=0.035 max rho=0.248 sumU/(q^7)=0.035

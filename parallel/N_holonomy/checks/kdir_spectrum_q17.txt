@@ -1,0 +1,7 @@
+q=17 alpha=random: types=39304 directed edges/2=8353572 mean type-degree=212.5 (q^2=289) build 236s
+   xi=(0, 0): lam_min=   -23.63 lam_max=   213.53  lam_min/q^2= -0.082  lam_min/q=  -1.39  hoffman=0.076  herm_err=0.0e+00
+   xi=(1, 0): lam_min=   -28.80 lam_max=    45.81  lam_min/q^2= -0.100  lam_min/q=  -1.69  hoffman=0.091  herm_err=1.1e-15
+   xi=(0, 1): lam_min=   -29.88 lam_max=    30.17  lam_min/q^2= -0.103  lam_min/q=  -1.76  hoffman=0.094  herm_err=1.1e-15
+   xi=(1, 1): lam_min=   -28.83 lam_max=    44.43  lam_min/q^2= -0.100  lam_min/q=  -1.70  hoffman=0.091  herm_err=1.1e-15
+   xi=(2, 1): lam_min=   -28.81 lam_max=    44.18  lam_min/q^2= -0.100  lam_min/q=  -1.69  hoffman=0.091  herm_err=1.1e-15
+   xi=(1, 3): lam_min=   -28.84 lam_max=    44.16  lam_min/q^2= -0.100  lam_min/q=  -1.70  hoffman=0.091  herm_err=1.1e-15

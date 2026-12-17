@@ -1,0 +1,23 @@
+OK   Sec.2: mixed difference = h k P(t,u)
+OK   Sec.1: w_t+u y_t = e+(t+u)b+tua
+OK   Sec.3: lambda_{u,r,s} formula
+OK   Sec.3: delta = rt(u-v)^2/(uv D0)
+OK   round10a: gamma*delta = 1/u-1/u'
+OK   a^2+e: retention condition independent of s
+     cond*D0 factored: -(r**2*v - r*t*u - r*t*v - r*u**3*v + r*u**2*v**2 + t**2*u + t*u**2*v**2 - t*u*v**3)/(u*v)
+     target factored  : (r**2*v - r*t*u - r*t*v - r*u**3*v + r*u**2*v**2 + t**2*u + t*u**2*v**2 - t*u*v**3)/(u*v)
+OK   a^2+e: cond*D0 / target is a nonvanishing rational factor (inspect)
+OK   Sec.5: F = uv * [(r-t)(r/u-t/v)-(u-v)(ru-tv)]
+OK   F symmetric
+OK   leading coeff in t is u
+OK   t-coefficient
+OK   constant coefficient
+OK   discriminant = (u-v)^2 [(r+uv^2)^2+4ru^2 v]
+     Q coefficients in v: [u**2, 0, 2*r*u, 4*r*u**2, r**2]
+OK   Q(v) is not (uv^2+al v+be)^2 over char 0 (char p>2 argument: v^3 coeff forces al=0, then v^1 coeff 4ru^2 != 0)
+OK   t=r gives F=-(u-v)^2 r u v !=0
+OK   t=0 root iff r=u^2(u-v)
+OK   monic t-coefficient = -v^3+uv^2-(r/u)v-r
+OK   F homogeneous under scaling (weight 7)
+OK   delta scales by c^2
+OK   Sec.7: rescaling y,w by A/H and z by A/H^2 gives a'^2+e'

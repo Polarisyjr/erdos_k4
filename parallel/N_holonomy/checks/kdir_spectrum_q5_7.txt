@@ -1,0 +1,70 @@
+q=5 alpha=random: types=250 directed edges/2=2004 mean type-degree=8.0 (q^2=25) build 0s
+   xi=(0, 0): lam_min=    -5.12 lam_max=     9.17  lam_min/q^2= -0.205  lam_min/q=  -1.02  hoffman=0.170  herm_err=0.0e+00
+   xi=(1, 0): lam_min=    -5.37 lam_max=     6.43  lam_min/q^2= -0.215  lam_min/q=  -1.07  hoffman=0.177  herm_err=3.1e-16
+   xi=(0, 1): lam_min=    -5.49 lam_max=     6.08  lam_min/q^2= -0.220  lam_min/q=  -1.10  hoffman=0.180  herm_err=3.1e-16
+   xi=(1, 1): lam_min=    -5.22 lam_max=     7.35  lam_min/q^2= -0.209  lam_min/q=  -1.04  hoffman=0.173  herm_err=3.1e-16
+   xi=(2, 1): lam_min=    -5.56 lam_max=     6.72  lam_min/q^2= -0.222  lam_min/q=  -1.11  hoffman=0.182  herm_err=3.1e-16
+   xi=(1, 3): lam_min=    -5.38 lam_max=     6.95  lam_min/q^2= -0.215  lam_min/q=  -1.08  hoffman=0.177  herm_err=3.1e-16
+q=5 alpha=a^2: types=250 directed edges/2=2000 mean type-degree=8.0 (q^2=25) build 0s
+   xi=(0, 0): lam_min=    -6.47 lam_max=     8.00  lam_min/q^2= -0.259  lam_min/q=  -1.29  hoffman=0.206  herm_err=0.0e+00
+   xi=(1, 0): lam_min=    -5.76 lam_max=     5.73  lam_min/q^2= -0.231  lam_min/q=  -1.15  hoffman=0.187  herm_err=3.1e-16
+   xi=(0, 1): lam_min=    -5.52 lam_max=     4.57  lam_min/q^2= -0.221  lam_min/q=  -1.10  hoffman=0.181  herm_err=3.1e-16
+   xi=(1, 1): lam_min=    -4.59 lam_max=     4.86  lam_min/q^2= -0.184  lam_min/q=  -0.92  hoffman=0.155  herm_err=3.1e-16
+   xi=(2, 1): lam_min=    -4.59 lam_max=     4.86  lam_min/q^2= -0.184  lam_min/q=  -0.92  hoffman=0.155  herm_err=3.1e-16
+   xi=(1, 3): lam_min=    -4.59 lam_max=     4.86  lam_min/q^2= -0.184  lam_min/q=  -0.92  hoffman=0.155  herm_err=3.1e-16
+q=5 alpha=a*b: types=250 directed edges/2=1600 mean type-degree=6.4 (q^2=25) build 0s
+   xi=(0, 0): lam_min=    -4.24 lam_max=     8.00  lam_min/q^2= -0.169  lam_min/q=  -0.85  hoffman=0.145  herm_err=0.0e+00
+   xi=(1, 0): lam_min=    -4.38 lam_max=     6.45  lam_min/q^2= -0.175  lam_min/q=  -0.88  hoffman=0.149  herm_err=3.1e-16
+   xi=(0, 1): lam_min=    -4.64 lam_max=     6.39  lam_min/q^2= -0.186  lam_min/q=  -0.93  hoffman=0.156  herm_err=3.1e-16
+   xi=(1, 1): lam_min=    -4.38 lam_max=     6.45  lam_min/q^2= -0.175  lam_min/q=  -0.88  hoffman=0.149  herm_err=3.1e-16
+   xi=(2, 1): lam_min=    -4.27 lam_max=     6.34  lam_min/q^2= -0.171  lam_min/q=  -0.85  hoffman=0.146  herm_err=3.1e-16
+   xi=(1, 3): lam_min=    -4.38 lam_max=     6.45  lam_min/q^2= -0.175  lam_min/q=  -0.88  hoffman=0.149  herm_err=3.1e-16
+q=5 alpha=a^3+b^2: types=250 directed edges/2=2000 mean type-degree=8.0 (q^2=25) build 0s
+   xi=(0, 0): lam_min=    -5.79 lam_max=     9.12  lam_min/q^2= -0.232  lam_min/q=  -1.16  hoffman=0.188  herm_err=0.0e+00
+   xi=(1, 0): lam_min=    -5.63 lam_max=     6.75  lam_min/q^2= -0.225  lam_min/q=  -1.13  hoffman=0.184  herm_err=3.1e-16
+   xi=(0, 1): lam_min=    -6.15 lam_max=     6.21  lam_min/q^2= -0.246  lam_min/q=  -1.23  hoffman=0.198  herm_err=3.1e-16
+   xi=(1, 1): lam_min=    -5.63 lam_max=     6.75  lam_min/q^2= -0.225  lam_min/q=  -1.13  hoffman=0.184  herm_err=3.1e-16
+   xi=(2, 1): lam_min=    -5.63 lam_max=     6.75  lam_min/q^2= -0.225  lam_min/q=  -1.13  hoffman=0.184  herm_err=3.1e-16
+   xi=(1, 3): lam_min=    -5.63 lam_max=     6.75  lam_min/q^2= -0.225  lam_min/q=  -1.13  hoffman=0.184  herm_err=3.1e-16
+q=5 alpha=zero: types=250 directed edges/2=10000 mean type-degree=40.0 (q^2=25) build 0s
+   xi=(0, 0): lam_min=   -12.00 lam_max=    40.00  lam_min/q^2= -0.480  lam_min/q=  -2.40  hoffman=0.324  herm_err=0.0e+00
+   xi=(1, 0): lam_min=   -12.00 lam_max=    40.00  lam_min/q^2= -0.480  lam_min/q=  -2.40  hoffman=0.324  herm_err=0.0e+00
+   xi=(0, 1): lam_min=   -12.75 lam_max=    13.40  lam_min/q^2= -0.510  lam_min/q=  -2.55  hoffman=0.338  herm_err=3.1e-16
+   xi=(1, 1): lam_min=   -12.75 lam_max=    13.40  lam_min/q^2= -0.510  lam_min/q=  -2.55  hoffman=0.338  herm_err=3.1e-16
+   xi=(2, 1): lam_min=   -12.75 lam_max=    13.40  lam_min/q^2= -0.510  lam_min/q=  -2.55  hoffman=0.338  herm_err=3.1e-16
+   xi=(1, 3): lam_min=   -12.75 lam_max=    13.40  lam_min/q^2= -0.510  lam_min/q=  -2.55  hoffman=0.338  herm_err=3.1e-16
+q=7 alpha=random: types=1029 directed edges/2=23308 mean type-degree=22.7 (q^2=49) build 0s
+   xi=(0, 0): lam_min=    -8.59 lam_max=    23.86  lam_min/q^2= -0.175  lam_min/q=  -1.23  hoffman=0.149  herm_err=0.0e+00
+   xi=(1, 0): lam_min=    -9.56 lam_max=    13.48  lam_min/q^2= -0.195  lam_min/q=  -1.37  hoffman=0.163  herm_err=2.5e-16
+   xi=(0, 1): lam_min=    -9.94 lam_max=    10.36  lam_min/q^2= -0.203  lam_min/q=  -1.42  hoffman=0.169  herm_err=2.5e-16
+   xi=(1, 1): lam_min=    -9.29 lam_max=    16.14  lam_min/q^2= -0.190  lam_min/q=  -1.33  hoffman=0.159  herm_err=2.5e-16
+   xi=(2, 1): lam_min=    -9.72 lam_max=    12.51  lam_min/q^2= -0.198  lam_min/q=  -1.39  hoffman=0.166  herm_err=2.5e-16
+   xi=(1, 3): lam_min=    -9.67 lam_max=    11.67  lam_min/q^2= -0.197  lam_min/q=  -1.38  hoffman=0.165  herm_err=2.5e-16
+q=7 alpha=a^2: types=1029 directed edges/2=24696 mean type-degree=24.0 (q^2=49) build 0s
+   xi=(0, 0): lam_min=   -13.48 lam_max=    24.00  lam_min/q^2= -0.275  lam_min/q=  -1.93  hoffman=0.216  herm_err=0.0e+00
+   xi=(1, 0): lam_min=   -12.59 lam_max=    11.73  lam_min/q^2= -0.257  lam_min/q=  -1.80  hoffman=0.204  herm_err=2.5e-16
+   xi=(0, 1): lam_min=    -9.50 lam_max=     8.96  lam_min/q^2= -0.194  lam_min/q=  -1.36  hoffman=0.162  herm_err=2.5e-16
+   xi=(1, 1): lam_min=    -8.50 lam_max=     9.20  lam_min/q^2= -0.173  lam_min/q=  -1.21  hoffman=0.148  herm_err=2.5e-16
+   xi=(2, 1): lam_min=    -9.00 lam_max=    10.42  lam_min/q^2= -0.184  lam_min/q=  -1.29  hoffman=0.155  herm_err=2.5e-16
+   xi=(1, 3): lam_min=    -9.31 lam_max=     8.62  lam_min/q^2= -0.190  lam_min/q=  -1.33  hoffman=0.160  herm_err=2.5e-16
+q=7 alpha=a*b: types=1029 directed edges/2=19404 mean type-degree=18.9 (q^2=49) build 0s
+   xi=(0, 0): lam_min=    -6.70 lam_max=    22.00  lam_min/q^2= -0.137  lam_min/q=  -0.96  hoffman=0.120  herm_err=0.0e+00
+   xi=(1, 0): lam_min=    -9.42 lam_max=    13.35  lam_min/q^2= -0.192  lam_min/q=  -1.35  hoffman=0.161  herm_err=2.5e-16
+   xi=(0, 1): lam_min=   -10.70 lam_max=    10.90  lam_min/q^2= -0.218  lam_min/q=  -1.53  hoffman=0.179  herm_err=2.5e-16
+   xi=(1, 1): lam_min=    -9.42 lam_max=    13.35  lam_min/q^2= -0.192  lam_min/q=  -1.35  hoffman=0.161  herm_err=2.5e-16
+   xi=(2, 1): lam_min=    -9.42 lam_max=    13.35  lam_min/q^2= -0.192  lam_min/q=  -1.35  hoffman=0.161  herm_err=2.5e-16
+   xi=(1, 3): lam_min=    -9.42 lam_max=    13.35  lam_min/q^2= -0.192  lam_min/q=  -1.35  hoffman=0.161  herm_err=2.5e-16
+q=7 alpha=a^3+b^2: types=1029 directed edges/2=22932 mean type-degree=22.3 (q^2=49) build 0s
+   xi=(0, 0): lam_min=    -9.81 lam_max=    22.99  lam_min/q^2= -0.200  lam_min/q=  -1.40  hoffman=0.167  herm_err=0.0e+00
+   xi=(1, 0): lam_min=    -9.31 lam_max=    11.68  lam_min/q^2= -0.190  lam_min/q=  -1.33  hoffman=0.160  herm_err=2.5e-16
+   xi=(0, 1): lam_min=    -9.42 lam_max=     9.50  lam_min/q^2= -0.192  lam_min/q=  -1.35  hoffman=0.161  herm_err=2.5e-16
+   xi=(1, 1): lam_min=    -9.31 lam_max=    11.68  lam_min/q^2= -0.190  lam_min/q=  -1.33  hoffman=0.160  herm_err=2.5e-16
+   xi=(2, 1): lam_min=    -9.31 lam_max=    11.68  lam_min/q^2= -0.190  lam_min/q=  -1.33  hoffman=0.160  herm_err=2.5e-16
+   xi=(1, 3): lam_min=    -9.31 lam_max=    11.68  lam_min/q^2= -0.190  lam_min/q=  -1.33  hoffman=0.160  herm_err=2.5e-16
+q=7 alpha=zero: types=1029 directed edges/2=160524 mean type-degree=156.0 (q^2=49) build 0s
+   xi=(0, 0): lam_min=   -36.00 lam_max=   156.00  lam_min/q^2= -0.735  lam_min/q=  -5.14  hoffman=0.424  herm_err=0.0e+00
+   xi=(1, 0): lam_min=   -36.00 lam_max=   156.00  lam_min/q^2= -0.735  lam_min/q=  -5.14  hoffman=0.424  herm_err=0.0e+00
+   xi=(0, 1): lam_min=   -28.72 lam_max=    32.24  lam_min/q^2= -0.586  lam_min/q=  -4.10  hoffman=0.369  herm_err=2.5e-16
+   xi=(1, 1): lam_min=   -28.72 lam_max=    32.24  lam_min/q^2= -0.586  lam_min/q=  -4.10  hoffman=0.369  herm_err=2.5e-16
+   xi=(2, 1): lam_min=   -28.72 lam_max=    32.24  lam_min/q^2= -0.586  lam_min/q=  -4.10  hoffman=0.369  herm_err=2.5e-16
+   xi=(1, 3): lam_min=   -28.72 lam_max=    32.24  lam_min/q^2= -0.586  lam_min/q=  -4.10  hoffman=0.369  herm_err=2.5e-16

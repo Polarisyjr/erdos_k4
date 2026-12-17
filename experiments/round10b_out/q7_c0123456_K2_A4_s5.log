@@ -1,0 +1,2 @@
+init A4: obj=86436 pen=1512630
+q=7 classes=0,1,2,3,4,5,6 K0=2.00 init=A4 seed=5 it=4227800 best_cross=43460  best/q^5=2.5858 best/q^6=0.3694 final(obj=43460 pen=0)

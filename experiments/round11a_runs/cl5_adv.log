@@ -1,0 +1,7 @@
+  q=5 anneal_g_5_alpha0 base pts=125: CL=50.94 = 3.184(q-1)^2 = 0.637|V|; min/max alpha(G) = 44/80 (0.550/1.000|V|); #alpha(G)>=|V|/2: 125; mean e/|V| = 0.794 (clique 0.316, match 0.478); exact=True indep-check=True [1s]
+  q=5 anneal_g_5_Q base pts=125: CL=50.38 = 3.148(q-1)^2 = 0.630|V|; min/max alpha(G) = 45/56 (0.562/0.700|V|); #alpha(G)>=|V|/2: 125; mean e/|V| = 0.762 (clique 0.294, match 0.468); exact=True indep-check=True [1s]
+  q=5 anneal_g_5_rnd_1 base pts=125: CL=49.22 = 3.076(q-1)^2 = 0.615|V|; min/max alpha(G) = 43/55 (0.537/0.688|V|); #alpha(G)>=|V|/2: 125; mean e/|V| = 0.844 (clique 0.325, match 0.518); exact=True indep-check=True [1s]
+  q=5 anneal_g_5_rnd_2 base pts=125: CL=49.58 = 3.099(q-1)^2 = 0.620|V|; min/max alpha(G) = 44/56 (0.550/0.700|V|); #alpha(G)>=|V|/2: 125; mean e/|V| = 0.793 (clique 0.311, match 0.482); exact=True indep-check=True [1s]
+  q=5 anneal_g_5_rnd_3 base pts=125: CL=49.20 = 3.075(q-1)^2 = 0.615|V|; min/max alpha(G) = 45/55 (0.562/0.688|V|); #alpha(G)>=|V|/2: 125; mean e/|V| = 0.828 (clique 0.328, match 0.501); exact=True indep-check=True [1s]
+  q=5 anneal_cw_5 base pts=125: CL=48.90 = 3.056(q-1)^2 = 0.611|V|; min/max alpha(G) = 43/55 (0.537/0.688|V|); #alpha(G)>=|V|/2: 125; mean e/|V| = 0.792 (clique 0.319, match 0.473); exact=True indep-check=True [1s]
+  q=5 anneal_e_5 base pts=125: CL=49.17 = 3.073(q-1)^2 = 0.615|V|; min/max alpha(G) = 43/56 (0.537/0.700|V|); #alpha(G)>=|V|/2: 125; mean e/|V| = 0.760 (clique 0.316, match 0.444); exact=True indep-check=True [1s]

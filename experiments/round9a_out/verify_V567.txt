@@ -1,0 +1,151 @@
+V5 q11_t2_einv_s4: quads=0 maxmix=1 I_RB=352 |S|=44 T=704 LB=-729.0 UB=3850.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q11_t2_feaseinv_s15: quads=0 maxmix=1 I_RB=363 |S|=11 T=110 LB=-282.6 UB=902.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q11_t2_feasfs_s14: quads=0 maxmix=1 I_RB=330 |S|=11 T=330 LB=-362.7 UB=1386.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q11_t2_feasls_s13: quads=0 maxmix=1 I_RB=275 |S|=11 T=275 LB=-355.0 UB=1265.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q11_t2_feasnone_s11: quads=0 maxmix=1 I_RB=284 |S|=4 T=18 LB=-82.7 UB=182.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q11_t2_feasnone_s12: quads=0 maxmix=1 I_RB=396 |S|=5 T=22 LB=-101.7 UB=230.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q11_t2_free_s1: quads=0 maxmix=1 I_RB=428 |S|=11 T=79 LB=-256.8 UB=649.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q11_t2_free_s2: quads=0 maxmix=1 I_RB=420 |S|=11 T=63 LB=-223.1 UB=583.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q11_t2_ls_s3: quads=0 maxmix=1 I_RB=432 |S|=13 T=90 LB=-280.7 UB=760.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q11_t3_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=6.75e+03
+V5 q11_t3_feaseinv_s15: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=6.75e+03
+V5 q11_t3_feasfs_s14: quads=0 maxmix=1 I_RB=330 |S|=11 T=330 LB=-362.7 UB=1386.0 okLB=True okUB=True lem3=True ident=True thm-bound=6.75e+03
+V5 q11_t3_feasls_s13: quads=0 maxmix=1 I_RB=275 |S|=11 T=275 LB=-355.0 UB=1265.0 okLB=True okUB=True lem3=True ident=True thm-bound=6.75e+03
+V5 q11_t3_feasnone_s11: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=6.75e+03
+V5 q11_t3_feasnone_s12: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=6.75e+03
+V5 q11_t3_free_s1: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=6.75e+03
+V5 q11_t3_free_s2: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=6.75e+03
+V5 q11_t3_ls_s3: quads=0 maxmix=1 I_RB=275 |S|=11 T=275 LB=-355.0 UB=1265.0 okLB=True okUB=True lem3=True ident=True thm-bound=6.75e+03
+V5 q11_t4_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.56e+03
+V5 q11_t4_free_s1: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.56e+03
+V5 q11_t4_free_s2: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.56e+03
+V5 q11_t4_ls_s3: quads=0 maxmix=1 I_RB=275 |S|=11 T=275 LB=-355.0 UB=1265.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.56e+03
+V5 q13_t2_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q13_t2_feaseinv_s15: quads=0 maxmix=1 I_RB=481 |S|=13 T=130 LB=-414.4 UB=1261.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q13_t2_feasfs_s14: quads=0 maxmix=1 I_RB=546 |S|=13 T=546 LB=-591.2 UB=2275.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q13_t2_feasls_s13: quads=0 maxmix=1 I_RB=674 |S|=15 T=102 LB=-408.6 UB=1080.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q13_t2_feasnone_s11: quads=0 maxmix=1 I_RB=733 |S|=5 T=24 LB=-135.3 UB=296.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q13_t2_feasnone_s12: quads=0 maxmix=1 I_RB=724 |S|=7 T=40 LB=-192.1 UB=437.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q13_t2_free_s1: quads=0 maxmix=1 I_RB=653 |S|=12 T=65 LB=-271.1 UB=690.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q13_t2_free_s2: quads=0 maxmix=1 I_RB=640 |S|=14 T=91 LB=-379.4 UB=975.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q13_t2_ls_s3: quads=0 maxmix=1 I_RB=680 |S|=16 T=136 LB=-478.8 UB=1238.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q13_t3_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.89e+04
+V5 q13_t3_feaseinv_s15: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.89e+04
+V5 q13_t3_feasfs_s14: quads=0 maxmix=1 I_RB=546 |S|=13 T=546 LB=-591.2 UB=2275.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.89e+04
+V5 q13_t3_feasls_s13: quads=0 maxmix=1 I_RB=468 |S|=13 T=468 LB=-582.0 UB=2106.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.89e+04
+V5 q13_t3_feasnone_s11: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.89e+04
+V5 q13_t3_feasnone_s12: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.89e+04
+V5 q13_t3_free_s1: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.89e+04
+V5 q13_t3_free_s2: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.89e+04
+V5 q13_t3_ls_s3: quads=0 maxmix=1 I_RB=468 |S|=13 T=468 LB=-582.0 UB=2106.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.89e+04
+V5 q13_t4_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=3.2e+03
+V5 q13_t4_feaseinv_s15: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=3.2e+03
+V5 q13_t4_feasfs_s14: quads=0 maxmix=1 I_RB=546 |S|=13 T=546 LB=-591.2 UB=2275.0 okLB=True okUB=True lem3=True ident=True thm-bound=3.2e+03
+V5 q13_t4_feasls_s13: quads=0 maxmix=1 I_RB=468 |S|=13 T=468 LB=-582.0 UB=2106.0 okLB=True okUB=True lem3=True ident=True thm-bound=3.2e+03
+V5 q13_t4_feasnone_s11: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=3.2e+03
+V5 q13_t4_feasnone_s12: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=3.2e+03
+V5 q13_t4_free_s1: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=3.2e+03
+V5 q13_t4_free_s2: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=3.2e+03
+V5 q13_t4_ls_s3: quads=0 maxmix=1 I_RB=468 |S|=13 T=468 LB=-582.0 UB=2106.0 okLB=True okUB=True lem3=True ident=True thm-bound=3.2e+03
+V5 q13_t5_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.32e+03
+V5 q13_t5_free_s1: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.32e+03
+V5 q13_t5_free_s2: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.32e+03
+V5 q13_t5_ls_s3: quads=0 maxmix=1 I_RB=468 |S|=13 T=468 LB=-582.0 UB=2106.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.32e+03
+V5 q5_t2_einv_s4: quads=0 maxmix=1 I_RB=80 |S|=10 T=80 LB=-58.5 UB=295.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.94e+03
+V5 q5_t2_feaseinv_s15: quads=0 maxmix=1 I_RB=80 |S|=10 T=80 LB=-58.5 UB=295.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.94e+03
+V5 q5_t2_feasfs_s14: quads=0 maxmix=1 I_RB=30 |S|=5 T=30 LB=-37.2 UB=135.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.94e+03
+V5 q5_t2_feasls_s13: quads=0 maxmix=1 I_RB=72 |S|=7 T=55 LB=-63.5 UB=211.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.94e+03
+V5 q5_t2_feasnone_s11: quads=0 maxmix=1 I_RB=77 |S|=5 T=30 LB=-43.2 UB=130.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.94e+03
+V5 q5_t2_feasnone_s12: quads=0 maxmix=1 I_RB=70 |S|=4 T=18 LB=-29.8 UB=86.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.94e+03
+V5 q5_t2_free_s1: quads=0 maxmix=1 I_RB=83 |S|=4 T=30 LB=-44.5 UB=116.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.94e+03
+V5 q5_t2_free_s2: quads=0 maxmix=1 I_RB=81 |S|=6 T=34 LB=-46.2 UB=155.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.94e+03
+V5 q5_t2_ls_s3: quads=0 maxmix=1 I_RB=80 |S|=7 T=48 LB=-52.3 UB=191.0 okLB=True okUB=True lem3=True ident=True thm-bound=1.94e+03
+V5 q5_t3_feaseinv_s15: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=206
+V5 q5_t3_feasfs_s14: quads=0 maxmix=1 I_RB=30 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=206
+V5 q5_t3_feasls_s13: quads=0 maxmix=1 I_RB=20 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=206
+V5 q5_t3_feasnone_s11: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=206
+V5 q5_t3_feasnone_s12: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=206
+V5 q7_t2_einv_s4: quads=0 maxmix=1 I_RB=154 |S|=14 T=112 LB=-144.0 UB=581.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q7_t2_feaseinv_s15: quads=0 maxmix=1 I_RB=112 |S|=7 T=28 LB=-74.0 UB=217.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q7_t2_feasfs_s14: quads=0 maxmix=1 I_RB=84 |S|=7 T=84 LB=-97.7 UB=364.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q7_t2_feasls_s13: quads=0 maxmix=1 I_RB=63 |S|=7 T=63 LB=-93.0 UB=315.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q7_t2_feasnone_s11: quads=0 maxmix=1 I_RB=100 |S|=3 T=16 LB=-44.1 UB=101.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q7_t2_feasnone_s12: quads=0 maxmix=1 I_RB=133 |S|=2 T=12 LB=-32.3 UB=71.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q7_t2_free_s1: quads=0 maxmix=1 I_RB=156 |S|=7 T=48 LB=-94.8 UB=259.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q7_t2_free_s2: quads=0 maxmix=1 I_RB=183 |S|=14 T=161 LB=-204.9 UB=693.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q7_t2_ls_s3: quads=0 maxmix=1 I_RB=63 |S|=7 T=63 LB=-93.0 UB=315.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q7_t3_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=787
+V5 q7_t3_feaseinv_s15: quads=0 maxmix=1 I_RB=189 |S|=7 T=63 LB=-93.0 UB=315.0 okLB=True okUB=True lem3=True ident=True thm-bound=787
+V5 q7_t3_feasfs_s14: quads=0 maxmix=1 I_RB=84 |S|=7 T=84 LB=-97.7 UB=364.0 okLB=True okUB=True lem3=True ident=True thm-bound=787
+V5 q7_t3_feasls_s13: quads=0 maxmix=1 I_RB=63 |S|=7 T=63 LB=-93.0 UB=315.0 okLB=True okUB=True lem3=True ident=True thm-bound=787
+V5 q7_t3_feasnone_s11: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=787
+V5 q7_t3_feasnone_s12: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=787
+V5 q7_t3_free_s1: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=787
+V5 q7_t3_free_s2: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=787
+V5 q7_t3_ls_s3: quads=0 maxmix=1 I_RB=63 |S|=7 T=63 LB=-93.0 UB=315.0 okLB=True okUB=True lem3=True ident=True thm-bound=787
+V5 q9_t2_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q9_t2_feaseinv_s15: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q9_t2_feasfs_s14: quads=0 maxmix=1 I_RB=180 |S|=9 T=180 LB=-202.2 UB=765.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q9_t2_feasls_s13: quads=0 maxmix=1 I_RB=144 |S|=9 T=144 LB=-196.0 UB=684.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q9_t2_feasnone_s11: quads=0 maxmix=1 I_RB=193 |S|=3 T=13 LB=-50.4 UB=111.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q9_t2_feasnone_s12: quads=0 maxmix=1 I_RB=158 |S|=3 T=13 LB=-50.4 UB=111.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q9_t2_free_s1: quads=0 maxmix=1 I_RB=269 |S|=6 T=32 LB=-102.4 UB=249.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q9_t2_free_s2: quads=0 maxmix=1 I_RB=248 |S|=12 T=87 LB=-204.0 UB=588.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q9_t2_ls_s3: quads=0 maxmix=1 I_RB=144 |S|=9 T=144 LB=-196.0 UB=684.0 okLB=True okUB=True lem3=True ident=True thm-bound=inf
+V5 q9_t3_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=2.42e+03
+V5 q9_t3_feaseinv_s15: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=2.42e+03
+V5 q9_t3_feasfs_s14: quads=0 maxmix=1 I_RB=180 |S|=9 T=180 LB=-202.2 UB=765.0 okLB=True okUB=True lem3=True ident=True thm-bound=2.42e+03
+V5 q9_t3_feasls_s13: quads=0 maxmix=1 I_RB=144 |S|=9 T=144 LB=-196.0 UB=684.0 okLB=True okUB=True lem3=True ident=True thm-bound=2.42e+03
+V5 q9_t3_feasnone_s11: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=2.42e+03
+V5 q9_t3_feasnone_s12: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=2.42e+03
+V5 q9_t3_free_s1: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=2.42e+03
+V5 q9_t3_free_s2: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=2.42e+03
+V5 q9_t3_ls_s3: quads=0 maxmix=1 I_RB=144 |S|=9 T=144 LB=-196.0 UB=684.0 okLB=True okUB=True lem3=True ident=True thm-bound=2.42e+03
+V5 q9_t4_einv_s4: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=682
+V5 q9_t4_free_s1: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=682
+V5 q9_t4_free_s2: quads=0 maxmix=0 I_RB=0 |S|=0 T=0 LB=0.0 UB=0.0 okLB=True okUB=True lem3=True ident=True thm-bound=682
+V5 q9_t4_ls_s3: quads=0 maxmix=1 I_RB=144 |S|=9 T=144 LB=-196.0 UB=684.0 okLB=True okUB=True lem3=True ident=True thm-bound=682
+V5 summary: best verified rich count per (q, theta)
+   q= 5 theta=2: rich=  10  rich/q=2.00  (q5_t2_einv_s4)
+   q= 5 theta=3: rich=   0  rich/q=0.00  (q5_t3_feaseinv_s15)
+   q= 7 theta=2: rich=  14  rich/q=2.00  (q7_t2_einv_s4)
+   q= 7 theta=3: rich=   7  rich/q=1.00  (q7_t3_feaseinv_s15)
+   q= 9 theta=2: rich=  12  rich/q=1.33  (q9_t2_free_s2)
+   q= 9 theta=3: rich=   9  rich/q=1.00  (q9_t3_feasfs_s14)
+   q= 9 theta=4: rich=   9  rich/q=1.00  (q9_t4_ls_s3)
+   q=11 theta=2: rich=  44  rich/q=4.00  (q11_t2_einv_s4)
+   q=11 theta=3: rich=  11  rich/q=1.00  (q11_t3_feasfs_s14)
+   q=11 theta=4: rich=  11  rich/q=1.00  (q11_t4_ls_s3)
+   q=13 theta=2: rich=  16  rich/q=1.23  (q13_t2_ls_s3)
+   q=13 theta=3: rich=  13  rich/q=1.00  (q13_t3_feasfs_s14)
+   q=13 theta=4: rich=  13  rich/q=1.00  (q13_t4_feasfs_s14)
+   q=13 theta=5: rich=  13  rich/q=1.00  (q13_t5_ls_s3)
+[V5 done in 848.0s]
+V6 q11_t2_einv_s4: planar rich points (theta=2) = 4; max planar mixed 2-paths over 4186 pairs = 8 (claim <= q-1 = 10: True)
+V6 q11_t2_feaseinv_s15: planar rich points (theta=2) = 1; max planar mixed 2-paths over 6441 pairs = 6 (claim <= q-1 = 10: True)
+V6 q11_t3_einv_s4: planar rich points (theta=3) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 10: True)
+V6 q11_t3_feaseinv_s15: planar rich points (theta=3) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 10: True)
+V6 q11_t4_einv_s4: planar rich points (theta=4) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 10: True)
+V6 q13_t2_einv_s4: planar rich points (theta=2) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 12: True)
+V6 q13_t2_feaseinv_s15: planar rich points (theta=2) = 1; max planar mixed 2-paths over 10440 pairs = 7 (claim <= q-1 = 12: True)
+V6 q13_t3_einv_s4: planar rich points (theta=3) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 12: True)
+V6 q13_t3_feaseinv_s15: planar rich points (theta=3) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 12: True)
+V6 q13_t4_einv_s4: planar rich points (theta=4) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 12: True)
+V6 q13_t4_feaseinv_s15: planar rich points (theta=4) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 12: True)
+V6 q13_t5_einv_s4: planar rich points (theta=5) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 12: True)
+V6 q5_t2_einv_s4: planar rich points (theta=2) = 2; max planar mixed 2-paths over 300 pairs = 4 (claim <= q-1 = 4: True)
+V6 q5_t2_feaseinv_s15: planar rich points (theta=2) = 2; max planar mixed 2-paths over 300 pairs = 4 (claim <= q-1 = 4: True)
+V6 q5_t3_feaseinv_s15: planar rich points (theta=3) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 4: True)
+V6 q7_t2_einv_s4: planar rich points (theta=2) = 2; max planar mixed 2-paths over 990 pairs = 6 (claim <= q-1 = 6: True)
+V6 q7_t2_feaseinv_s15: planar rich points (theta=2) = 1; max planar mixed 2-paths over 820 pairs = 5 (claim <= q-1 = 6: True)
+V6 q7_t3_einv_s4: planar rich points (theta=3) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 6: True)
+V6 q7_t3_feaseinv_s15: planar rich points (theta=3) = 1; max planar mixed 2-paths over 1035 pairs = 6 (claim <= q-1 = 6: True)
+V6 q9_t2_einv_s4: planar rich points (theta=2) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 8: True)
+V6 q9_t2_feaseinv_s15: planar rich points (theta=2) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 8: True)
+V6 q9_t3_einv_s4: planar rich points (theta=3) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 8: True)
+V6 q9_t3_feaseinv_s15: planar rich points (theta=3) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 8: True)
+V6 q9_t4_einv_s4: planar rich points (theta=4) = 0; max planar mixed 2-paths over 0 pairs = 0 (claim <= q-1 = 8: True)
+[V6 done in 0.3s]
+V7 q=5: planar lemma 1.1(1): 1656 configurations (5 red through P0, 2 blue avoiding P0), 0 without a 2+2 quadrilateral
+V7 q=7: planar lemma 1.1(1): 63168 configurations (5 red through P0, 2 blue avoiding P0), 0 without a 2+2 quadrilateral
+[V7 done in 0.8s]

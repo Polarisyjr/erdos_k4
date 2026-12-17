@@ -1,0 +1,6 @@
+q=2 lines=72 repeated differences checked=4851 max unit-difference multiplicity=2
+  (type, rank, U_nonzero, B_nonzero) {('parallel', 1, 0, 0): 87, ('parallel', 2, 0, 0): 60, ('parallel', 2, 0, 1): 168, ('skew', 2, 0, 0): 2969, ('skew', 2, 0, 1): 172, ('skew', 4, 1, 0): 343, ('skew', 4, 1, 1): 1052}
+q=3 lines=530 repeated differences checked=128688 max unit-difference multiplicity=2
+  (type, rank, U_nonzero, B_nonzero) {('parallel', 1, 0, 0): 187, ('parallel', 2, 0, 0): 168, ('parallel', 2, 0, 1): 1325, ('skew', 2, 0, 0): 29767, ('skew', 2, 0, 1): 1084, ('skew', 3, 0, 0): 580, ('skew', 3, 0, 1): 18201, ('skew', 3, 1, 0): 1144, ('skew', 3, 1, 1): 10077, ('skew', 4, 1, 0): 7074, ('skew', 4, 1, 1): 59081}
+q=5 lines=530 repeated differences checked=136200 max unit-difference multiplicity=2
+  (type, rank, U_nonzero, B_nonzero) {('parallel', 1, 0, 0): 120, ('parallel', 2, 0, 0): 500, ('parallel', 2, 0, 1): 1934, ('skew', 2, 0, 0): 6743, ('skew', 2, 0, 1): 2812, ('skew', 3, 0, 0): 1218, ('skew', 3, 0, 1): 6219, ('skew', 3, 1, 0): 1893, ('skew', 3, 1, 1): 44036, ('skew', 4, 1, 0): 2800, ('skew', 4, 1, 1): 67925}

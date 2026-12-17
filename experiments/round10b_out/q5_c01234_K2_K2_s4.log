@@ -1,0 +1,2 @@
+init K2: obj=2500 pen=0
+q=5 classes=0,1,2,3,4 K0=2.00 init=K2 seed=4 it=18055800 best_cross=5271  best/q^5=1.6867 best/q^6=0.3373 final(obj=5270 pen=0)

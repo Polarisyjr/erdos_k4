@@ -1,0 +1,26 @@
+q= 7 g(a) random        deg/q^2= 0.44  worst lam_min=  -16.17 at xi=(0, 0)  lam_min/q= -2.31  2sqrt(deg)=  9.32  hoffman=0.396
+q= 7 h(b) random        deg/q^2= 0.60  worst lam_min=  -13.26 at xi=(0, 1)  lam_min/q= -1.89  2sqrt(deg)= 10.89  hoffman=0.251
+q= 7 g(a)+h(b)          deg/q^2= 0.44  worst lam_min=   -9.32 at xi=(0, 1)  lam_min/q= -1.33  2sqrt(deg)=  9.34  hoffman=0.291
+q= 7 b^2                deg/q^2= 0.42  worst lam_min=   -8.92 at xi=(0, 1)  lam_min/q= -1.27  2sqrt(deg)=  9.07  hoffman=0.199
+q= 7 b^3                deg/q^2= 0.67  worst lam_min=  -13.66 at xi=(1, 2)  lam_min/q= -1.95  2sqrt(deg)= 11.50  hoffman=0.249
+q= 7 a*b^2              deg/q^2= 0.45  worst lam_min=  -11.28 at xi=(0, 0)  lam_min/q= -1.61  2sqrt(deg)=  9.44  hoffman=0.320
+q= 7 a^2*b              deg/q^2= 0.45  worst lam_min=  -11.56 at xi=(0, 0)  lam_min/q= -1.65  2sqrt(deg)=  9.44  hoffman=0.335
+q= 7 b/a                deg/q^2= 0.42  worst lam_min=   -9.55 at xi=(0, 1)  lam_min/q= -1.36  2sqrt(deg)=  9.12  hoffman=0.301
+q= 7 b^2/a              deg/q^2= 0.44  worst lam_min=  -10.15 at xi=(0, 1)  lam_min/q= -1.45  2sqrt(deg)=  9.25  hoffman=0.276
+q= 7 a*h(b)             deg/q^2= 0.44  worst lam_min=  -11.50 at xi=(0, 0)  lam_min/q= -1.64  2sqrt(deg)=  9.29  hoffman=0.326
+q= 7 b*g(a)             deg/q^2= 0.48  worst lam_min=  -14.48 at xi=(0, 0)  lam_min/q= -2.07  2sqrt(deg)=  9.75  hoffman=0.309
+q= 7 halfplane b<q/2    deg/q^2= 0.75  worst lam_min=  -18.98 at xi=(1, 2)  lam_min/q= -2.71  2sqrt(deg)= 12.11  hoffman=0.251
+q= 7 staircase b//3     deg/q^2= 0.70  worst lam_min=  -15.07 at xi=(3, 1)  lam_min/q= -2.15  2sqrt(deg)= 11.68  hoffman=0.260
+q=11 g(a) random        deg/q^2= 0.57  worst lam_min=  -45.61 at xi=(0, 0)  lam_min/q= -4.15  2sqrt(deg)= 16.67  hoffman=0.375
+q=11 h(b) random        deg/q^2= 0.81  worst lam_min=  -28.44 at xi=(0, 1)  lam_min/q= -2.59  2sqrt(deg)= 19.80  hoffman=0.176
+q=11 g(a)+h(b)          deg/q^2= 0.62  worst lam_min=  -17.67 at xi=(0, 1)  lam_min/q= -1.61  2sqrt(deg)= 17.29  hoffman=0.189
+q=11 b^2                deg/q^2= 0.57  worst lam_min=  -19.41 at xi=(0, 1)  lam_min/q= -1.76  2sqrt(deg)= 16.62  hoffman=0.163
+q=11 b^3                deg/q^2= 0.77  worst lam_min=  -27.85 at xi=(0, 0)  lam_min/q= -2.53  2sqrt(deg)= 19.36  hoffman=0.195
+q=11 a*b^2              deg/q^2= 0.62  worst lam_min=  -26.35 at xi=(0, 0)  lam_min/q= -2.40  2sqrt(deg)= 17.27  hoffman=0.258
+q=11 a^2*b              deg/q^2= 0.62  worst lam_min=  -31.25 at xi=(0, 0)  lam_min/q= -2.84  2sqrt(deg)= 17.27  hoffman=0.293
+q=11 b/a                deg/q^2= 0.58  worst lam_min=  -22.60 at xi=(1, 0)  lam_min/q= -2.05  2sqrt(deg)= 16.72  hoffman=0.235
+q=11 b^2/a              deg/q^2= 0.58  worst lam_min=  -20.57 at xi=(0, 1)  lam_min/q= -1.87  2sqrt(deg)= 16.78  hoffman=0.199
+q=11 a*h(b)             deg/q^2= 0.61  worst lam_min=  -27.12 at xi=(0, 0)  lam_min/q= -2.47  2sqrt(deg)= 17.23  hoffman=0.237
+q=11 b*g(a)             deg/q^2= 0.62  worst lam_min=  -32.97 at xi=(0, 0)  lam_min/q= -3.00  2sqrt(deg)= 17.34  hoffman=0.293
+q=11 halfplane b<q/2    deg/q^2= 1.25  worst lam_min=  -51.86 at xi=(0, 1)  lam_min/q= -4.71  2sqrt(deg)= 24.59  hoffman=0.167
+q=11 staircase b//3     deg/q^2= 0.94  worst lam_min=  -34.61 at xi=(3, 1)  lam_min/q= -3.15  2sqrt(deg)= 21.34  hoffman=0.191

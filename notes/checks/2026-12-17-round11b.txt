@@ -1,0 +1,441 @@
+# round 11b checks (2026-12-17). Scripts: experiments/round11b_*.py. Python: /tmp/r10a_venv (numpy 2.4.6, scipy 1.17.1 milp/HiGHS, networkx). /tmp/r11b_out holds the raw per-run files.
+
+## classification (round11b_classify.py 4,5,7,8,9,11,13; q=16 from a separate run: dim(homogeneous) = 19 (predicted 19), basis rank 19, all pass [60s])
+=== round11b_classify.py: dimension of the space of homogeneous alpha ===
+q=4: dim(homogeneous) = 8  (predicted 8);  predicted basis: 8 functions, rank 8, all pass the full q^3-translation test: True  [0.1s]
+q=5: dim(homogeneous) = 8  (predicted 8);  predicted basis: 8 functions, rank 8, all pass the full q^3-translation test: True  [0.1s]
+q=7: dim(homogeneous) = 10  (predicted 10);  predicted basis: 10 functions, rank 10, all pass the full q^3-translation test: True  [0.9s]
+q=8: dim(homogeneous) = 11  (predicted 11);  predicted basis: 11 functions, rank 11, all pass the full q^3-translation test: True  [2.7s]
+   q=8: ab+e^2 homogeneous? False (expected False)
+q=9: dim(homogeneous) = 12  (predicted 12);  predicted basis: 12 functions, rank 12, all pass the full q^3-translation test: True  [3.4s]
+q=11: dim(homogeneous) = 14  (predicted 14);  predicted basis: 14 functions, rank 14, all pass the full q^3-translation test: True  [8.8s]
+q=13: dim(homogeneous) = 16  (predicted 16);  predicted basis: 16 functions, rank 16, all pass the full q^3-translation test: True  [24.8s]
+--- fibered symmetries act on alpha as predicted (all lines compared) ---
+q=5: torus+shear+z-scale maps F_alpha onto F_alpha' : True;  closed form (f,kQ,mu) -> (c f((lam a-nu)/m), c kQ/m^2, c(kQ nu/(lam m^2) + mu/(lam m))) matches: True
+q=7: torus+shear+z-scale maps F_alpha onto F_alpha' : True;  closed form (f,kQ,mu) -> (c f((lam a-nu)/m), c kQ/m^2, c(kQ nu/(lam m^2) + mu/(lam m))) matches: True
+q=9: torus+shear+z-scale maps F_alpha onto F_alpha' : True;  closed form (f,kQ,mu) -> (c f((lam a-nu)/m), c kQ/m^2, c(kQ nu/(lam m^2) + mu/(lam m))) matches: True
+
+## C1
+=== round11b_checks.py C1 5,7,9 ===
+q=5: tau formula vs T(x,y,w) on points: 0 mismatches
+   0               : 125/125 translations good
+   e               : 125/125 translations good
+   Q=b^2-ae        : 125/125 translations good
+   a^2 (v5)        : 125/125 translations good
+   e+a^2           : 125/125 translations good
+   Q+a^2           : 125/125 translations good
+   III rand f      : 125/125 translations good
+   II rand f       : 125/125 translations good
+   I rand f        : 125/125 translations good
+   Q+3e+rand f+2b  : 125/125 translations good
+   random alpha #0: 1/125 good; mean distance of alpha o tau - alpha to span{1,a,b}: 0.691
+   random alpha #1: 1/125 good; mean distance of alpha o tau - alpha to span{1,a,b}: 0.687
+q=7: tau formula vs T(x,y,w) on points: 0 mismatches
+   0               : 343/343 translations good
+   e               : 343/343 translations good
+   Q=b^2-ae        : 343/343 translations good
+   a^2 (v5)        : 343/343 translations good
+   e+a^2           : 343/343 translations good
+   Q+a^2           : 343/343 translations good
+   III rand f      : 343/343 translations good
+   II rand f       : 343/343 translations good
+   I rand f        : 343/343 translations good
+   Q+3e+rand f+2b  : 343/343 translations good
+   random alpha #0: 1/343 good; mean distance of alpha o tau - alpha to span{1,a,b}: 0.793
+   random alpha #1: 1/343 good; mean distance of alpha o tau - alpha to span{1,a,b}: 0.793
+q=9: tau formula vs T(x,y,w) on points: 0 mismatches
+   0               : 729/729 translations good
+   e               : 729/729 translations good
+   Q=b^2-ae        : 729/729 translations good
+   a^2 (v5)        : 729/729 translations good
+   e+a^2           : 729/729 translations good
+   Q+a^2           : 729/729 translations good
+   III rand f      : 729/729 translations good
+   II rand f       : 729/729 translations good
+   I rand f        : 729/729 translations good
+   Q+3e+rand f+2b  : 729/729 translations good
+   random alpha #0: 1/729 good; mean distance of alpha o tau - alpha to span{1,a,b}: 0.846
+   random alpha #1: 1/729 good; mean distance of alpha o tau - alpha to span{1,a,b}: 0.846
+=== round11b_checks.py C1 11 ===
+q=11: tau formula vs T(x,y,w) on points: 0 mismatches
+   0               : 1331/1331 translations good
+   e               : 1331/1331 translations good
+   Q=b^2-ae        : 1331/1331 translations good
+   a^2 (v5)        : 1331/1331 translations good
+   e+a^2           : 1331/1331 translations good
+   Q+a^2           : 1331/1331 translations good
+   III rand f      : 1331/1331 translations good
+   II rand f       : 1331/1331 translations good
+   I rand f        : 1331/1331 translations good
+   Q+3e+rand f+2b  : 1331/1331 translations good
+   random alpha #0: 1/1331 good; mean distance of alpha o tau - alpha to span{1,a,b}: 0.879
+   random alpha #1: 1/1331 good; mean distance of alpha o tau - alpha to span{1,a,b}: 0.879
+
+## C2
+=== round11b_checks.py C2 5,7,9,11 ===
+q=5 Q=b^2-ae        : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 145/145 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=5 e+a^2           : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 145/145 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=5 Q+a^2           : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 145/145 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=5 I rand f        : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 145/145 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=5 II rand f       : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 145/145 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=5 Q+3e+rand f+2b  : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 145/145 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=5 random          : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1/145 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=7 Q=b^2-ae        : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 363/363 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=7 e+a^2           : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 363/363 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=7 Q+a^2           : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 363/363 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=7 I rand f        : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 363/363 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=7 II rand f       : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 363/363 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=7 Q+3e+rand f+2b  : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 363/363 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=7 random          : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1/363 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=9 Q=b^2-ae        : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 749/749 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=9 e+a^2           : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 749/749 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=9 Q+a^2           : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 749/749 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=9 I rand f        : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 749/749 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=9 II rand f       : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 749/749 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=9 Q+3e+rand f+2b  : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 749/749 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=9 random          : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1/749 base points (all q^3 Wenger points + 20 random lifts) [1s]
+q=11 Q=b^2-ae        : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1351/1351 base points (all q^3 Wenger points + 20 random lifts) [2s]
+q=11 e+a^2           : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1351/1351 base points (all q^3 Wenger points + 20 random lifts) [2s]
+q=11 Q+a^2           : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1351/1351 base points (all q^3 Wenger points + 20 random lifts) [2s]
+q=11 I rand f        : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1351/1351 base points (all q^3 Wenger points + 20 random lifts) [2s]
+q=11 II rand f       : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1351/1351 base points (all q^3 Wenger points + 20 random lifts) [2s]
+q=11 Q+3e+rand f+2b  : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1351/1351 base points (all q^3 Wenger points + 20 random lifts) [2s]
+q=11 random          : G_X0 == G_O (same edge set in (s,u,m) coordinates) at 1/1351 base points (all q^3 Wenger points + 20 random lifts) [2s]
+
+## C3
+=== round11b_checks.py C3 5,7,9,11,13 ===
+   q=5 trial 0 (kQ=0, mu=0, nu=2, random f): definition 72 edges, closed form 72 (32 four-time, 40 two-time), equal: True; Wenger four-time edges parametrised: 240 = q(q-1)^2(q-2)(q-3)/2 = 240
+   q=5 trial 1 (kQ=2, mu=2, nu=4, random f): definition 72 edges, closed form 72 (40 four-time, 32 two-time), equal: True; Wenger four-time edges parametrised: 240 = q(q-1)^2(q-2)(q-3)/2 = 240
+   q=5 trial 2 (kQ=1, mu=0, nu=2, random f): definition 92 edges, closed form 92 (60 four-time, 32 two-time), equal: True; Wenger four-time edges parametrised: 240 = q(q-1)^2(q-2)(q-3)/2 = 240
+   q=5 trial 3 (kQ=1, mu=1, nu=1, random f): definition 76 edges, closed form 76 (36 four-time, 40 two-time), equal: True; Wenger four-time edges parametrised: 240 = q(q-1)^2(q-2)(q-3)/2 = 240
+   q=5 trial 4 (kQ=1, mu=1, nu=3, random f): definition 72 edges, closed form 72 (40 four-time, 32 two-time), equal: True; Wenger four-time edges parametrised: 240 = q(q-1)^2(q-2)(q-3)/2 = 240
+   q=5 trial 5 (kQ=0, mu=2, nu=2, random f): definition 72 edges, closed form 72 (32 four-time, 40 two-time), equal: True; Wenger four-time edges parametrised: 240 = q(q-1)^2(q-2)(q-3)/2 = 240
+q=5: mismatching trials 0
+   q=7 trial 0 (kQ=0, mu=0, nu=6, random f): definition 468 edges, closed form 468 (384 four-time, 84 two-time), equal: True; Wenger four-time edges parametrised: 2520 = q(q-1)^2(q-2)(q-3)/2 = 2520
+   q=7 trial 1 (kQ=3, mu=4, nu=3, random f): definition 564 edges, closed form 564 (472 four-time, 92 two-time), equal: True; Wenger four-time edges parametrised: 2520 = q(q-1)^2(q-2)(q-3)/2 = 2520
+   q=7 trial 2 (kQ=4, mu=2, nu=2, random f): definition 560 edges, closed form 560 (444 four-time, 116 two-time), equal: True; Wenger four-time edges parametrised: 2520 = q(q-1)^2(q-2)(q-3)/2 = 2520
+   q=7 trial 3 (kQ=1, mu=2, nu=5, random f): definition 528 edges, closed form 528 (412 four-time, 116 two-time), equal: True; Wenger four-time edges parametrised: 2520 = q(q-1)^2(q-2)(q-3)/2 = 2520
+   q=7 trial 4 (kQ=1, mu=2, nu=0, random f): definition 460 edges, closed form 460 (336 four-time, 124 two-time), equal: True; Wenger four-time edges parametrised: 2520 = q(q-1)^2(q-2)(q-3)/2 = 2520
+   q=7 trial 5 (kQ=2, mu=1, nu=1, random f): definition 484 edges, closed form 484 (348 four-time, 136 two-time), equal: True; Wenger four-time edges parametrised: 2520 = q(q-1)^2(q-2)(q-3)/2 = 2520
+q=7: mismatching trials 0
+   q=9 trial 0 (kQ=0, mu=0, nu=8, random f): definition 1664 edges, closed form 1664 (1424 four-time, 240 two-time), equal: True; Wenger four-time edges parametrised: 12096 = q(q-1)^2(q-2)(q-3)/2 = 12096
+   q=9 trial 1 (kQ=1, mu=8, nu=0, random f): definition 1728 edges, closed form 1728 (1440 four-time, 288 two-time), equal: True; Wenger four-time edges parametrised: 12096 = q(q-1)^2(q-2)(q-3)/2 = 12096
+   q=9 trial 2 (kQ=1, mu=1, nu=6, random f): definition 1592 edges, closed form 1592 (1400 four-time, 192 two-time), equal: True; Wenger four-time edges parametrised: 12096 = q(q-1)^2(q-2)(q-3)/2 = 12096
+   q=9 trial 3 (kQ=4, mu=4, nu=4, random f): definition 1696 edges, closed form 1696 (1388 four-time, 308 two-time), equal: True; Wenger four-time edges parametrised: 12096 = q(q-1)^2(q-2)(q-3)/2 = 12096
+   q=9 trial 4 (kQ=5, mu=3, nu=2, random f): definition 1436 edges, closed form 1436 (1204 four-time, 232 two-time), equal: True; Wenger four-time edges parametrised: 12096 = q(q-1)^2(q-2)(q-3)/2 = 12096
+   q=9 trial 5 (kQ=2, mu=1, nu=2, random f): definition 1744 edges, closed form 1744 (1428 four-time, 316 two-time), equal: True; Wenger four-time edges parametrised: 12096 = q(q-1)^2(q-2)(q-3)/2 = 12096
+q=9: mismatching trials 0
+   q=11 trial 0 (kQ=0, mu=0, nu=8, random f): definition 3640 edges, closed form 3640 (3200 four-time, 440 two-time), equal: True; Wenger four-time edges parametrised: 39600 = q(q-1)^2(q-2)(q-3)/2 = 39600
+   q=11 trial 1 (kQ=7, mu=4, nu=9, random f): definition 4104 edges, closed form 4104 (3592 four-time, 512 two-time), equal: True; Wenger four-time edges parametrised: 39600 = q(q-1)^2(q-2)(q-3)/2 = 39600
+   q=11 trial 2 (kQ=6, mu=1, nu=8, random f): definition 4084 edges, closed form 4084 (3604 four-time, 480 two-time), equal: True; Wenger four-time edges parametrised: 39600 = q(q-1)^2(q-2)(q-3)/2 = 39600
+   q=11 trial 3 (kQ=5, mu=5, nu=0, random f): definition 3932 edges, closed form 3932 (3432 four-time, 500 two-time), equal: True; Wenger four-time edges parametrised: 39600 = q(q-1)^2(q-2)(q-3)/2 = 39600
+   q=11 trial 4 (kQ=4, mu=0, nu=5, random f): definition 4116 edges, closed form 4116 (3700 four-time, 416 two-time), equal: True; Wenger four-time edges parametrised: 39600 = q(q-1)^2(q-2)(q-3)/2 = 39600
+   q=11 trial 5 (kQ=4, mu=1, nu=9, random f): definition 4064 edges, closed form 4064 (3600 four-time, 464 two-time), equal: True; Wenger four-time edges parametrised: 39600 = q(q-1)^2(q-2)(q-3)/2 = 39600
+q=11: mismatching trials 0
+   q=13 trial 0 (kQ=0, mu=0, nu=4, random f): definition 8832 edges, closed form 8832 (8256 four-time, 576 two-time), equal: True; Wenger four-time edges parametrised: 102960 = q(q-1)^2(q-2)(q-3)/2 = 102960
+   q=13 trial 1 (kQ=9, mu=5, nu=0, random f): definition 8704 edges, closed form 8704 (7856 four-time, 848 two-time), equal: True; Wenger four-time edges parametrised: 102960 = q(q-1)^2(q-2)(q-3)/2 = 102960
+   q=13 trial 2 (kQ=1, mu=8, nu=7, random f): definition 8568 edges, closed form 8568 (7660 four-time, 908 two-time), equal: True; Wenger four-time edges parametrised: 102960 = q(q-1)^2(q-2)(q-3)/2 = 102960
+   q=13 trial 3 (kQ=3, mu=4, nu=1, random f): definition 8884 edges, closed form 8884 (8024 four-time, 860 two-time), equal: True; Wenger four-time edges parametrised: 102960 = q(q-1)^2(q-2)(q-3)/2 = 102960
+   q=13 trial 4 (kQ=6, mu=7, nu=1, random f): definition 8400 edges, closed form 8400 (7624 four-time, 776 two-time), equal: True; Wenger four-time edges parametrised: 102960 = q(q-1)^2(q-2)(q-3)/2 = 102960
+   q=13 trial 5 (kQ=11, mu=7, nu=7, random f): definition 8768 edges, closed form 8768 (7824 four-time, 944 two-time), equal: True; Wenger four-time edges parametrised: 102960 = q(q-1)^2(q-2)(q-3)/2 = 102960
+q=13: mismatching trials 0
+
+## C4
+=== round11b_checks.py C4 5,7,9,11,13 ===
+q=5 alpha=0: e(G_O)=400 (= |E(Gbar)| = q(q-1)^2(q^2-4q+5)/2 = 400); star classes independent: True; alpha(G_O) = (16, True) vs (q-1)^2 = 16
+q=5 alpha=e: components {5: 16}, all components cliques: True, alpha(G_O) = #components = 16 = 1.000(q-1)^2
+q=5 alpha=Q=b^2-ae: components {1: 32, 3: 16}, all components cliques: True, alpha(G_O) = #components = 48 = 3.000(q-1)^2
+q=7 alpha=0: e(G_O)=3276 (= |E(Gbar)| = q(q-1)^2(q^2-4q+5)/2 = 3276); star classes independent: True; alpha(G_O) = (36, True) vs (q-1)^2 = 36
+q=7 alpha=e: components {7: 36}, all components cliques: True, alpha(G_O) = #components = 36 = 1.000(q-1)^2
+q=7 alpha=Q=b^2-ae: components {1: 72, 5: 36}, all components cliques: True, alpha(G_O) = #components = 108 = 3.000(q-1)^2
+q=9 alpha=0: e(G_O)=14400 (= |E(Gbar)| = q(q-1)^2(q^2-4q+5)/2 = 14400); star classes independent: True; alpha(G_O) = (64, True) vs (q-1)^2 = 64
+q=9 alpha=e: components {9: 64}, all components cliques: True, alpha(G_O) = #components = 64 = 1.000(q-1)^2
+q=9 alpha=Q=b^2-ae: components {1: 128, 7: 64}, all components cliques: True, alpha(G_O) = #components = 192 = 3.000(q-1)^2
+q=11 alpha=0: e(G_O)=45100 (= |E(Gbar)| = q(q-1)^2(q^2-4q+5)/2 = 45100); star classes independent: True; alpha(G_O) = (100, True) vs (q-1)^2 = 100
+q=11 alpha=e: components {11: 100}, all components cliques: True, alpha(G_O) = #components = 100 = 1.000(q-1)^2
+q=11 alpha=Q=b^2-ae: components {1: 200, 9: 100}, all components cliques: True, alpha(G_O) = #components = 300 = 3.000(q-1)^2
+q=13 alpha=0: e(G_O)=114192 (= |E(Gbar)| = q(q-1)^2(q^2-4q+5)/2 = 114192); star classes independent: True; alpha(G_O) = (144, True) vs (q-1)^2 = 144
+q=13 alpha=e: components {13: 144}, all components cliques: True, alpha(G_O) = #components = 144 = 1.000(q-1)^2
+q=13 alpha=Q=b^2-ae: components {1: 288, 11: 144}, all components cliques: True, alpha(G_O) = #components = 432 = 3.000(q-1)^2
+
+## C5
+=== round11b_checks.py C5 5,7,9 ===
+q=5 0           : 4D count Q(F_alpha) = 62500; q^4 e(G_O)/4 = 62500; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=5 e           : 4D count Q(F_alpha) = 25000; q^4 e(G_O)/4 = 25000; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=5 Q=b^2-ae    : 4D count Q(F_alpha) = 7500; q^4 e(G_O)/4 = 7500; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=5 a^2 (v5)    : 4D count Q(F_alpha) = 12500; q^4 e(G_O)/4 = 12500; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=5 e+a^2       : 4D count Q(F_alpha) = 6250; q^4 e(G_O)/4 = 6250; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=5 Q+a^2       : 4D count Q(F_alpha) = 7500; q^4 e(G_O)/4 = 7500; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=5 III rand f  : 4D count Q(F_alpha) = 20000; q^4 e(G_O)/4 = 20000; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=5 II rand f   : 4D count Q(F_alpha) = 13750; q^4 e(G_O)/4 = 13750; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=5 I rand f    : 4D count Q(F_alpha) = 11875; q^4 e(G_O)/4 = 11875; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=7 0           : 4D count Q(F_alpha) = 1966419; q^4 e(G_O)/4 = 1966419; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=7 e           : 4D count Q(F_alpha) = 453789; q^4 e(G_O)/4 = 453789; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=7 Q=b^2-ae    : 4D count Q(F_alpha) = 216090; q^4 e(G_O)/4 = 216090; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=7 a^2 (v5)    : 4D count Q(F_alpha) = 302526; q^4 e(G_O)/4 = 302526; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=7 e+a^2       : 4D count Q(F_alpha) = 201684; q^4 e(G_O)/4 = 201684; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=7 Q+a^2       : 4D count Q(F_alpha) = 367353; q^4 e(G_O)/4 = 367353; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=7 III rand f  : 4D count Q(F_alpha) = 273714; q^4 e(G_O)/4 = 273714; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=7 II rand f   : 4D count Q(F_alpha) = 297724; q^4 e(G_O)/4 = 297724; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=7 I rand f    : 4D count Q(F_alpha) = 254506; q^4 e(G_O)/4 = 254506; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [0s]
+q=9 0           : 4D count Q(F_alpha) = 23619600; q^4 e(G_O)/4 = 23619600; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [1s]
+q=9 e           : 4D count Q(F_alpha) = 3779136; q^4 e(G_O)/4 = 3779136; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [4s]
+q=9 Q=b^2-ae    : 4D count Q(F_alpha) = 2204496; q^4 e(G_O)/4 = 2204496; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [4s]
+q=9 a^2 (v5)    : 4D count Q(F_alpha) = 2834352; q^4 e(G_O)/4 = 2834352; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [3s]
+q=9 e+a^2       : 4D count Q(F_alpha) = 2125764; q^4 e(G_O)/4 = 2125764; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [3s]
+q=9 Q+a^2       : 4D count Q(F_alpha) = 3149280; q^4 e(G_O)/4 = 3149280; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [3s]
+q=9 III rand f  : 4D count Q(F_alpha) = 2755620; q^4 e(G_O)/4 = 2755620; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [4s]
+q=9 II rand f   : 4D count Q(F_alpha) = 2598156; q^4 e(G_O)/4 = 2598156; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [1s]
+q=9 I rand f    : 4D count Q(F_alpha) = 2499741; q^4 e(G_O)/4 = 2499741; equal: True; max line-pair multiplicity 1 (1 = linear space); collinear pairs with extra 2-paths (triangles): 0 [3s]
+
+## lowdeg
+q=5 III a^2: |V|=80 e=80 e/|V|=1.000 comps=4 sizes=[20] degs={2: 80} alpha=(40, True) =2.500(q-1)^2 [1s]
+q=5 II e: |V|=80 e=160 e/|V|=2.000 comps=16 sizes=[5] degs={4: 80} alpha=(16, True) =1.000(q-1)^2 [1s]
+q=5 II e+a^2: |V|=80 e=40 e/|V|=0.500 comps=40 sizes=[1, 3] degs={0: 20, 1: 40, 2: 20} alpha=(60, True) =3.750(q-1)^2 [1s]
+q=5 I Q: |V|=80 e=48 e/|V|=0.600 comps=48 sizes=[1, 3] degs={0: 32, 2: 48} alpha=(48, True) =3.000(q-1)^2 [1s]
+q=5 I Q+a^2: |V|=80 e=48 e/|V|=0.600 comps=32 sizes=[2, 4] degs={1: 64, 2: 16} alpha=(40, True) =2.500(q-1)^2 [1s]
+q=5 I Q+n a^2: |V|=80 e=128 e/|V|=1.600 comps=17 sizes=[1, 64] degs={0: 16, 1: 8, 2: 8, 3: 8, 4: 16, 5: 8, 6: 8, 7: 8} alpha=(40, True) =2.500(q-1)^2 [1s]
+q=5 III a^3: |V|=80 e=64 e/|V|=0.800 comps=20 sizes=[2, 12] degs={1: 32, 2: 48} alpha=(40, True) =2.500(q-1)^2 [1s]
+q=5 II e+a^3: |V|=80 e=64 e/|V|=0.800 comps=25 sizes=[1, 2, 48] degs={0: 16, 1: 24, 2: 24, 3: 8, 4: 8} alpha=(48, True) =3.000(q-1)^2 [1s]
+q=5 I Q+a^3: |V|=80 e=72 e/|V|=0.900 comps=8 sizes=[5, 15] degs={1: 20, 2: 56, 3: 4} alpha=(44, True) =2.750(q-1)^2 [1s]
+q=7 III a^2: |V|=252 e=504 e/|V|=2.000 comps=6 sizes=[42] degs={4: 252} alpha=(96, True) =2.667(q-1)^2 [1s]
+q=7 II e: |V|=252 e=756 e/|V|=3.000 comps=36 sizes=[7] degs={6: 252} alpha=(36, True) =1.000(q-1)^2 [1s]
+q=7 II e+a^2: |V|=252 e=336 e/|V|=1.333 comps=43 sizes=[1, 210] degs={0: 42, 2: 84, 3: 42, 4: 42, 5: 42} alpha=(126, True) =3.500(q-1)^2 [1s]
+q=7 I Q: |V|=252 e=360 e/|V|=1.429 comps=108 sizes=[1, 5] degs={0: 72, 4: 180} alpha=(108, True) =3.000(q-1)^2 [1s]
+q=7 I Q+a^2: |V|=252 e=612 e/|V|=2.429 comps=25 sizes=[1, 228] degs={0: 24, 1: 36, 2: 24, 3: 24, 4: 24, 5: 12, 6: 12, 7: 24, 8: 36, 9: 12, 11: 12, 12: 12} alpha=(126, True) =3.500(q-1)^2 [1s]
+q=7 I Q+n a^2: |V|=252 e=360 e/|V|=1.429 comps=15 sizes=[1, 18, 204] degs={0: 12, 1: 36, 2: 24, 3: 96, 4: 72, 5: 12} alpha=(126, True) =3.500(q-1)^2 [1s]
+q=7 III a^3: |V|=252 e=396 e/|V|=1.571 comps=2 sizes=[126] degs={2: 108, 4: 144} alpha=(114, True) =3.167(q-1)^2 [1s]
+q=7 II e+a^3: |V|=252 e=396 e/|V|=1.571 comps=1 sizes=[252] degs={1: 24, 2: 48, 3: 96, 4: 36, 5: 48} alpha=(120, True) =3.333(q-1)^2 [1s]
+q=7 I Q+a^3: |V|=252 e=420 e/|V|=1.667 comps=7 sizes=[1, 246] degs={0: 6, 1: 12, 2: 60, 3: 78, 4: 54, 5: 12, 6: 18, 7: 6, 8: 6} alpha=(115, True) =3.194(q-1)^2 [2s]
+q=9 III a^2: |V|=576 e=1728 e/|V|=3.000 comps=8 sizes=[72] degs={6: 576} alpha=(216, True) =3.375(q-1)^2 [5s]
+q=9 II e: |V|=576 e=2304 e/|V|=4.000 comps=64 sizes=[9] degs={8: 576} alpha=(64, True) =1.000(q-1)^2 [1s]
+q=9 II e+a^2: |V|=576 e=1296 e/|V|=2.250 comps=1 sizes=[576] degs={2: 288, 4: 72, 8: 216} alpha=(238, True) =3.719(q-1)^2 [3s]
+q=9 I Q: |V|=576 e=1344 e/|V|=2.333 comps=192 sizes=[1, 7] degs={0: 128, 6: 448} alpha=(192, True) =3.000(q-1)^2 [1s]
+q=9 I Q+a^2: |V|=576 e=1920 e/|V|=3.333 comps=1 sizes=[576] degs={1: 64, 3: 32, 4: 144, 5: 32, 6: 32, 7: 96, 8: 48, 12: 48, 13: 32, 14: 16, 15: 32} alpha=(256, True) =4.000(q-1)^2 [2s]
+q=9 I Q+n a^2: |V|=576 e=1344 e/|V|=2.333 comps=1 sizes=[576] degs={1: 32, 2: 64, 3: 32, 4: 128, 5: 128, 6: 96, 7: 64, 8: 32} alpha=(228, True) =3.562(q-1)^2 [193s]
+q=9 III a^3: |V|=576 e=2304 e/|V|=4.000 comps=64 sizes=[9] degs={8: 576} alpha=(64, True) =1.000(q-1)^2 [1s]
+q=9 II e+a^3: |V|=576 e=5328 e/|V|=9.250 comps=1 sizes=[576] degs={16: 144, 18: 144, 20: 288} alpha=(64, True) =1.000(q-1)^2 [1s]
+q=9 I Q+a^3: |V|=576 e=1344 e/|V|=2.333 comps=2 sizes=[24, 552] degs={2: 40, 3: 80, 4: 144, 5: 144, 6: 104, 7: 64} alpha=(228, True) =3.562(q-1)^2 [12s]
+q=11 III a^2: |V|=1100 e=4400 e/|V|=4.000 comps=10 sizes=[110] degs={8: 1100} alpha=(390, True) =3.900(q-1)^2 [27s]
+q=11 II e: |V|=1100 e=5500 e/|V|=5.000 comps=100 sizes=[11] degs={10: 1100} alpha=(100, True) =1.000(q-1)^2 [1s]
+q=11 II e+a^2: |V|=1100 e=3520 e/|V|=3.200 comps=1 sizes=[1100] degs={1: 110, 3: 110, 6: 440, 8: 110, 9: 220, 10: 110} alpha=(440, False) =4.400(q-1)^2 [401s]
+q=11 I Q: |V|=1100 e=3600 e/|V|=3.273 comps=300 sizes=[1, 9] degs={0: 200, 8: 900} alpha=(300, True) =3.000(q-1)^2 [1s]
+q=11 I Q+a^2: |V|=1100 e=3600 e/|V|=3.273 comps=1 sizes=[1100] degs={2: 40, 3: 40, 4: 180, 5: 120, 6: 120, 7: 260, 8: 140, 9: 60, 10: 60, 11: 80} alpha=(420, False) =4.200(q-1)^2 [401s]
+q=11 I Q+n a^2: |V|=1100 e=4700 e/|V|=4.273 comps=21 sizes=[2, 1060] degs={1: 40, 2: 20, 3: 60, 4: 60, 5: 180, 6: 60, 7: 120, 8: 80, 9: 180, 10: 20, 11: 40, 12: 40, 14: 20, 15: 20, 16: 20, 17: 60, 18: 40, 19: 20, 20: 20} alpha=(364, False) =3.640(q-1)^2 [401s]
+q=11 III a^3: |V|=1100 e=3700 e/|V|=3.364 comps=1 sizes=[1100] degs={2: 100, 6: 400, 8: 600} alpha=(354, False) =3.540(q-1)^2 [401s]
+q=11 II e+a^3: |V|=1100 e=4580 e/|V|=4.164 comps=1 sizes=[1100] degs={3: 20, 4: 80, 5: 100, 6: 40, 7: 160, 8: 140, 9: 220, 10: 80, 11: 160, 12: 40, 13: 60} alpha=(338, False) =3.380(q-1)^2 [401s]
+q=11 I Q+a^3: |V|=1100 e=4000 e/|V|=3.636 comps=1 sizes=[1100] degs={2: 10, 3: 20, 4: 70, 5: 140, 6: 250, 7: 170, 8: 130, 9: 150, 10: 50, 11: 20, 12: 50, 13: 20, 14: 20} alpha=(361, False) =3.610(q-1)^2 [401s]
+q=13 III a^2: |V|=1872 e=9360 e/|V|=5.000 comps=12 sizes=[156] degs={10: 1872} alpha=(600, True) =4.167(q-1)^2 [375s]
+q=13 II e: |V|=1872 e=11232 e/|V|=6.000 comps=144 sizes=[13] degs={12: 1872} alpha=(144, True) =1.000(q-1)^2 [1s]
+q=13 II e+a^2: |V|=1872 e=7800 e/|V|=4.167 comps=1 sizes=[1872] degs={4: 156, 5: 312, 7: 312, 8: 312, 10: 312, 11: 156, 12: 156, 13: 156} alpha=(556, False) =3.861(q-1)^2 [401s]
+q=13 I Q: |V|=1872 e=7920 e/|V|=4.231 comps=432 sizes=[1, 11] degs={0: 288, 10: 1584} alpha=(432, True) =3.000(q-1)^2 [1s]
+q=13 I Q+a^2: |V|=1872 e=7920 e/|V|=4.231 comps=1 sizes=[1872] degs={2: 24, 3: 72, 4: 96, 5: 144, 6: 96, 7: 192, 8: 288, 9: 336, 10: 216, 11: 168, 12: 72, 13: 72, 14: 24, 15: 72} alpha=(590, False) =4.097(q-1)^2 [401s]
+q=13 I Q+n a^2: |V|=1872 e=9792 e/|V|=5.231 comps=25 sizes=[1, 1848] degs={0: 24, 3: 72, 4: 48, 5: 144, 6: 72, 7: 192, 8: 216, 9: 216, 10: 120, 11: 168, 12: 192, 13: 72, 14: 24, 15: 24, 17: 48, 19: 24, 20: 72, 21: 24, 22: 48, 23: 24, 25: 48} alpha=(577, False) =4.007(q-1)^2 [401s]
+q=13 III a^3: |V|=1872 e=8064 e/|V|=4.308 comps=1 sizes=[1872] degs={6: 144, 7: 288, 8: 576, 10: 864} alpha=(477, False) =3.312(q-1)^2 [401s]
+q=13 II e+a^3: |V|=1872 e=8064 e/|V|=4.308 comps=1 sizes=[1872] degs={4: 24, 5: 216, 6: 96, 7: 264, 8: 408, 9: 216, 10: 264, 11: 144, 12: 144, 13: 24, 14: 48, 16: 24} alpha=(527, False) =3.660(q-1)^2 [401s]
+q=13 I Q+a^3: |V|=1872 e=8496 e/|V|=4.538 comps=1 sizes=[1872] degs={1: 12, 4: 36, 5: 96, 6: 156, 7: 252, 8: 300, 9: 192, 10: 300, 11: 192, 12: 132, 13: 84, 14: 84, 15: 12, 16: 24} alpha=(545, False) =3.785(q-1)^2 [401s]
+
+[exited with code 0]
+
+## all5
+=== round11b_survey.py all5 ===
+  q=5 class III (all f mod affine): 125 f's; alpha(G_O)/(q-1)^2: min 1.000, mean 2.728, max 3.000  (|V|/(q-1)^2 = 5);  all optimal: True
+     argmax f = (0, 0, 0, 0, 1)  value 48  edges 128
+     argmin f = (0, 0, 0, 0, 0)  value 16  edges 400
+     histogram alpha(G_O): {16: 1, 40: 64, 48: 60}
+  q=5 class II (all f mod affine): 125 f's; alpha(G_O)/(q-1)^2: min 1.000, mean 2.828, max 3.750  (|V|/(q-1)^2 = 5);  all optimal: True
+     argmax f = (0, 0, 1, 3, 1)  value 60  edges 40
+     argmin f = (0, 0, 0, 0, 0)  value 16  edges 160
+     histogram alpha(G_O): {16: 1, 36: 10, 40: 40, 48: 50, 52: 20, 60: 4}
+  q=5 class I (all f mod affine): 125 f's; alpha(G_O)/(q-1)^2: min 2.000, mean 2.772, max 3.125  (|V|/(q-1)^2 = 5);  all optimal: True
+     argmax f = (0, 0, 0, 0, 1)  value 50  edges 56
+     argmin f = (0, 0, 2, 4, 1)  value 32  edges 136
+     histogram alpha(G_O): {32: 2, 36: 4, 38: 8, 40: 10, 42: 16, 44: 16, 45: 8, 46: 32, 48: 13, 50: 16}
+[3s]
+
+## orbits7
+=== round11b_survey.py orbits7 ===
+  q=7 class III: group size 252, 86 orbits on f mod affine (total 16807 = 7^5)
+  q=7 class III (orbit representatives): 86 f's; alpha(G_O)/(q-1)^2: min 1.000, mean 3.033, max 3.667  (|V|/(q-1)^2 = 7);  all optimal: True
+     argmax f = (0, 0, 0, 1, 0, 4, 2)  value 132  edges 360
+     argmin f = (0, 0, 0, 0, 0, 0, 0)  value 36  edges 3276
+     orbit-size-weighted mean alpha/(q-1)^2 = 3.071
+     symmetry check: 58 random orbit elements, alpha(G_O) differs from its representative in 0 cases
+     histogram (weighted by orbit size) alpha(G_O): {36: 1, 90: 42, 93: 126, 96: 132, 97: 126, 98: 378, 100: 504, 102: 882, 104: 630, 105: 1134, 106: 126, 107: 504, 108: 1932, 109: 756, 110: 1386, 111: 1260, 112: 882, 113: 1260, 114: 1176, 115: 504, 116: 252, 120: 1806, 123: 252, 124: 252, 126: 462, 132: 42}
+  q=7 class II: group size 126, 150 orbits on f mod affine (total 16807 = 7^5)
+  q=7 class II (orbit representatives): 150 f's; alpha(G_O)/(q-1)^2: min 1.000, mean 3.156, max 3.833  (|V|/(q-1)^2 = 7);  all optimal: True
+     argmax f = (0, 0, 0, 1, 4, 0, 2)  value 138  edges 324
+     argmin f = (0, 0, 0, 0, 0, 0, 0)  value 36  edges 756
+     orbit-size-weighted mean alpha/(q-1)^2 = 3.186
+     symmetry check: 60 random orbit elements, alpha(G_O) differs from its representative in 0 cases
+     histogram (weighted by orbit size) alpha(G_O): {36: 1, 90: 63, 94: 126, 96: 147, 100: 189, 102: 231, 103: 42, 105: 252, 106: 126, 107: 378, 108: 1197, 109: 504, 110: 756, 111: 1008, 112: 1302, 113: 252, 114: 1260, 115: 630, 116: 1512, 117: 924, 118: 1260, 119: 756, 120: 1407, 121: 252, 122: 882, 123: 294, 124: 252, 125: 252, 126: 6, 127: 252, 128: 126, 133: 126, 138: 42}
+  q=7 class I: group size 18, 967 orbits on f mod affine (total 16807 = 7^5)
+  q=7 class I (orbit representatives): 967 f's; alpha(G_O)/(q-1)^2: min 2.417, mean 3.193, max 3.722  (|V|/(q-1)^2 = 7);  all optimal: True
+     argmax f = (0, 0, 0, 0, 1, 0, 6)  value 134  edges 376
+     argmin f = (0, 0, 1, 2, 3, 4, 5)  value 87  edges 672
+     orbit-size-weighted mean alpha/(q-1)^2 = 3.198
+     symmetry check: 60 random orbit elements, alpha(G_O) differs from its representative in 0 cases
+     histogram (weighted by orbit size) alpha(G_O): {87: 6, 100: 36, 101: 9, 102: 69, 103: 54, 104: 171, 105: 90, 106: 261, 107: 348, 108: 679, 109: 369, 110: 873, 111: 702, 112: 1518, 113: 558, 114: 1962, 115: 798, 116: 1998, 117: 738, 118: 1806, 119: 540, 120: 1143, 121: 351, 122: 672, 123: 342, 124: 342, 125: 36, 126: 132, 127: 72, 128: 72, 129: 6, 131: 18, 132: 18, 134: 18}
+[55s]
+
+## search_9
+=== round11b_search.py q=9 steps=25 restarts=3 ===
+  q=9 class III: start a^2 -> greedy lower bound 259 = 4.047(q-1)^2 (edges 1360) f=(0, 0, 1, 2, 8, 6, 2, 3, 6)  [1s]
+  q=9 class III: start random -> greedy lower bound 264 = 4.125(q-1)^2 (edges 1408) f=(0, 0, 5, 5, 1, 3, 4, 7, 6)  [2s]
+  q=9 class III: start random -> greedy lower bound 264 = 4.125(q-1)^2 (edges 1408) f=(0, 0, 3, 5, 3, 2, 5, 0, 8)  [2s]
+  q=9 class III: start random -> greedy lower bound 255 = 3.984(q-1)^2 (edges 1408) f=(0, 0, 1, 1, 7, 3, 8, 3, 7)  [3s]
+  q=9 class III: BEST f=(0, 0, 5, 5, 1, 3, 4, 7, 6): MILP alpha(G_O) = 264 (optimal) = 4.125(q-1)^2;  |V|/(q-1)^2 = 9  [3s]
+  q=9 class II: start a^2 -> greedy lower bound 280 = 4.375(q-1)^2 (edges 1488) f=(0, 0, 1, 2, 6, 5, 1, 3, 6)  [4s]
+  q=9 class II: start random -> greedy lower bound 280 = 4.375(q-1)^2 (edges 1488) f=(0, 0, 1, 8, 4, 1, 2, 3, 8)  [4s]
+  q=9 class II: start random -> greedy lower bound 252 = 3.938(q-1)^2 (edges 1376) f=(0, 0, 4, 8, 0, 5, 0, 7, 2)  [4s]
+  q=9 class II: start random -> greedy lower bound 257 = 4.016(q-1)^2 (edges 1464) f=(0, 0, 6, 8, 1, 6, 7, 7, 6)  [5s]
+  q=9 class II: BEST f=(0, 0, 1, 2, 6, 5, 1, 3, 6): MILP alpha(G_O) = 280 (optimal) = 4.375(q-1)^2;  |V|/(q-1)^2 = 9  [5s]
+  q=9 class I: start a^2 -> greedy lower bound 252 = 3.938(q-1)^2 (edges 1264) f=(0, 0, 1, 4, 7, 0, 2, 0, 6)  [5s]
+  q=9 class I: start random -> greedy lower bound 247 = 3.859(q-1)^2 (edges 1376) f=(0, 0, 1, 5, 0, 2, 8, 1, 0)  [6s]
+  q=9 class I: start random -> greedy lower bound 255 = 3.984(q-1)^2 (edges 1432) f=(0, 0, 8, 8, 6, 2, 0, 4, 2)  [6s]
+  q=9 class I: start random -> greedy lower bound 247 = 3.859(q-1)^2 (edges 1372) f=(0, 0, 1, 6, 8, 7, 2, 1, 1)  [7s]
+  q=9 class I: BEST f=(0, 0, 8, 8, 6, 2, 0, 4, 2): MILP alpha(G_O) = 256 (optimal) = 4.000(q-1)^2;  |V|/(q-1)^2 = 9  [8s]
+
+## search_11
+=== round11b_search.py q=11 steps=25 restarts=3 ===
+  q=11 class III: start a^2 -> greedy lower bound 456 = 4.560(q-1)^2 (edges 3220) f=(0, 0, 4, 1, 5, 1, 3, 5, 3, 4, 1)  [1s]
+  q=11 class III: start random -> greedy lower bound 454 = 4.540(q-1)^2 (edges 3040) f=(0, 0, 0, 4, 10, 2, 7, 2, 6, 7, 5)  [3s]
+  q=11 class III: start random -> greedy lower bound 460 = 4.600(q-1)^2 (edges 3080) f=(0, 0, 7, 6, 1, 0, 1, 9, 2, 4, 7)  [4s]
+  q=11 class III: start random -> greedy lower bound 460 = 4.600(q-1)^2 (edges 3080) f=(0, 0, 10, 2, 7, 9, 2, 7, 7, 7, 2)  [6s]
+  q=11 class III: BEST f=(0, 0, 7, 6, 1, 0, 1, 9, 2, 4, 7): MILP alpha(G_O) = 460 (upper bound 471) = 4.600(q-1)^2;  |V|/(q-1)^2 = 11  [126s]
+  q=11 class II: start a^2 -> greedy lower bound 399 = 3.990(q-1)^2 (edges 3688) f=(0, 0, 4, 9, 5, 3, 3, 5, 9, 4, 1)  [127s]
+  q=11 class II: start random -> greedy lower bound 393 = 3.930(q-1)^2 (edges 3676) f=(0, 0, 2, 5, 9, 7, 1, 0, 10, 0, 6)  [127s]
+  q=11 class II: start random -> greedy lower bound 401 = 4.010(q-1)^2 (edges 3620) f=(0, 0, 4, 10, 5, 7, 1, 3, 10, 9, 5)  [128s]
+  q=11 class II: start random -> greedy lower bound 406 = 4.060(q-1)^2 (edges 3780) f=(0, 0, 0, 7, 9, 10, 10, 0, 4, 3, 0)  [129s]
+  q=11 class II: BEST f=(0, 0, 0, 7, 9, 10, 10, 0, 4, 3, 0): MILP alpha(G_O) = 400 (upper bound 431) = 4.000(q-1)^2;  |V|/(q-1)^2 = 11  [249s]
+  q=11 class I: start a^2 -> greedy lower bound 400 = 4.000(q-1)^2 (edges 3580) f=(0, 0, 5, 9, 5, 3, 7, 1, 9, 4, 4)  [251s]
+  q=11 class I: start random -> greedy lower bound 401 = 4.010(q-1)^2 (edges 3644) f=(0, 0, 10, 0, 7, 6, 2, 3, 2, 5, 1)  [252s]
+  q=11 class I: start random -> greedy lower bound 386 = 3.860(q-1)^2 (edges 3740) f=(0, 0, 10, 0, 3, 1, 7, 1, 3, 3, 5)  [252s]
+  q=11 class I: start random -> greedy lower bound 396 = 3.960(q-1)^2 (edges 3816) f=(0, 0, 8, 9, 2, 4, 0, 8, 7, 7, 1)  [253s]
+  q=11 class I: BEST f=(0, 0, 10, 0, 7, 6, 2, 3, 2, 5, 1): MILP alpha(G_O) = 398 (upper bound 440) = 3.980(q-1)^2;  |V|/(q-1)^2 = 11  [373s]
+
+## search_13
+=== round11b_search.py q=13 steps=25 restarts=3 ===
+  q=13 class III: start a^2 -> greedy lower bound 670 = 4.653(q-1)^2 (edges 7224) f=(0, 0, 7, 4, 3, 8, 2, 10, 12, 1, 7, 4, 3)  [7s]
+  q=13 class III: start random -> greedy lower bound 679 = 4.715(q-1)^2 (edges 7728) f=(0, 0, 8, 4, 6, 1, 2, 6, 4, 5, 7, 9, 6)  [9s]
+  q=13 class III: start random -> greedy lower bound 705 = 4.896(q-1)^2 (edges 6696) f=(0, 0, 1, 0, 10, 12, 11, 12, 3, 4, 0, 11, 9)  [15s]
+  q=13 class III: start random -> greedy lower bound 695 = 4.826(q-1)^2 (edges 7944) f=(0, 0, 3, 12, 5, 6, 3, 8, 4, 8, 2, 3, 9)  [19s]
+  q=13 class III: BEST f=(0, 0, 1, 0, 10, 12, 11, 12, 3, 4, 0, 11, 9): MILP alpha(G_O) = 650 (upper bound 779) = 4.514(q-1)^2;  |V|/(q-1)^2 = 13  [140s]
+  q=13 class II: start a^2 -> greedy lower bound 620 = 4.306(q-1)^2 (edges 7552) f=(0, 0, 4, 9, 2, 12, 9, 10, 11, 3, 9, 3, 1)  [145s]
+  q=13 class II: start random -> greedy lower bound 589 = 4.090(q-1)^2 (edges 8376) f=(0, 0, 1, 3, 0, 12, 11, 10, 11, 1, 4, 12, 4)  [149s]
+  q=13 class II: start random -> greedy lower bound 593 = 4.118(q-1)^2 (edges 8176) f=(0, 0, 8, 1, 8, 4, 10, 8, 8, 11, 0, 0, 9)  [153s]
+  q=13 class II: start random -> greedy lower bound 600 = 4.167(q-1)^2 (edges 7940) f=(0, 0, 8, 6, 11, 7, 2, 1, 12, 6, 12, 4, 1)  [157s]
+  q=13 class II: BEST f=(0, 0, 4, 9, 2, 12, 9, 10, 11, 3, 9, 3, 1): MILP alpha(G_O) = 549 (upper bound 726) = 3.812(q-1)^2;  |V|/(q-1)^2 = 13  [277s]
+  q=13 class I: start a^2 -> greedy lower bound 590 = 4.097(q-1)^2 (edges 8060) f=(0, 0, 3, 9, 3, 12, 10, 10, 12, 3, 9, 4, 1)  [279s]
+  q=13 class I: start random -> greedy lower bound 587 = 4.076(q-1)^2 (edges 8344) f=(0, 0, 9, 7, 2, 5, 4, 0, 2, 11, 6, 5, 2)  [282s]
+  q=13 class I: start random -> greedy lower bound 588 = 4.083(q-1)^2 (edges 8212) f=(0, 0, 11, 8, 5, 8, 1, 5, 8, 4, 11, 11, 12)  [285s]
+  q=13 class I: start random -> greedy lower bound 604 = 4.194(q-1)^2 (edges 8024) f=(0, 0, 3, 1, 8, 6, 3, 5, 8, 0, 7, 9, 11)  [292s]
+  q=13 class I: BEST f=(0, 0, 3, 1, 8, 6, 3, 5, 8, 0, 7, 9, 11): MILP alpha(G_O) = 494 (upper bound 708) = 3.431(q-1)^2;  |V|/(q-1)^2 = 13  [412s]
+
+## lower
+q=5 0     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [48, 48, 48, 48, 48] -> 'red = slope a0' 2+2-free for a0 in []
+q=5 e     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [16, 16, 16, 16, 16] -> 'red = slope a0' 2+2-free for a0 in []
+q=5 Q     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [0, 8, 8, 8, 8] -> 'red = slope a0' 2+2-free for a0 in [0]
+q=5 a^2   : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [0, 0, 0, 0, 0] -> 'red = slope a0' 2+2-free for a0 in [0, 1, 2, 3, 4]
+q=5 e+a^2 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [8, 8, 8, 8, 8] -> 'red = slope a0' 2+2-free for a0 in []
+q=5 Q+a^2 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [16, 4, 4, 4, 4] -> 'red = slope a0' 2+2-free for a0 in []
+q=5 a^3   : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [16, 8, 8, 8, 8] -> 'red = slope a0' 2+2-free for a0 in []
+q=5 e+a^3 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [32, 4, 4, 4, 4] -> 'red = slope a0' 2+2-free for a0 in []
+q=5 Q+a^3 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [8, 8, 8, 8, 8] -> 'red = slope a0' 2+2-free for a0 in []
+q=7 0     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [180, 180, 180, 180, 180, 180, 180] -> 'red = slope a0' 2+2-free for a0 in []
+q=7 e     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [36, 36, 36, 36, 36, 36, 36] -> 'red = slope a0' 2+2-free for a0 in []
+q=7 Q     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [0, 24, 24, 24, 24, 24, 24] -> 'red = slope a0' 2+2-free for a0 in [0]
+q=7 a^2   : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [0, 0, 0, 0, 0, 0, 0] -> 'red = slope a0' 2+2-free for a0 in [0, 1, 2, 3, 4, 5, 6]
+q=7 e+a^2 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [24, 24, 24, 24, 24, 24, 24] -> 'red = slope a0' 2+2-free for a0 in []
+q=7 Q+a^2 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [36, 32, 32, 32, 32, 32, 32] -> 'red = slope a0' 2+2-free for a0 in []
+q=7 a^3   : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [36, 24, 24, 24, 24, 24, 24] -> 'red = slope a0' 2+2-free for a0 in []
+q=7 e+a^3 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [84, 16, 16, 16, 16, 16, 16] -> 'red = slope a0' 2+2-free for a0 in []
+q=7 Q+a^3 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [24, 16, 16, 28, 16, 28, 28] -> 'red = slope a0' 2+2-free for a0 in []
+q=9 0     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [448, 448, 448, 448, 448, 448, 448, 448, 448] -> 'red = slope a0' 2+2-free for a0 in []
+q=9 e     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [64, 64, 64, 64, 64, 64, 64, 64, 64] -> 'red = slope a0' 2+2-free for a0 in []
+q=9 Q     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [0, 48, 48, 48, 48, 48, 48, 48, 48] -> 'red = slope a0' 2+2-free for a0 in [0]
+q=9 a^2   : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [0, 0, 0, 0, 0, 0, 0, 0, 0] -> 'red = slope a0' 2+2-free for a0 in [0, 1, 2, 3, 4, 5, 6, 7, 8]
+q=9 e+a^2 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [48, 48, 48, 48, 48, 48, 48, 48, 48] -> 'red = slope a0' 2+2-free for a0 in []
+q=9 Q+a^2 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [48, 60, 60, 60, 60, 60, 60, 60, 60] -> 'red = slope a0' 2+2-free for a0 in []
+q=9 a^3   : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [64, 64, 64, 64, 64, 64, 64, 64, 64] -> 'red = slope a0' 2+2-free for a0 in []
+q=9 e+a^3 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [160, 160, 160, 160, 160, 160, 160, 160, 160] -> 'red = slope a0' 2+2-free for a0 in []
+q=9 Q+a^3 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [48, 36, 36, 36, 48, 48, 36, 48, 48] -> 'red = slope a0' 2+2-free for a0 in []
+q=11 0     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [900, 900, 900, 900, 900, 900, 900, 900, 900, 900, 900] -> 'red = slope a0' 2+2-free for a0 in []
+q=11 e     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100] -> 'red = slope a0' 2+2-free for a0 in []
+q=11 Q     : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [0, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80] -> 'red = slope a0' 2+2-free for a0 in [0]
+q=11 a^2   : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] -> 'red = slope a0' 2+2-free for a0 in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+q=11 e+a^2 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80] -> 'red = slope a0' 2+2-free for a0 in []
+q=11 Q+a^2 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [80, 72, 72, 72, 72, 72, 72, 72, 72, 72, 72] -> 'red = slope a0' 2+2-free for a0 in []
+q=11 a^3   : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [100, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80] -> 'red = slope a0' 2+2-free for a0 in []
+q=11 e+a^3 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [260, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64] -> 'red = slope a0' 2+2-free for a0 in []
+q=11 Q+a^3 : quadrilaterals through O with an opposite pair of equal slope a0, per a0: [80, 68, 124, 68, 68, 68, 124, 124, 124, 68, 124] -> 'red = slope a0' 2+2-free for a0 in []
+
+## A1
+=== round11b_almost.py A1 ===
+q=5 random: |S(alpha)| = 1 of 125; closed under composition: True
+q=5 hom + one changed line: |S(alpha)| = 5 of 125; closed under composition: True
+q=5 hom + change on plane a=0: |S(alpha)| = 1 of 125; closed under composition: True
+q=7 random: |S(alpha)| = 1 of 343; closed under composition: True
+q=7 hom + one changed line: |S(alpha)| = 7 of 343; closed under composition: True
+q=7 hom + change on plane a=0: |S(alpha)| = 1 of 343; closed under composition: True
+q=9: dim of alpha homogeneous w.r.t. Heis (all): 12
+q=9: dim of alpha homogeneous w.r.t. S_x = {x0 in F_3}: 12
+q=9: dim of alpha homogeneous w.r.t. S_y = {y0 in F_3}: 14
+q=9: dim of alpha homogeneous w.r.t. <b+1,b+w,e+1,g_1,g_w>: 12
+[4s]
+
+## A3
+=== round11b_almost.py A3 ===
+q=9, S_y-homogeneous kernel dimension 14
+   non-homogeneous S_y-homogeneous alpha #1: |S(alpha)| = 243 = q^3/3; depends on ['a', 'b']; (y0, e(G_X0), alpha(G_X0)) on the 3 cosets: [(0, 10512, 129), (3, 13200, 74), (6, 13200, 74)]
+
+## A2
+=== round11b_almost.py A2 ===
+q=7 rho=0.000: good tau  343.0/343, mean defect 0.000; alpha(G_X0)/(q-1)^2 over 4x12 base points: mean 3.312, min 3.194, max 3.444
+q=7 rho=0.002: good tau  175.0/343, mean defect 0.003; alpha(G_X0)/(q-1)^2 over 4x12 base points: mean 3.312, min 3.194, max 3.444
+q=7 rho=0.010: good tau    1.0/343, mean defect 0.016; alpha(G_X0)/(q-1)^2 over 4x12 base points: mean 3.311, min 3.167, max 3.472
+q=7 rho=0.030: good tau    1.0/343, mean defect 0.045; alpha(G_X0)/(q-1)^2 over 4x12 base points: mean 3.306, min 3.167, max 3.472
+q=7 rho=0.100: good tau    1.0/343, mean defect 0.155; alpha(G_X0)/(q-1)^2 over 4x12 base points: mean 3.303, min 3.139, max 3.472
+q=7 rho=0.300: good tau    1.0/343, mean defect 0.423; alpha(G_X0)/(q-1)^2 over 4x12 base points: mean 3.269, min 3.028, max 3.472
+q=7 rho=1.000: good tau    1.0/343, mean defect 0.792; alpha(G_X0)/(q-1)^2 over 4x12 base points: mean 3.263, min 3.111, max 3.417
+[14s]
+
+## coord
+q=5 tau=1: homogeneous True; e(G_O)=48 predicted 48 (True); edge counts at sampled base points [48]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=40
+q=5 tau=2: homogeneous True; e(G_O)=128 predicted 128 (True); edge counts at sampled base points [128]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=40
+q=5 tau=3: homogeneous True; e(G_O)=128 predicted 128 (True); edge counts at sampled base points [128]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=40
+q=5 tau=4: homogeneous True; e(G_O)=48 predicted 48 (True); edge counts at sampled base points [48]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=40
+q=5 alpha=-ab: |S(alpha)| = 25 = q^2 (only x0 = 0); per x0: (edge counts over (y0,w0), G_X0 == G_O[-ab + x0 a^2]) = {0: ([0], True), 1: ([80], True), 2: ([80], True), 3: ([80], True), 4: ([80], True)}
+q=7 tau=1: homogeneous True; e(G_O)=612 predicted 612 (True); edge counts at sampled base points [612]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=126
+q=7 tau=2: homogeneous True; e(G_O)=612 predicted 612 (True); edge counts at sampled base points [612]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=126
+q=7 tau=3: homogeneous True; e(G_O)=360 predicted 360 (True); edge counts at sampled base points [360]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=126
+q=7 tau=4: homogeneous True; e(G_O)=612 predicted 612 (True); edge counts at sampled base points [612]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=126
+q=7 tau=5: homogeneous True; e(G_O)=360 predicted 360 (True); edge counts at sampled base points [360]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=126
+q=7 tau=6: homogeneous True; e(G_O)=360 predicted 360 (True); edge counts at sampled base points [360]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=126
+q=7 alpha=-ab: |S(alpha)| = 49 = q^2 (only x0 = 0); per x0: (edge counts over (y0,w0), G_X0 == G_O[-ab + x0 a^2]) = {0: ([0], True), 1: ([462], True), 2: ([462], True), 3: ([462], True), 4: ([462], True), 5: ([462], True), 6: ([462], True)}
+q=9 tau=1: homogeneous True; e(G_O)=1920 predicted 1920 (True); edge counts at sampled base points [1920]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True; alpha(G_O)=256
+q=9 tau=2: homogeneous True; e(G_O)=1920 predicted 1920 (True); edge counts at sampled base points [1920]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True
+q=9 tau=3: homogeneous True; e(G_O)=1920 predicted 1920 (True); edge counts at sampled base points [1920]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True
+q=9 tau=4: homogeneous True; e(G_O)=1344 predicted 1344 (True); edge counts at sampled base points [1344]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True
+q=9 tau=5: homogeneous True; e(G_O)=1344 predicted 1344 (True); edge counts at sampled base points [1344]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True
+q=9 tau=6: homogeneous True; e(G_O)=1920 predicted 1920 (True); edge counts at sampled base points [1920]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True
+q=9 tau=7: homogeneous True; e(G_O)=1344 predicted 1344 (True); edge counts at sampled base points [1344]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True
+q=9 tau=8: homogeneous True; e(G_O)=1344 predicted 1344 (True); edge counts at sampled base points [1344]; (s,u,m)->(mu s,u,mu m) automorphism for all mu: True
+q=9 alpha=-ab: |S(alpha)| = 81 = q^2 (only x0 = 0); per x0: (edge counts over (y0,w0), G_X0 == G_O[-ab + x0 a^2]) = {0: ([0], True), 1: ([1584], True), 2: ([1584], True), 3: ([1584], True), 4: ([1584], True), 5: ([1584], True), 6: ([1584], True), 7: ([1584], True), 8: ([1584], True)}
+
+## A3 note: run stopped by its 600 s timeout after the first example (second MILP); the first example is complete.
+## lowdeg = /tmp/r11b_t3.py (low-degree normal forms; MILP time limit 400 s per component; '(v, False)' = incumbent only)
+
+## fiber (round11b_fiber.py)
+q=5 random f #0: four-time edges (definition) 80, fibre collision pairs 80, equal True
+q=5 random f #1: four-time edges (definition) 32, fibre collision pairs 32, equal True
+q=5 random f #2: four-time edges (definition) 32, fibre collision pairs 32, equal True
+q=7 random f #0: four-time edges (definition) 348, fibre collision pairs 348, equal True
+q=7 random f #1: four-time edges (definition) 336, fibre collision pairs 336, equal True
+q=7 random f #2: four-time edges (definition) 216, fibre collision pairs 216, equal True
+q=9 random f #0: four-time edges (definition) 1456, fibre collision pairs 1456, equal True
+q=9 random f #1: four-time edges (definition) 1296, fibre collision pairs 1296, equal True
+q=9 random f #2: four-time edges (definition) 1424, fibre collision pairs 1424, equal True
+q=11 random f #0: four-time edges (definition) 3820, fibre collision pairs 3820, equal True
+q=11 random f #1: four-time edges (definition) 3980, fibre collision pairs 3980, equal True
+q=11 random f #2: four-time edges (definition) 3400, fibre collision pairs 3400, equal True

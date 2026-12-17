@@ -1,0 +1,4 @@
+q=13: base deg avg 8.46; max offdiag 2-walks=5; max offdiag 3-walks=66 (q=13); mean 3-walks=4.842; #pairs with 3-walks > 2q: 304; tr(T1^6)/q^6=0.266
+q=19: base deg avg 14.32; max offdiag 2-walks=6; max offdiag 3-walks=83 (q=19); mean 3-walks=9.736; #pairs with 3-walks > 2q: 2544; tr(T1^6)/q^6=0.388
+q=23: base deg avg 18.26; max offdiag 2-walks=6; max offdiag 3-walks=120 (q=23); mean 3-walks=13.232; #pairs with 3-walks > 2q: 5694; tr(T1^6)/q^6=0.448
+q=31: base deg avg 26.19; max offdiag 2-walks=7; max offdiag 3-walks=166 (q=31); mean 3-walks=20.713; #pairs with 3-walks > 2q: 19202; tr(T1^6)/q^6=0.551

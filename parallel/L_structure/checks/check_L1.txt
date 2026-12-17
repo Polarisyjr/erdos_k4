@@ -1,0 +1,6 @@
+p=13 config0 phi=majority: |Y|=13 |E|=142 |Q|=1776 bound 12|D||E|=22152 quadruples missing E: 0
+p=13 config0 phi=random: |Y|=13 |E|=165 |Q|=1728 bound 12|D||E|=25740 quadruples missing E: 0
+p=13 config1 phi=majority: |Y|=13 |E|=145 |Q|=1608 bound 12|D||E|=22620 quadruples missing E: 0
+p=13 config1 phi=random: |Y|=13 |E|=164 |Q|=1704 bound 12|D||E|=25584 quadruples missing E: 0
+p=13 config2 phi=majority: |Y|=7 |E|=0 |Q|=0 bound 12|D||E|=0 quadruples missing E: 0
+p=13 config2 phi=random: |Y|=7 |E|=84 |Q|=636 bound 12|D||E|=13104 quadruples missing E: 0

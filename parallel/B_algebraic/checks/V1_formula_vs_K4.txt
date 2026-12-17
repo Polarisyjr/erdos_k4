@@ -1,0 +1,55 @@
+p=5 a2+e                         X0=(0, 0, 0) edges=40 ok
+p=5 a2+e                         X0=(3, 3, 4) edges=40 ok
+p=5 a2+e                         X0=(1, 2, 1) edges=40 ok
+p=5 P1: b2-ae+c a2 (2c nonsq)    X0=(0, 0, 0) edges=48 ok
+p=5 P1: b2-ae+c a2 (2c nonsq)    X0=(0, 3, 4) edges=48 ok
+p=5 P1: b2-ae+c a2 (2c nonsq)    X0=(0, 1, 2) edges=48 ok
+p=5 alphaQ                       X0=(0, 0, 0) edges=48 ok
+p=5 alphaQ                       X0=(3, 4, 1) edges=48 ok
+p=5 alphaQ                       X0=(2, 2, 4) edges=48 ok
+p=5 -ab                          X0=(0, 0, 0) edges=0 ok
+p=5 -ab                          X0=(4, 0, 3) edges=80 ok
+p=5 -ab                          X0=(1, 3, 3) edges=80 ok
+p=5 e2-n a2                      X0=(0, 0, 0) edges=0 ok
+p=5 e2-n a2                      X0=(2, 0, 3) edges=48 ok
+p=5 e2-n a2                      X0=(4, 0, 1) edges=48 ok
+p=5 alpha0                       X0=(0, 0, 0) edges=0 ok
+p=5 alpha0                       X0=(3, 0, 3) edges=74 ok
+p=5 alpha0                       X0=(0, 2, 4) edges=33 ok
+p=5 rand quad 0                  X0=(0, 0, 0) edges=88 ok
+p=5 rand quad 0                  X0=(1, 1, 4) edges=128 ok
+p=5 rand quad 0                  X0=(1, 0, 1) edges=128 ok
+p=5 rand quad 1                  X0=(0, 0, 0) edges=95 ok
+p=5 rand quad 1                  X0=(3, 4, 2) edges=48 ok
+p=5 rand quad 1                  X0=(4, 2, 3) edges=88 ok
+p=5 rand cubic                   X0=(0, 0, 0) edges=78 ok
+p=5 rand cubic                   X0=(0, 3, 4) edges=86 ok
+p=5 rand cubic                   X0=(1, 4, 4) edges=76 ok
+p=7 a2+e                         X0=(0, 0, 0) edges=336 ok
+p=7 a2+e                         X0=(6, 6, 6) edges=336 ok
+p=7 a2+e                         X0=(2, 0, 6) edges=336 ok
+p=7 P1: b2-ae+c a2 (2c nonsq)    X0=(0, 0, 0) edges=360 ok
+p=7 P1: b2-ae+c a2 (2c nonsq)    X0=(6, 0, 3) edges=360 ok
+p=7 P1: b2-ae+c a2 (2c nonsq)    X0=(0, 6, 6) edges=360 ok
+p=7 alphaQ                       X0=(0, 0, 0) edges=360 ok
+p=7 alphaQ                       X0=(0, 6, 4) edges=360 ok
+p=7 alphaQ                       X0=(1, 2, 2) edges=360 ok
+p=7 -ab                          X0=(0, 0, 0) edges=0 ok
+p=7 -ab                          X0=(2, 4, 1) edges=462 ok
+p=7 -ab                          X0=(5, 2, 5) edges=462 ok
+p=7 e2-n a2                      X0=(0, 0, 0) edges=420 ok
+p=7 e2-n a2                      X0=(5, 2, 3) edges=360 ok
+p=7 e2-n a2                      X0=(3, 0, 0) edges=360 ok
+p=7 alpha0                       X0=(0, 0, 0) edges=0 ok
+p=7 alpha0                       X0=(3, 6, 1) edges=479 ok
+p=7 alpha0                       X0=(2, 0, 2) edges=437 ok
+p=7 rand quad 0                  X0=(0, 0, 0) edges=360 ok
+p=7 rand quad 0                  X0=(4, 3, 6) edges=360 ok
+p=7 rand quad 0                  X0=(0, 1, 0) edges=360 ok
+p=7 rand quad 1                  X0=(0, 0, 0) edges=360 ok
+p=7 rand quad 1                  X0=(5, 1, 3) edges=486 ok
+p=7 rand quad 1                  X0=(5, 4, 5) edges=486 ok
+p=7 rand cubic                   X0=(0, 0, 0) edges=453 ok
+p=7 rand cubic                   X0=(1, 5, 6) edges=448 ok
+p=7 rand cubic                   X0=(5, 4, 3) edges=425 ok
+V1 summary: 54/54 agree

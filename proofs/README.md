@@ -2,6 +2,57 @@
 
 ## 当前阅读入口
 
+一般四维线族的后续证明稿，尚待独立复核。
+
+- [二次锥上六个方向对的联合计数](conlon_cone_six_pairs.md)在特征二将任意偏移的高保留率门槛降到 $2/3$。在奇特征下，需要高度平均后的共同非零频率质量趋零。仍未覆盖小保留率。
+- [二次锥的相交算子和方差](conlon_cone_mixing.md)在所有特征下把两行碰撞压至 $O_\eta(q^5)$，得到各类均值零空间的 $O_\eta(q^{15/8})$ 谱界。§6 给出逐对相关的均方主项。[核查脚本](../experiments/verify_cone_mixing.py)检验坐标、迹、方差投影和六对不等式。
+- [全部素数幂的光滑二次面切超平面上界](conlon_smooth_tangent_all_fields.md)给出 $o(q^4)$ 的候选证明，允许任意偏移与删线。新增[平面内大记录](conlon_tangent_plane_records.md)处理特征二的极线退化，[平方阶子域模型](conlon_square_subgeometry.md)用三次分对处理分裂面。尚未覆盖一般宿主。
+- [逐片任选圆锥曲线的切线平移](conlon_free_tangent_slices.md)将正比例覆盖归约到同一个二次锥上任意偏移的情形，依赖上述光滑面证明。
+- [反射增长与方向集中](conlon_reflection_growth.md)给出任意素数幂下的反射平均界。[素域及部分扩域的光滑切超平面上界](conlon_prime_tangent.md)给出更强的 $O(q^{4-c})$ 候选证明，§8 覆盖奇特征非平方阶域以及奇特征椭圆面。
+- [跨三维截面的曲面与相交对](conlon_slice_surface_transfer.md)给出逐片任选曲面时的相交对主项下界。§5 的完整相交图负特征空间估计无需曲面假设，§6 说明与一般猜想的缺口。
+- [容器与极值问题的逻辑关系](../notes/conlon_container_scope.md)说明与猜想等价的过饱和量级和当前的缺口。
+- [截面外预测](conlon_external_slices.md)允许逐线删去所指定截面的内部样本。§3 给出一般线族加权相交矩阵的上界。
+- [无标记稀抽样覆盖](conlon_thin_closure.md)将所需样本数降到 $O_\eta(q^{8/3}(\log q)^{1/3})$，并给出同一筛选规则的独立抽样下限。
+- [有限中心预测](conlon_center_prediction.md)用不超过上述规模的样本，在样本没用过的中心上各列出 $O_\eta(q)$ 条候选线。若各中心独立选取，允许同一中心内任意相关，则边际保留率 $o(1)$ 的宿主以高概率满足 $M=o(q^4)$。
+
+- [闭合四边形的例外线和小样本覆盖](conlon_closure_containers.md)独立于扩域方法。固定 $\eta>0$，由 $O_\eta(q^3\log q)$ 条带标记样本线恢复一个大小 $O_\eta(q^4)$ 的集合，覆盖除至多 $\eta q^4$ 条外的原线。
+- [四元多项式反集中](conlon_secant_four_coordinates.md)用两次随机投影排除任意低次超曲面上的正比例聚集。
+- [有向边差的二阶矩](conlon_secant_edge_differences.md)和[全部编号的加性能量](conlon_secant_full_energy.md)分别给出 $O(q^6)$ 和 $O(q^8)$。
+- [两步路的稠密记录](conlon_secant_paths.md)给出没有重复端点差的一大批真实路径。
+- [秩一矩阵和的相对计数](conlon_secant_formal_sums.md)推出大多数保留路径有正比例的形式分解。
+- [方向差谱](conlon_secant_star_spectrum.md)和[固定两端的候选横截线](conlon_secant_real_connectors.md)给出另一条推导。对 $\gg q^8$ 个已有路径的端点对，各有 $\gg q^2$ 条环境直线能同时实现两段活跃差。仍缺原族选中其中一条的证明。
+
+- [一般线族的精确平面计数](conlon_exact_plane_loss.md)。次项从 $3q^3$ 降至 $\tfrac52 q^3$，另给出大线束不能饱和的估计。主项未改进。
+- [二次扩域上的保方向割线](conlon_extension_secants.md)。一般正密度反例给出稠密单射，割线图必须避开相邻异色四环。§5 的存在性尚未证明。
+
+- [P2 自审及 P3 路线](../notes/conlon_p2_review_and_p3.md)。大特征长稿的关键推导与小特征缺口。
+- [扩域 LS2 反例与同一折点的相容性](conlon_ls2_frobenius_and_turns.md)。构造满独立集，再利用不同入射线读同一张星表排除这种模板在整体占正比例。
+- [加权三方向插值](conlon_weighted_star_agreement.md)。证明 11a 的稳健刚性 (R)，并保留任意真实子族的权重。
+- [奇特征的 $a^{p^j+1}$ 加横向项](conlon_frobenius_plus_one.md)。补充候选证明，纯幂情形仍缺。
+
+- [固定次数且特征大于次数的斜率场](conlon_bounded_degree_large_characteristic.md)。候选定理，待独立审查。对 $p>D$，总次数至多 $D$ 的全部斜率场满足 $M\ll_D q^{4-1/20}$。§7 另含部分小特征，§8 列出复核重点。
+
+- [特征大于三的全部三次场](conlon_cubic_walks.md)。证明稿，待独立复核。用四步和五步路的常数域检验，得到一般三次 $M\ll q^{4-1/20}$、二元三次 $M\ll q^{4-1/12}$。§6 给出复核入口。
+
+- [一般端点的路数与全二次场](conlon_generic_walk_quadratics.md)。P1 及所有总次数至多二的斜率场。证明稿给出奇特征 $O(q^{4-1/12})$、特征二 $O(q^{4-1/20})$，绕过八阶迹的非支配分量，待独立复核。
+- [单片归约与高次子类](conlon_one_slice_high_degree.md)。使用 C 的引理 T。对某个允许方向恰为二次且横向 $e$ 导数不恒为零时得到同样的线数指数。§5 说明一般高次星的部分进展及缺口。
+- [C 复核和半密度反例](conlon_c_review_half.md)。单层 LS 在所有奇数域上失败。LS2 的扩域反例见上方新稿。
+
+- [A、B 复核及奇特征全二次场候选证明](conlon_ab_review_odd_quadratics.md)。新增 §5 的二步球面论证和 §6 的删点修正，目标为所有奇特征、总次数至多二的 $M(\mathcal F_\alpha)\ll q^{4-1/32}$。新增部分待独立复核。
+
+- [第十二轮 · 二次斜率场与三步路](conlon_quadratic_slice_test.md)。对奇特征 $Aa^2+Bab+Cb^2+He+La+Mb+N$ 给出 $O(q^{4-1/24})$ 的候选证明。核心例子是 $a^2+e$，见 §§4–7。一般斜率场仍未解决。
+- [第十二轮 · 一般线族的计数](conlon_packing_containers.md)。无四边形族总数的候选上界 $2^{O(q^4)}$，以及随机候选线和随机斜率表下的幂次节省。一般极值问题仍未解决。
+
+- [原图上的单片负二次型](conlon_single_slice_spectrum.md)。对一般反例，正比例三维片各自有一个零均值向量，在完整简单图上的 Rayleigh 商至多 $-c_\delta q^2$。允许对片内点度偏差作相对二范数 $O(q^{-1/100})$ 的调整。
+
+- [平行切片上的负二次型](conlon_parallel_slice_spectrum.md)。一般反例要求正比例的平行片对都有同一组末线产生的零均值负二次型。本稿 §7 的单片版本另有条件，见上方的加强稿。
+
+- [固定简单图上的切片负相关](conlon_simple_slice_graph.md)。可固定三组方向互斥的线和一张稠密简单图。正比例三维片的诱导子图都须在另两组的点度偏差之间产生 $\Omega_\delta(q^5)$ 的负相关。固定图版本见 §8，仍未排除这种相关。
+
+- [三维切片检测终点重合](conlon_slice_covariance.md)。若有正密度反例，去掉过大的平行类后，至少常数比例的三维片各有 $\Omega_\delta(q^5)$ 的平方和亏损。尚未排除这种亏损。
+
+- [一般反例的径向投影](conlon_radial_closure.md)。对正比例起点，任取足够多个非零倍率，其中两个不同倍率之比会给出大量红蓝路径匹配。四条边的方向已限制在三维。仍缺倍率恰为 $1$ 的匹配。
+
 - [一般反例的终点投影](conlon_endpoint_projection.md)。每个起点可以独立选终点的三维线性投影。存在一个染色使所有这些方案都产生 $\Omega_\delta(q^9)$ 个正反向投影匹配。尚缺原空间的精确闭合。
 
 - [素域上排除任意横截折点超平面](conlon_semilinear_centers.md) · [扩域中的切片](conlon_semilinear_slices.md)。新候选证明把一般域上的横截超平面集中归约到非平凡域自同构。素域上尚需处理其他类型的集中和折点分散。

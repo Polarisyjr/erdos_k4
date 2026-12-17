@@ -1,0 +1,48 @@
+=== verify_conlon_v10 (python3 -B experiments/verify_conlon_v10.py, Python 3.8.10, 2026-12-16) ===
+A1 q=2: 3 four-line sets with no three projectively concurrent, all contain a quadrilateral (all)
+A1 q=3: 162 four-line sets with no three projectively concurrent, all contain a quadrilateral (all)
+A1 q=4: 2040 four-line sets with no three projectively concurrent, all contain a quadrilateral (all)
+A1 q=5: 13500 four-line sets with no three projectively concurrent, all contain a quadrilateral (all)
+A1 q=7: 17876 four-line sets with no three projectively concurrent, all contain a quadrilateral (sample)
+A2 q=3: all 704 quadrilateral-free subsets of AG(2,3) lines are 'all but one projectively concurrent' (exhaustive)
+A2 q=4: 400 greedy maximal quadrilateral-free families (+5 subfamilies each) satisfy the planar lemma
+A2 q=5: 400 greedy maximal quadrilateral-free families (+5 subfamilies each) satisfy the planar lemma
+B q=3 n=3: greedy quadrilateral-free families (M=20, I=49, T=9) satisfy #paths=2(q-1)^2 I, collisions=6(q-2)T, T<=I, sum d^2=qM+2I
+B q=4 n=3: greedy quadrilateral-free families (M=30, I=73, T=9) satisfy #paths=2(q-1)^2 I, collisions=6(q-2)T, T<=I, sum d^2=qM+2I
+B q=5 n=3: greedy quadrilateral-free families (M=41, I=109, T=21) satisfy #paths=2(q-1)^2 I, collisions=6(q-2)T, T<=I, sum d^2=qM+2I
+B q=3 n=4: greedy quadrilateral-free families (M=89, I=334, T=29) satisfy #paths=2(q-1)^2 I, collisions=6(q-2)T, T<=I, sum d^2=qM+2I
+C1 q=3: sum_H n_H^2 = M(q^2+q+1)+M(M-1)+2qC on 3 random families of 150 lines in AG(4,3)
+C2 q=3: sum_H binom(s_LH,2)=binom(d_L,2) for 30 random lines with distinct planes
+D q=3: 25 random (B,x,v,h): planes in H through L are exactly graph(B+s h l(w)) (s in K) plus the vertical one; l(w) kills z and (0,v)
+D q=4: 25 random (B,x,v,h): planes in H through L are exactly graph(B+s h l(w)) (s in K) plus the vertical one; l(w) kills z and (0,v)
+D q=5: 25 random (B,x,v,h): planes in H through L are exactly graph(B+s h l(w)) (s in K) plus the vertical one; l(w) kills z and (0,v)
+D q=7: 25 random (B,x,v,h): planes in H through L are exactly graph(B+s h l(w)) (s in K) plus the vertical one; l(w) kills z and (0,v)
+D q=8: 25 random (B,x,v,h): planes in H through L are exactly graph(B+s h l(w)) (s in K) plus the vertical one; l(w) kills z and (0,v)
+D q=9: 25 random (B,x,v,h): planes in H through L are exactly graph(B+s h l(w)) (s in K) plus the vertical one; l(w) kills z and (0,v)
+E q=8: 8 right vertices with t^b=N(s), b in [2, 4]: dual left pairing satisfies [h']^b=M[w'] (and NOT [h']^(q/b)=M[w'] when b!=q/b), type stable under chart change, and t=N~(s^(q/b)) holds
+E q=9: 4 right vertices with t^b=N(s), b in [3]: dual left pairing satisfies [h']^b=M[w'] (and NOT [h']^(q/b)=M[w'] when b!=q/b), type stable under chart change, and t=N~(s^(q/b)) holds
+E q=16: 12 right vertices with t^b=N(s), b in [2, 4, 8]: dual left pairing satisfies [h']^b=M[w'] (and NOT [h']^(q/b)=M[w'] when b!=q/b), type stable under chart change, and t=N~(s^(q/b)) holds
+F1 p=2,3,5: {P homog deg R: P v^[R]=0} is 1-dim (R p-power <=27); {P deg b: P v=0} = D(v) w has dim b (b<=11)
+F2 q=4: kappa(T-a)^e - 1 = kappa(T-b)^e solvable (e<=q) only for e in [1, 2, 4]: all p-powers (core step of the pairing lemma)
+F2 q=8: kappa(T-a)^e - 1 = kappa(T-b)^e solvable (e<=q) only for e in [1, 2, 4, 8]: all p-powers (core step of the pairing lemma)
+F2 q=9: kappa(T-a)^e - 1 = kappa(T-b)^e solvable (e<=q) only for e in [1, 3, 9]: all p-powers (core step of the pairing lemma)
+F2 q=16: kappa(T-a)^e - 1 = kappa(T-b)^e solvable (e<=q) only for e in [1, 2, 4, 8, 16]: all p-powers (core step of the pairing lemma)
+F2 q=25: kappa(T-a)^e - 1 = kappa(T-b)^e solvable (e<=q) only for e in [1, 5, 25]: all p-powers (core step of the pairing lemma)
+F2 q=27: kappa(T-a)^e - 1 = kappa(T-b)^e solvable (e<=q) only for e in [1, 3, 9, 27]: all p-powers (core step of the pairing lemma)
+G q=8 a=2 b=2: max #directions where a degree-(b-1) column D_* has [D_*]=[h] (with [h]^a=M[w]) is 3 <= min(a(b-1)+1, b-1+q/a)=3
+G q=8 a=4 b=2: max #directions where a degree-(b-1) column D_* has [D_*]=[h] (with [h]^a=M[w]) is 3 <= min(a(b-1)+1, b-1+q/a)=3
+G q=9 a=3 b=2: max #directions where a degree-(b-1) column D_* has [D_*]=[h] (with [h]^a=M[w]) is 4 <= min(a(b-1)+1, b-1+q/a)=4
+G q=9 a=3 b=3: max #directions where a degree-(b-1) column D_* has [D_*]=[h] (with [h]^a=M[w]) is 5 <= min(a(b-1)+1, b-1+q/a)=5
+G q=16 a=2 b=2: max #directions where a degree-(b-1) column D_* has [D_*]=[h] (with [h]^a=M[w]) is 3 <= min(a(b-1)+1, b-1+q/a)=3
+G q=16 a=4 b=2: max #directions where a degree-(b-1) column D_* has [D_*]=[h] (with [h]^a=M[w]) is 5 <= min(a(b-1)+1, b-1+q/a)=5
+G q=16 a=8 b=2: max #directions where a degree-(b-1) column D_* has [D_*]=[h] (with [h]^a=M[w]) is 3 <= min(a(b-1)+1, b-1+q/a)=3
+H q=4: [s^r]G(U+sl,S+s^r eta)=[s^r]G(U+sl,S)+grad_S G.eta and (V+s y w)^r = V^r + s^r (y w)^r for r in p-powers <= p^2 (random)
+H q=3: [s^r]G(U+sl,S+s^r eta)=[s^r]G(U+sl,S)+grad_S G.eta and (V+s y w)^r = V^r + s^r (y w)^r for r in p-powers <= p^2 (random)
+H q=8: [s^r]G(U+sl,S+s^r eta)=[s^r]G(U+sl,S)+grad_S G.eta and (V+s y w)^r = V^r + s^r (y w)^r for r in p-powers <= p^2 (random)
+H q=9: [s^r]G(U+sl,S+s^r eta)=[s^r]G(U+sl,S)+grad_S G.eta and (V+s y w)^r = V^r + s^r (y w)^r for r in p-powers <= p^2 (random)
+I1 exponent identities: v10 delta=q^-1/1600 gives delta^16 q^5 = q^4.99, delta^25 q->inf, delta^3q^3>>q^5/2; v9 1/80 <-> 24/5; plane_review thresholds need delta q^(1/10) -> inf (boundary cases tight, rely on omega(1) slack)
+I2 plane_review: max over tested q=p^k of sum_(a,b) W(a,b)/q^0.9 = 211.5 (bounded; includes the (log q)^2 q^0.8 part)
+I3 plane_review §3 bookkeeping (monomials>2q^4, D_X+b(D+1)<m, cross-product degree < m/2) over p in 2,3,5,7, k<80, b=p^j<=sqrt q: 0 violations
+I4 v10 needs q^0.01 > (1+log2 q)^2, i.e. log2 q > 2234; finite q absorbed into the implied constant (purely asymptotic statement)
+ALL LOCAL CHECKS PASSED (no asymptotic statement is tested)
+elapsed 7.53s

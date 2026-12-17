@@ -1,0 +1,5 @@
+c = (r - u**3)/u   d = (t - v**3)/v
+OK   linear coefficients c=r/u-u^2, d=t/v-v^2 (sign consistent with paper)
+z^3 coeff: h0*(r*v - t*u - u**3*v + u*v**3)*(-h0*t*u + h0*u*v**3 + r*v - u**3*v)/(u**2*v**2)
+OK   z^3 coefficient = h(c-d)(c-dh)
+[stopped by referee after ~10 min under the 5-minute compute cap; Phi expansion checked by hand, see report]

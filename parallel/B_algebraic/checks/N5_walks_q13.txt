@@ -1,0 +1,3 @@
+e2-n a2 q=13 X0=(2, 3, 4): max offdiag N2=2; max offdiag N4=82 (q^2=169); #offdiag pairs N4>=3q: 26136 of 3502512; mean offdiag N4=3.866; sum N4^2 / q^8 = 0.312
+rand quad q=13 X0=(2, 3, 4): max offdiag N2=2; max offdiag N4=83 (q^2=169); #offdiag pairs N4>=3q: 13130 of 3502512; mean offdiag N4=3.429; sum N4^2 / q^8 = 0.256
+-ab q=13 X0=(2, 3, 4): max offdiag N2=2; max offdiag N4=95 (q^2=169); #offdiag pairs N4>=3q: 132600 of 3502512; mean offdiag N4=3.263; sum N4^2 / q^8 = 0.839

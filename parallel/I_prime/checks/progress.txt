@@ -1,0 +1,10 @@
+[phase0] read G/C/frobenius/weighted/status; setup I_prime
+[theory] moment-direction reformulation: independent iff lam - h*b0(s) injective on every line of direction (1,h,h^2) in (s,x,R)-space, lines in plane R=hx exempt; fold tables = h=inf direction
+[theory] Problem Q (b0=s^2, lam=2sx+t(x,R)) <=> t + y^2/h injective on every line R=rho0+h*y (h,rho0 != 0) in (y,R)-plane; <=> isotropic-free for split form dx*d(x^2)+dR*dt
+[numeric] check_reformulations.py: moment-line criterion == G translation == K^4 far points (q=7,11 random, 4 runs); Problem Q' twisted-line == translation at clique level (4 runs); full t=kappa x^3/R zero conflicts only q=7 kappa in{2,3,5}, q=11 kappa=1, none at q=13
+[theory] 4-cycle robust G4 (proved): columns missing <=k pts; >= gamma p^4 coherent ordered fold pairs => >= (gamma^4-5/p)p^2 folds with A_P >= (p-6k-6)/(6k+6). Uses E4 = e11-e21-e12+e22 (numerator deg 5, nonzero) + Schwartz-Zippel; handles bipartite (triangle-free) coherence graphs
+[numeric] check_e4.py: E4=0 fraction among admissible 4-cycles 0.29 (p=5), 0.18 (p=7) ~ 1/p + lower order
+[theory] limits (proved): eps*p exceptions => only A~1/eps (block-offset example sharp); <=4-valued increments for EVERY step => only A=O(sqrt p) (Bohr staircase, lattice-point bound). So any linear robust G4 needs exact coherence up to O(1) points
+[theory] coherence inverse thm + 4-cycle => logically equivalent to LS2 in near-full regime; polynomial tables deg 2..(p-O(k))/2 never coherent (pole at R=0 vs R=-e)
+[theory] Redei/Szonyi is the prime-field rigidity that Frobenius violates; Prop: common full table in Problem Q' => phi const (if M2(Y) covers F_p^*) or affine (if covers a square class), affine slope != 0 => |Y|<=sqrt p+O(1)
+[done] report.md write blocked by harness (not retried); full report returned in final reply

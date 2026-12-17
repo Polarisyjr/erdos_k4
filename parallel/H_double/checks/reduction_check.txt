@@ -1,0 +1,15 @@
+q5_cpsat_pool.txt: q=5 M=433 delta=M/q^4=0.6928 S2=sum d(d-1)=5544 (S2/q^6=0.355)
+   E|L'|=347.2 (>= M(1-1/q)=346.4)   E C=137.84  bound S2/q^2=221.76
+   E kept=283.1  Jensen bound (E|L'|)^2/(E|L'|+S2/q^2)=211.9  worst-case Thm A bound=46.6  min kept over samples=125
+q7_cpsat_pool.txt: q=7 M=1480 delta=M/q^4=0.6164 S2=sum d(d-1)=34962 (S2/q^6=0.297)
+   E|L'|=1268.6 (>= M(1-1/q)=1268.6)   E C=515.74  bound S2/q^2=713.51
+   E kept=1028.2  Jensen bound (E|L'|)^2/(E|L'|+S2/q^2)=811.9  worst-case Thm A bound=234.3  min kept over samples=406
+g_all_q5_s1.txt: q=5 M=321 delta=M/q^4=0.5136 S2=sum d(d-1)=3006 (S2/q^6=0.192)
+   E|L'|=257.3 (>= M(1-1/q)=256.8)   E C=74.52  bound S2/q^2=120.24
+   E kept=222.1  Jensen bound (E|L'|)^2/(E|L'|+S2/q^2)=175.3  worst-case Thm A bound=26.5  min kept over samples=199
+avoid_q7_f0.8_s1.txt: q=7 M=1193 delta=M/q^4=0.4969 S2=sum d(d-1)=22864 (S2/q^6=0.194)
+   E|L'|=1022.5 (>= M(1-1/q)=1022.6)   E C=337.26  bound S2/q^2=466.61
+   E kept=863.8  Jensen bound (E|L'|)^2/(E|L'|+S2/q^2)=702.1  worst-case Thm A bound=157.9  min kept over samples=379
+g_all_q3_s1.txt: q=3 M=83 delta=M/q^4=1.0247 S2=sum d(d-1)=600 (S2/q^6=0.823)
+   E|L'|=56.0 (>= M(1-1/q)=55.3)   E C=27.82  bound S2/q^2=66.67
+   E kept=43.6  Jensen bound (E|L'|)^2/(E|L'|+S2/q^2)=25.6  worst-case Thm A bound=3.9  min kept over samples=33

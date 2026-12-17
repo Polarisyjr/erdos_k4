@@ -1,0 +1,2 @@
+p=101 pairs=100: N/p mean=0.9310 std=0.3247 min=0.574 max=2.941  E[N^2]/p^2=0.9721  (N-p)/sqrt p: mean=-0.694 maxabs=19.503  collisions C/(N+N^2/p) mean=1.728  C/N^2 mean=0.0310
+p=211 pairs=100: N/p mean=0.9761 std=0.1977 min=0.678 max=2.578  E[N^2]/p^2=0.9918  (N-p)/sqrt p: mean=-0.348 maxabs=22.925  collisions C/(N+N^2/p) mean=1.761  C/N^2 mean=0.0148

@@ -1,0 +1,139 @@
+behrend_probe.py  2026-12-16 19:19  quick=False
+== A'. cross-check of the holonomy criterion against brute-force line counts ==
+  p=7 f=m^2    labels=[0, 2, 4, 5] predicted C4: True   brute-force quadrilaterals=14406  OK
+  p=7 f=m^2    labels=[0, 1, 4, 6] predicted C4: False  brute-force quadrilaterals=0  OK
+  p=7 f=m^2    labels=[0, 1, 3, 6] predicted C4: False  brute-force quadrilaterals=0  OK
+  p=7 f=m^2    labels=[0, 3, 4, 6] predicted C4: True   brute-force quadrilaterals=14406  OK
+  p=7 f=m^2    labels=[0, 1, 2, 4, 6] predicted C4: True   brute-force quadrilaterals=43218  OK
+  p=7 f=m^3    labels=[0, 3, 4, 5] predicted C4: True   brute-force quadrilaterals=21609  OK
+  p=7 f=m^3    labels=[0, 1, 5, 6] predicted C4: True   brute-force quadrilaterals=21609  OK
+  p=7 f=m^3    labels=[0, 1, 2, 3] predicted C4: True   brute-force quadrilaterals=14406  OK
+  p=7 f=m^3    labels=[1, 2, 4, 6] predicted C4: True   brute-force quadrilaterals=21609  OK
+  p=7 f=m^3    labels=[0, 1, 3, 4, 5] predicted C4: True   brute-force quadrilaterals=50421  OK
+  p=7 f=random labels=[0, 4, 5, 6] predicted C4: True   brute-force quadrilaterals=21609  OK
+  p=7 f=random labels=[1, 3, 4, 6] predicted C4: True   brute-force quadrilaterals=21609  OK
+  p=7 f=random labels=[2, 3, 4, 6] predicted C4: True   brute-force quadrilaterals=21609  OK
+  p=7 f=random labels=[1, 2, 4, 6] predicted C4: True   brute-force quadrilaterals=21609  OK
+  p=7 f=random labels=[0, 1, 2, 3, 5] predicted C4: True   brute-force quadrilaterals=43218  OK
+  p=11 f=m^2    labels=[0, 2, 6, 7] predicted C4: True   brute-force quadrilaterals=146410  OK
+  p=11 f=m^2    labels=[1, 5, 8, 10] predicted C4: False  brute-force quadrilaterals=0  OK
+  p=11 f=m^2    labels=[5, 7, 8, 10] predicted C4: True   brute-force quadrilaterals=146410  OK
+  p=11 f=m^2    labels=[1, 4, 7, 10] predicted C4: True   brute-force quadrilaterals=146410  OK
+  p=11 f=m^2    labels=[0, 1, 4, 5, 10] predicted C4: True   brute-force quadrilaterals=292820  OK
+  p=11 f=m^3    labels=[4, 6, 7, 9] predicted C4: True   brute-force quadrilaterals=219615  OK
+  p=11 f=m^3    labels=[0, 5, 7, 10] predicted C4: True   brute-force quadrilaterals=219615  OK
+  p=11 f=m^3    labels=[1, 2, 5, 7] predicted C4: False  brute-force quadrilaterals=0  OK
+  p=11 f=m^3    labels=[0, 2, 3, 4] predicted C4: False  brute-force quadrilaterals=0  OK
+  p=11 f=m^3    labels=[0, 3, 6, 7, 9] predicted C4: True   brute-force quadrilaterals=512435  OK
+  p=11 f=random labels=[2, 4, 6, 7] predicted C4: True   brute-force quadrilaterals=219615  OK
+  p=11 f=random labels=[2, 4, 6, 8] predicted C4: False  brute-force quadrilaterals=0  OK
+  p=11 f=random labels=[3, 5, 6, 10] predicted C4: False  brute-force quadrilaterals=0  OK
+  p=11 f=random labels=[1, 2, 8, 10] predicted C4: False  brute-force quadrilaterals=0  OK
+  p=11 f=random labels=[0, 3, 6, 7, 10] predicted C4: True   brute-force quadrilaterals=658845  OK
+
+== A. class-2 group hosts W_f : label varieties ==
+direction of label m: (1, m, f(m), b) ; lines sigma=(m,f(m),b), beta=(b,z,w)
+genus-1 test forms (entries in [-3,3], up to sign): 52
+p=7  max weak-Sidon set = 4 ; max Sidon set = 3 ; max 3-AP-free set in Z_p = 3 ; sqrt(p)=2.65
+  f=m^2         |Z|/|C|=0.1290 (x p = 0.90)  Z on alt-hyperplane: 168/168 (alt 4-distinct total 168)  max genus-1 fraction 0.250 (-3, -1, 2, 2)  max free label set 4
+  f=m^3         |Z|/|C|=0.1014 (x p = 0.71)  Z on alt-hyperplane: 36/132 (alt 4-distinct total 168)  max genus-1 fraction 0.179 (-3, -1, 2, 2)  max free label set 4
+  f=m^4         |Z|/|C|=0.0922 (x p = 0.65)  Z on alt-hyperplane: 48/120 (alt 4-distinct total 168)  max genus-1 fraction 0.143 (-3, -1, 2, 2)  max free label set 4
+  f=m^3+m^2     |Z|/|C|=0.1014 (x p = 0.71)  Z on alt-hyperplane: 36/132 (alt 4-distinct total 168)  max genus-1 fraction 0.179 (-3, -1, 2, 2)  max free label set 4
+  f=1/m (m!=0)  |Z|/|C|=0.1143 (x p = 0.80)  Z on alt-hyperplane: 24/72 (alt 4-distinct total 72)  max genus-1 fraction 0.250 (-2, 1, 0, 1)  max free label set 4
+  f=random      |Z|/|C|=0.1075 (x p = 0.75)  Z on alt-hyperplane: 40/140 (alt 4-distinct total 168)  max genus-1 fraction 0.185 (-3, -1, 2, 2)  max free label set 4
+p=11  max weak-Sidon set = 5 ; max Sidon set = 3 ; max 3-AP-free set in Z_p = 4 ; sqrt(p)=3.32
+  f=m^2         |Z|/|C|=0.0879 (x p = 0.97)  Z on alt-hyperplane: 880/880 (alt 4-distinct total 880)  max genus-1 fraction 0.125 (-3, -1, 2, 2)  max free label set 5
+  f=m^3         |Z|/|C|=0.0739 (x p = 0.81)  Z on alt-hyperplane: 100/740 (alt 4-distinct total 880)  max genus-1 fraction 0.102 (-3, -1, 2, 2)  max free label set 5
+  f=m^4         |Z|/|C|=0.0599 (x p = 0.66)  Z on alt-hyperplane: 200/600 (alt 4-distinct total 880)  max genus-1 fraction 0.111 (-3, 0, 2, 1)  max free label set 6
+  f=m^3+m^2     |Z|/|C|=0.0739 (x p = 0.81)  Z on alt-hyperplane: 100/740 (alt 4-distinct total 880)  max genus-1 fraction 0.102 (-3, -1, 2, 2)  max free label set 5
+  f=1/m (m!=0)  |Z|/|C|=0.0852 (x p = 0.94)  Z on alt-hyperplane: 80/560 (alt 4-distinct total 560)  max genus-1 fraction 0.125 (-2, 1, 0, 1)  max free label set 5
+  f=random      |Z|/|C|=0.0771 (x p = 0.85)  Z on alt-hyperplane: 168/772 (alt 4-distinct total 880)  max genus-1 fraction 0.103 (-3, -1, 2, 2)  max free label set 5
+p=13  max weak-Sidon set = 5 ; max Sidon set = 4 ; max 3-AP-free set in Z_p = 4 ; sqrt(p)=3.61
+  f=m^2         |Z|/|C|=0.0752 (x p = 0.98)  Z on alt-hyperplane: 1560/1560 (alt 4-distinct total 1560)  max genus-1 fraction 0.100 (-3, -1, 2, 2)  max free label set 5
+  f=m^3         |Z|/|C|=0.0648 (x p = 0.84)  Z on alt-hyperplane: 144/1344 (alt 4-distinct total 1560)  max genus-1 fraction 0.077 (-3, 1, 1, 1)  max free label set 5
+  f=m^4         |Z|/|C|=0.0544 (x p = 0.71)  Z on alt-hyperplane: 216/1128 (alt 4-distinct total 1560)  max genus-1 fraction 0.077 (-3, 1, 1, 1)  max free label set 5
+  f=m^3+m^2     |Z|/|C|=0.0648 (x p = 0.84)  Z on alt-hyperplane: 144/1344 (alt 4-distinct total 1560)  max genus-1 fraction 0.077 (-3, 1, 1, 1)  max free label set 5
+  f=1/m (m!=0)  |Z|/|C|=0.0737 (x p = 0.96)  Z on alt-hyperplane: 120/1080 (alt 4-distinct total 1080)  max genus-1 fraction 0.090 (-3, 0, 2, 1)  max free label set 5
+  f=random      |Z|/|C|=0.0617 (x p = 0.80)  Z on alt-hyperplane: 164/1280 (alt 4-distinct total 1560)  max genus-1 fraction 0.079 (-3, 1, 1, 1)  max free label set 6
+p=17  max weak-Sidon set = 5 ; max Sidon set = 4 ; max 3-AP-free set in Z_p = 5 ; sqrt(p)=4.12
+  f=m^2         |Z|/|C|=0.0581 (x p = 0.99)  Z on alt-hyperplane: 3808/3808 (alt 4-distinct total 3808)  max genus-1 fraction 0.071 (-3, -1, 2, 2)  max free label set 5
+  f=m^3         |Z|/|C|=0.0517 (x p = 0.88)  Z on alt-hyperplane: 256/3392 (alt 4-distinct total 3808)  max genus-1 fraction 0.071 (-3, -1, 2, 2)  max free label set 6
+  f=m^4         |Z|/|C|=0.0434 (x p = 0.74)  Z on alt-hyperplane: 480/2848 (alt 4-distinct total 3808)  max genus-1 fraction 0.055 (-3, -1, 2, 2)  max free label set 7
+  f=m^3+m^2     |Z|/|C|=0.0517 (x p = 0.88)  Z on alt-hyperplane: 256/3392 (alt 4-distinct total 3808)  max genus-1 fraction 0.071 (-3, -1, 2, 2)  max free label set 6
+  f=1/m (m!=0)  |Z|/|C|=0.0575 (x p = 0.98)  Z on alt-hyperplane: 224/2912 (alt 4-distinct total 2912)  max genus-1 fraction 0.082 (-3, -1, 2, 2)  max free label set 5
+  f=random      |Z|/|C|=0.0521 (x p = 0.89)  Z on alt-hyperplane: 440/3416 (alt 4-distinct total 3808)  max genus-1 fraction 0.076 (-3, -1, 2, 2)  max free label set 6
+p=19  max weak-Sidon set = 6 ; max Sidon set = 4 ; max 3-AP-free set in Z_p = 6 ; sqrt(p)=4.36
+  f=m^2         |Z|/|C|=0.0521 (x p = 0.99)  Z on alt-hyperplane: 5472/5472 (alt 4-distinct total 5472)  max genus-1 fraction 0.062 (-3, -1, 2, 2)  max free label set 6
+  f=m^3         |Z|/|C|=0.0470 (x p = 0.89)  Z on alt-hyperplane: 324/4932 (alt 4-distinct total 5472)  max genus-1 fraction 0.059 (-3, 1, 1, 1)  max free label set 7
+  f=m^4         |Z|/|C|=0.0459 (x p = 0.87)  Z on alt-hyperplane: 576/4824 (alt 4-distinct total 5472)  max genus-1 fraction 0.072 (-3, 1, 1, 1)  max free label set 6
+  f=m^3+m^2     |Z|/|C|=0.0470 (x p = 0.89)  Z on alt-hyperplane: 324/4932 (alt 4-distinct total 5472)  max genus-1 fraction 0.059 (-3, 1, 1, 1)  max free label set 7
+  f=1/m (m!=0)  |Z|/|C|=0.0517 (x p = 0.98)  Z on alt-hyperplane: 288/4320 (alt 4-distinct total 4320)  max genus-1 fraction 0.066 (-3, 1, 1, 1)  max free label set 6
+  f=random      |Z|/|C|=0.0491 (x p = 0.93)  Z on alt-hyperplane: 584/5160 (alt 4-distinct total 5472)  max genus-1 fraction 0.063 (-3, 2, -1, 2)  max free label set 7
+
+== B. W_q host (f=m^2): label selections ==
+p=5 weak-Sidon labels [0, 1, 2]: 375 lines, quadrilaterals=0
+     3-AP-free labels [0, 1]: 250 lines, quadrilaterals=0, lines on a quadrilateral=0, 4-distinct alternating label solutions=0
+     greedy C4-free inside W_q restricted to all labels      :    233  (= 0.834 q^3.5, weak-Sidon full fibres = 1.342 q^3.5)
+     greedy C4-free inside W_q restricted to 3-AP-free labels:    250  (= 0.894 q^3.5, weak-Sidon full fibres = 1.342 q^3.5)
+     W_f, f=m^3   : greedy C4-free inside full host    242 (= 0.866 q^3.5); best full-fibre label set 3 -> 375 lines (= 1.342 q^3.5)
+     W_f, f=random: greedy C4-free inside full host    255 (= 0.912 q^3.5); best full-fibre label set 3 -> 375 lines (= 1.342 q^3.5)
+p=7 weak-Sidon labels [0, 1, 2, 4]: 1372 lines, quadrilaterals=0
+     3-AP-free labels [0, 1, 3]: 1029 lines, quadrilaterals=0, lines on a quadrilateral=0, 4-distinct alternating label solutions=0
+     greedy C4-free inside W_q restricted to all labels      :    569  (= 0.627 q^3.5, weak-Sidon full fibres = 1.512 q^3.5)
+     greedy C4-free inside W_q restricted to 3-AP-free labels:   1029  (= 1.134 q^3.5, weak-Sidon full fibres = 1.512 q^3.5)
+     W_f, f=m^3   : greedy C4-free inside full host    609 (= 0.671 q^3.5); best full-fibre label set 4 -> 1372 lines (= 1.512 q^3.5)
+     W_f, f=random: greedy C4-free inside full host    603 (= 0.664 q^3.5); best full-fibre label set 4 -> 1372 lines (= 1.512 q^3.5)
+p=11 weak-Sidon labels [0, 1, 2, 4, 7]: 6655 lines, quadrilaterals=0
+     3-AP-free labels [0, 1, 3, 4]: 5324 lines, quadrilaterals=146410, lines on a quadrilateral=5324, 4-distinct alternating label solutions=8
+     greedy C4-free inside W_q restricted to all labels      :   1877  (= 0.425 q^3.5, weak-Sidon full fibres = 1.508 q^3.5)
+     greedy C4-free inside W_q restricted to 3-AP-free labels:   1933  (= 0.438 q^3.5, weak-Sidon full fibres = 1.508 q^3.5)
+     W_f, f=m^3   : greedy C4-free inside full host   1976 (= 0.448 q^3.5); best full-fibre label set 5 -> 6655 lines (= 1.508 q^3.5)
+     W_f, f=random: greedy C4-free inside full host   2059 (= 0.466 q^3.5); best full-fibre label set 5 -> 6655 lines (= 1.508 q^3.5)
+p=13 weak-Sidon labels [0, 1, 2, 4, 7]: 10985 lines, quadrilaterals=0
+     3-AP-free labels [0, 1, 3, 4]: 8788 lines, quadrilaterals=342732, lines on a quadrilateral=8788, 4-distinct alternating label solutions=8
+     greedy C4-free inside W_q restricted to all labels      :   2907  (= 0.367 q^3.5, weak-Sidon full fibres = 1.387 q^3.5)
+     greedy C4-free inside W_q restricted to 3-AP-free labels:   2961  (= 0.374 q^3.5, weak-Sidon full fibres = 1.387 q^3.5)
+     W_f, f=m^3   : greedy C4-free inside full host   3031 (= 0.383 q^3.5); best full-fibre label set 5 -> 10985 lines (= 1.387 q^3.5)
+     W_f, f=random: greedy C4-free inside full host   3145 (= 0.397 q^3.5); best full-fibre label set 6 -> 13182 lines (= 1.664 q^3.5)
+
+== C. additive hosts (affine subspaces and boxes in parameter space F_p^6) ==
+p=5 dim-4 affine host (625 lines): greedy C4-free 197 = 0.705 q^3.5 ; sqrt(|H| q^3)+q^3 = 405
+     Thm1 chain at t=0: |E_0(S)|=121, |S|^2/|E_0|-|S|=124 <= pairs=178 <= #h(=4) * max|B_h|(=48) ; max|B_h|<=q^3=125
+p=5 dim-5 affine host (3125 lines): greedy C4-free 267 = 0.955 q^3.5 ; sqrt(|H| q^3)+q^3 = 750
+     Thm1 chain at t=0: |E_0(S)|=123, |S|^2/|E_0|-|S|=313 <= pairs=430 <= #h(=24) * max|B_h|(=23) ; max|B_h|<=q^3=125
+p=5 all non-vertical lines (15625): greedy C4-free 312 = 1.116 q^3.5 = 0.499 q^4
+p=7 dim-4 affine host (2401 lines): greedy C4-free 516 = 0.569 q^3.5 ; sqrt(|H| q^3)+q^3 = 1250
+     Thm1 chain at t=0: |E_0(S)|=312, |S|^2/|E_0|-|S|=337 <= pairs=502 <= #h(=6) * max|B_h|(=87) ; max|B_h|<=q^3=343
+p=7 dim-5 affine host (16807 lines): greedy C4-free 395 = 0.435 q^3.5 ; sqrt(|H| q^3)+q^3 = 2744
+     Thm1 chain at t=0: |E_0(S)|=49, |S|^2/|E_0|-|S|=2789 <= pairs=2904 <= #h(=342) * max|B_h|(=16) ; max|B_h|<=q^3=343
+p=7 all non-vertical lines (117649): greedy C4-free 779 = 0.858 q^3.5 = 0.324 q^4
+p=11 dim-4 affine host (14641 lines): greedy C4-free 1241 = 0.281 q^3.5 ; sqrt(|H| q^3)+q^3 = 5745
+     Thm1 chain at t=0: |E_0(S)|=956, |S|^2/|E_0|-|S|=370 <= pairs=616 <= #h(=10) * max|B_h|(=69) ; max|B_h|<=q^3=1331
+p=11 dim-5 affine host (161051 lines): greedy C4-free 2283 = 0.517 q^3.5 ; sqrt(|H| q^3)+q^3 = 15972
+     Thm1 chain at t=0: |E_0(S)|=1221, |S|^2/|E_0|-|S|=1986 <= pairs=2922 <= #h(=120) * max|B_h|(=33) ; max|B_h|<=q^3=1331
+p=11 all non-vertical lines (1771561): greedy C4-free 2610 = 0.591 q^3.5 = 0.178 q^4
+
+-- dense 'Behrend' product selections in a 4-dim additive host: coefficients in B^4 --
+p=7 B=3-AP-free in Z_p (|B|=3): |S|=81, quadrilaterals=0, lines on a quadrilateral=0, greedy C4-free subfamily 81
+p=7 B=3-AP-free in [0,p/2) (|B|=3): |S|=81, quadrilaterals=0, lines on a quadrilateral=0, greedy C4-free subfamily 81
+p=7 B=3-AP-free in [0,p/2), aligned with R_0,R_1 (|B|=3): |S|=81, quadrilaterals=81, lines on a quadrilateral=81, greedy C4-free subfamily 49
+p=7 B=full Z_p, aligned with R_0,R_1 (|B|=7): |S|=2401, quadrilaterals=2873997, lines on a quadrilateral=2401, greedy C4-free subfamily 332
+p=11 B=3-AP-free in Z_p (|B|=4): |S|=256, quadrilaterals=11, lines on a quadrilateral=40, greedy C4-free subfamily 247
+p=11 B=3-AP-free in [0,p/2) (|B|=4): |S|=256, quadrilaterals=1, lines on a quadrilateral=4, greedy C4-free subfamily 255
+p=11 B=3-AP-free in [0,p/2), aligned with R_0,R_1 (|B|=4): |S|=256, quadrilaterals=755, lines on a quadrilateral=256, greedy C4-free subfamily 131
+p=11 B=full Z_p, aligned with R_0,R_1 (|B|=11): |S|=14641, quadrilaterals=20131375, lines on a quadrilateral=14641, greedy C4-free subfamily 1779
+p=13 B=3-AP-free in Z_p (|B|=4): |S|=256, quadrilaterals=0, lines on a quadrilateral=0, greedy C4-free subfamily 256
+p=13 B=3-AP-free in [0,p/2) (|B|=4): |S|=256, quadrilaterals=0, lines on a quadrilateral=0, greedy C4-free subfamily 256
+p=13 B=3-AP-free in [0,p/2), aligned with R_0,R_1 (|B|=4): |S|=256, quadrilaterals=617, lines on a quadrilateral=256, greedy C4-free subfamily 135
+p=13 B=full Z_p, aligned with R_0,R_1 (|B|=13): |S|=28561, quadrilaterals=80199288, lines on a quadrilateral=28561, greedy C4-free subfamily 2809
+
+== D. integer lifting in a box of parameter space: which F_p-intersections are rational? ==
+box: slopes in [0,N1)^3, intercepts in [0,N2)^3 (as residues mod p); |box| ~ p^4.
+for sampled lines P, count lines Q of the box meeting P over F_p, and those meeting over Q (integer cross product 0)
+p=61 N1=15 N2=15 |box|=1.14e+07 = p^3.95 : F_p-partners per line 9505.6, rational partners 7915.6 (fraction 0.833); faithful lifting needs 2*N1*N2<p (here 450)
+p=61 N1=8 N2=30 |box|=1.38e+07 = p^4.00 : F_p-partners per line 6005.1, rational partners 3930.3 (fraction 0.654); faithful lifting needs 2*N1*N2<p (here 480)
+p=61 N1=30 N2=8 |box|=1.38e+07 = p^4.00 : F_p-partners per line 32584.2, rational partners 30617.6 (fraction 0.940); faithful lifting needs 2*N1*N2<p (here 480)
+p=101 N1=21 N2=22 |box|=9.86e+07 = p^3.99 : F_p-partners per line 28805.3, rational partners 23077.0 (fraction 0.801); faithful lifting needs 2*N1*N2<p (here 924)
+p=101 N1=6 N2=80 |box|=1.11e+08 = p^4.01 : F_p-partners per line 12339.9, rational partners 5921.7 (fraction 0.480); faithful lifting needs 2*N1*N2<p (here 960)
+
+total time 100.9 s

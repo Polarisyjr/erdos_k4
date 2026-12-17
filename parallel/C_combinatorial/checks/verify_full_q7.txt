@@ -1,0 +1,4 @@
+label-model retained edges: 0
+K^4: collision groups (= quadrilaterals through origin lifts): 0
+origin star b0=s^2 has 3 collinear: False
+star points P with 3 collinear lines in their star: 0 of 42

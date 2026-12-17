@@ -1,0 +1,6 @@
+q=4 [alphaQ b^2-ae] X=(0, 0, 0, 0) |V|=36=q(q-1)^2  alpha(G_X full) in [27,27.0] (status 0); lemma graph n=0 alpha in [0,0.0] (status trivial); ratio full/|V|=0.750, 3(q-1)^2=27, (q-1)^2=9  [0s]
+q=4 [alphaQ b^2-ae] X=(1, 2, 3, 1) |V|=36=q(q-1)^2  alpha(G_X full) in [27,27.0] (status 0); lemma graph n=0 alpha in [0,0.0] (status trivial); ratio full/|V|=0.750, 3(q-1)^2=27, (q-1)^2=9  [0s]
+q=4 [caseII a^2+ab+e^2] X=(0, 0, 0, 0) |V|=36=q(q-1)^2  alpha(G_X full) in [36,36.0] (status trivial); lemma graph n=36 alpha in [36,36.0] (status trivial); ratio full/|V|=1.000, 3(q-1)^2=27, (q-1)^2=9  [0s]
+q=4 [caseII a^2+ab+e^2] X=(1, 2, 3, 1) |V|=36=q(q-1)^2  alpha(G_X full) in [36,36.0] (status trivial); lemma graph n=36 alpha in [36,36.0] (status trivial); ratio full/|V|=1.000, 3(q-1)^2=27, (q-1)^2=9  [0s]
+q=4 [a^2+e] X=(0, 0, 0, 0) |V|=36=q(q-1)^2  alpha(G_X full) in [9,9.0] (status 0); lemma graph n=36 alpha in [36,36.0] (status trivial); ratio full/|V|=0.250, 3(q-1)^2=27, (q-1)^2=9  [0s]
+q=4 [a^2+e] X=(1, 2, 3, 1) |V|=36=q(q-1)^2  alpha(G_X full) in [9,9.0] (status 0); lemma graph n=36 alpha in [36,36.0] (status trivial); ratio full/|V|=0.250, 3(q-1)^2=27, (q-1)^2=9  [0s]

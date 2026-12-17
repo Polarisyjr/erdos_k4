@@ -1,0 +1,4 @@
+   alpha_Q q=5: |D| values over all blocks/column pairs = [5]; Theorem A bound = 6250 = 0.400 q^6 (trivial q^6/4)
+   alpha_Q q=7: |D| values over all blocks/column pairs = [7]; Theorem A bound = 50421 = 0.429 q^6 (trivial q^6/4)
+   alpha_Q q=9: |D| values over all blocks/column pairs = [9]; Theorem A bound = 236196 = 0.444 q^6 (trivial q^6/4)
+   alpha_Q q=11: |D| values over all blocks/column pairs = [11]; Theorem A bound = 805255 = 0.455 q^6 (trivial q^6/4)

@@ -1,0 +1,49 @@
+=== Suite 1: Sharp p^{7/2} Closure of K_p Type-II alpha(m,b,c) = A(m) + f(b,c) ===
+  [p=3] model=c^2              | greedy |E|=  43 <=   60.3 (ratio |E|/p^(7/2)=0.919) | sum |Q_h|=38
+  [p=3] model=2m + c^2 + bc    | greedy |E|=  45 <=   60.3 (ratio |E|/p^(7/2)=0.962) | sum |Q_h|=44
+  [p=3] model=m + rand_f(b,c)  | greedy |E|=  44 <=   60.3 (ratio |E|/p^(7/2)=0.941) | sum |Q_h|=38
+  [p=5] model=c^2              | greedy |E|= 208 <=  342.0 (ratio |E|/p^(7/2)=0.744) | sum |Q_h|=184
+  [p=5] model=2m + c^2 + bc    | greedy |E|= 209 <=  342.0 (ratio |E|/p^(7/2)=0.748) | sum |Q_h|=200
+  [p=5] model=m + rand_f(b,c)  | greedy |E|= 211 <=  342.0 (ratio |E|/p^(7/2)=0.755) | sum |Q_h|=200
+  [p=7] model=c^2              | greedy |E|= 550 <= 1079.0 (ratio |E|/p^(7/2)=0.606) | sum |Q_h|=492
+  [p=7] model=2m + c^2 + bc    | greedy |E|= 547 <= 1079.0 (ratio |E|/p^(7/2)=0.603) | sum |Q_h|=494
+  [p=7] model=m + rand_f(b,c)  | greedy |E|= 538 <= 1079.0 (ratio |E|/p^(7/2)=0.593) | sum |Q_h|=456
+
+=== Suite 2: Hermitian Gain-Block Spectrum ||M_omega||_op on Gamma_3 ===
+  [p=3] alpha=c^2        | deg(Gamma_3)=  6 | max_{w!=0} ||M_w||_op =   4.732 | ratio / p^(3/2) = 0.911 | ratio / p^(7/4) = 0.692
+  [p=3] alpha=m^2        | deg(Gamma_3)=  6 | max_{w!=0} ||M_w||_op =   3.411 | ratio / p^(3/2) = 0.657 | ratio / p^(7/4) = 0.499
+  [p=3] alpha=m^2 + c^2  | deg(Gamma_3)=  6 | max_{w!=0} ||M_w||_op =   3.411 | ratio / p^(3/2) = 0.657 | ratio / p^(7/4) = 0.499
+  [p=3] alpha=m*b*c      | deg(Gamma_3)=  6 | max_{w!=0} ||M_w||_op =   4.704 | ratio / p^(3/2) = 0.905 | ratio / p^(7/4) = 0.688
+  [p=5] alpha=c^2        | deg(Gamma_3)= 20 | max_{w!=0} ||M_w||_op =  11.173 | ratio / p^(3/2) = 0.999 | ratio / p^(7/4) = 0.668
+  [p=5] alpha=m^2        | deg(Gamma_3)= 20 | max_{w!=0} ||M_w||_op =   8.090 | ratio / p^(3/2) = 0.724 | ratio / p^(7/4) = 0.484
+  [p=5] alpha=m^2 + c^2  | deg(Gamma_3)= 20 | max_{w!=0} ||M_w||_op =  10.769 | ratio / p^(3/2) = 0.963 | ratio / p^(7/4) = 0.644
+  [p=5] alpha=m*b*c      | deg(Gamma_3)= 20 | max_{w!=0} ||M_w||_op =  11.469 | ratio / p^(3/2) = 1.026 | ratio / p^(7/4) = 0.686
+  [p=7] alpha=c^2        | deg(Gamma_3)= 42 | max_{w!=0} ||M_w||_op =  19.919 | ratio / p^(3/2) = 1.076 | ratio / p^(7/4) = 0.661
+  [p=7] alpha=m^2        | deg(Gamma_3)= 42 | max_{w!=0} ||M_w||_op =  15.477 | ratio / p^(3/2) = 0.836 | ratio / p^(7/4) = 0.514
+  [p=7] alpha=m^2 + c^2  | deg(Gamma_3)= 42 | max_{w!=0} ||M_w||_op =  14.169 | ratio / p^(3/2) = 0.765 | ratio / p^(7/4) = 0.470
+  [p=7] alpha=m*b*c      | deg(Gamma_3)= 42 | max_{w!=0} ||M_w||_op =  18.890 | ratio / p^(3/2) = 1.020 | ratio / p^(7/4) = 0.627
+
+=== Suite 3: Prime-Field Jet Rigidity on Nonlinear Curved Pole Fields P |-> H_P ===
+  -- 3A: Theorem 3.2(2) benchmark u(x,y,z,w) = (1, x^2, y^2, z) --
+    [p= 3] active_dirs=  22 (<= 3p^2=  27) | ALL compatible lines in F_p^4 =    93 == 4p^3 - 2p^2 + p (ratio / p^4 = 1.1481)
+    [p= 5] active_dirs=  56 (<= 3p^2=  75) | ALL compatible lines in F_p^4 =   455 == 4p^3 - 2p^2 + p (ratio / p^4 = 0.7280)
+    [p= 7] active_dirs= 106 (<= 3p^2= 147) | ALL compatible lines in F_p^4 =  1281 == 4p^3 - 2p^2 + p (ratio / p^4 = 0.5335)
+    [p=11] active_dirs= 254 (<= 3p^2= 363) | ALL compatible lines in F_p^4 =  5093 == 4p^3 - 2p^2 + p (ratio / p^4 = 0.3479)
+  -- 3B: Product-Rule Sub-Leading Identity & Isotropic-Jet Impossibility (D >= 2) --
+    [p= 5] Verified ((P.nabla)u^(2)(a)).a == -u^(2)(a).P across 40 random skew-quadratic trials
+    [p= 7] Verified ((P.nabla)u^(2)(a)).a == -u^(2)(a).P across 40 random skew-quadratic trials
+    [p=11] Verified ((P.nabla)u^(2)(a)).a == -u^(2)(a).P across 40 random skew-quadratic trials
+  -- 3C & 3D: Foliated-Quadric & Cremona-Contact Degree-2 Pole Fields --
+    [p=3] 3C Foliated: ambient= 222 (~p^4=  81), greedy C4-free= 58 (ratio/p^3=2.15) | 3D Cremona: ambient= 252, 100% meet sing/z=c, greedy C4-free= 63 (ratio/p^(7/2)=1.35)
+    [p=5] 3C Foliated: ambient=1520 (~p^4= 625), greedy C4-free=187 (ratio/p^3=1.50) | 3D Cremona: ambient=1700, 100% meet sing/z=c, greedy C4-free=214 (ratio/p^(7/2)=0.77)
+    [p=7] 3C Foliated: ambient=5530 (~p^4=2401), greedy C4-free=425 (ratio/p^3=1.24) | 3D Cremona: ambient=6076, 100% meet sing/z=c, greedy C4-free=481 (ratio/p^(7/2)=0.53)
+
+=== Suite 4: Oblique Time-Shifted Heisenberg Orbits & Non-Radical Symplectic S_p Type-II ===
+  [p=3] Oblique K_p greedy=  45 <=   60.3 | S_p Type-II mu=u^2         (ambient=  54): greedy=  33 (ratio / p^(7/2) = 0.706)
+  [p=3] Oblique K_p greedy=  45 <=   60.3 | S_p Type-II mu=rand_f(s,u) (ambient=  54): greedy=  33 (ratio / p^(7/2) = 0.706)
+  [p=5] Oblique K_p greedy= 213 <=  342.0 | S_p Type-II mu=u^2         (ambient= 500): greedy= 185 (ratio / p^(7/2) = 0.662)
+  [p=5] Oblique K_p greedy= 213 <=  342.0 | S_p Type-II mu=rand_f(s,u) (ambient= 500): greedy= 180 (ratio / p^(7/2) = 0.644)
+  [p=7] Oblique K_p greedy= 524 <= 1079.0 | S_p Type-II mu=u^2         (ambient=2058): greedy= 511 (ratio / p^(7/2) = 0.563)
+  [p=7] Oblique K_p greedy= 524 <= 1079.0 | S_p Type-II mu=rand_f(s,u) (ambient=2058): greedy= 506 (ratio / p^(7/2) = 0.558)
+
+ALL PRIME-FIELD SUITES PASSED (EXIT 0).

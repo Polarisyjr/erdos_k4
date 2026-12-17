@@ -1,0 +1,2 @@
+q 3 mode 0 best 3 nodes 1 time 0.0 complete 1
+arc: [1:0:0] [0:1:0] [1:1:1]

@@ -1,0 +1,23 @@
+Projected coordinates, height equations and boundary jets OK
+Five-walk central elimination, simple root at infinity OK
+Binary cubic Z, the two pole charts, final norm and equation (6) OK
+GF(5) a^3: 32 four-time edges, difference 0
+GF(5) a^3+e: 32 four-time edges, difference 0
+GF(5) a^3+Q: 40 four-time edges, difference 0
+GF(5) binary: 44 four-time edges, difference 0
+GF(5) ternary: 50 four-time edges, difference 0
+GF(7) a^3: 288 four-time edges, difference 0
+GF(7) a^3+e: 288 four-time edges, difference 0
+GF(7) a^3+Q: 312 four-time edges, difference 0
+GF(7) binary: 368 four-time edges, difference 0
+GF(7) ternary: 374 four-time edges, difference 0
+GF(11) a^3: 3200 four-time edges, difference 0
+GF(11) a^3+e: 4080 four-time edges, difference 0
+GF(11) a^3+Q: 3500 four-time edges, difference 0
+GF(11) binary: 3571 four-time edges, difference 0
+GF(11) ternary: 3649 four-time edges, difference 0
+GF(13) a^3: 7200 four-time edges, difference 0
+GF(13) a^3+e: 7200 four-time edges, difference 0
+GF(13) a^3+Q: 7632 four-time edges, difference 0
+GF(13) binary: 7833 four-time edges, difference 0
+GF(13) ternary: 7863 four-time edges, difference 0

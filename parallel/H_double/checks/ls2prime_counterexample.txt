@@ -1,0 +1,4 @@
+p=5: designed=80  |V_X|=80  p(p-1)^2=80  edges=0  host deg at star pts=[5]  max coplanar star lines at X=2  max coplanar in P-stars=3  (0.0s)
+p=7: designed=252  |V_X|=252  p(p-1)^2=252  edges=0  host deg at star pts=[7]  max coplanar star lines at X=2  max coplanar in P-stars=3  (0.0s)
+p=11: designed=1100  |V_X|=1100  p(p-1)^2=1100  edges=0  host deg at star pts=[11]  max coplanar star lines at X=2  max coplanar in P-stars=3  (0.4s)
+p=13: designed=1872  |V_X|=1872  p(p-1)^2=1872  edges=0  host deg at star pts=[13]  max coplanar star lines at X=2  max coplanar in P-stars=3  (1.2s)

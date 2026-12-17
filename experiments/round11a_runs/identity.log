@@ -1,0 +1,15 @@
+=== round11a_identity.py ===
+(I1) sum_X0 e_clique(G_X0) = 4 Q_2,  sum_X0 e_match(G_X0) = 4 Q_4   (X0 over K^4 = q x Wenger base points)
+  q=5 rand   : direct K^4 count Q_2=4865, Q_4=7900, N_C4=12765 (1.021 x E_random); q*sum e_clique=19460 vs 4Q_2=19460: True; q*sum e_match=31600 vs 4Q_4=31600: True
+  q=5 a2     : direct K^4 count Q_2=0, Q_4=12500, N_C4=12500 (1.000 x E_random); q*sum e_clique=0 vs 4Q_2=0: True; q*sum e_match=50000 vs 4Q_4=50000: True
+  q=5 Q      : direct K^4 count Q_2=0, Q_4=7500, N_C4=7500 (0.600 x E_random); q*sum e_clique=0 vs 4Q_2=0: True; q*sum e_match=30000 vs 4Q_4=30000: True
+  q=5 alpha0 : direct K^4 count Q_2=4280, Q_4=7480, N_C4=11760 (0.941 x E_random); q*sum e_clique=17120 vs 4Q_2=17120: True; q*sum e_match=29920 vs 4Q_4=29920: True
+  q=7 rand   : direct K^4 count Q_2=65562, Q_4=216013, N_C4=281575 (1.002 x E_random); q*sum e_clique=262248 vs 4Q_2=262248: True; q*sum e_match=864052 vs 4Q_4=864052: True
+  q=7 a2     : direct K^4 count Q_2=0, Q_4=302526, N_C4=302526 (1.077 x E_random); q*sum e_clique=0 vs 4Q_2=0: True; q*sum e_match=1210104 vs 4Q_4=1210104: True
+  q=7 Q      : direct K^4 count Q_2=0, Q_4=216090, N_C4=216090 (0.769 x E_random); q*sum e_clique=0 vs 4Q_2=0: True; q*sum e_match=864360 vs 4Q_4=864360: True
+  q=7 alpha0 : direct K^4 count Q_2=52983, Q_4=220500, N_C4=273483 (0.974 x E_random); q*sum e_clique=211932 vs 4Q_2=211932: True; q*sum e_match=882000 vs 4Q_4=882000: True
+(I2) dimension of the flat-star space (alpha affine along every line of direction v(x), x in X)
+  q=5: b^2-ae flat everywhere: True; dims for |X|=1..6 (or q): [50, 20, 8, 6, 5]
+  q=7: b^2-ae flat everywhere: True; dims for |X|=1..6 (or q): [98, 28, 8, 6, 5, 5]
+  q=9: b^2-ae flat everywhere: True; dims for |X|=1..6 (or q): [162, 36, 8, 6, 5, 5]
+  q=11: b^2-ae flat everywhere: True; dims for |X|=1..6 (or q): [242, 44, 8, 6, 5, 5]

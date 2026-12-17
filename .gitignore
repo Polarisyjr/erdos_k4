@@ -19,3 +19,5 @@ experiments/probe_redteam_algebraic_constructions
 .DS_Store
 *.swp
 *~
+experiments/behrend_c4core
+experiments/round10a_local

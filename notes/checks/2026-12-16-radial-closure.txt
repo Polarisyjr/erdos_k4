@@ -1,0 +1,8 @@
+GF(3) planted=False lines=43 excluded=1 paths=576 same-first(1,other)=592,12 rank3=[0, 54] exact transforms OK
+GF(3) planted=True lines=46 excluded=0 paths=896 same-first(1,other)=920,88 rank3=[32, 106] exact transforms OK
+GF(4) planted=False lines=51 excluded=2 paths=972 same-first(1,other)=972,12 rank3=[0, 11, 11] exact transforms OK
+GF(4) planted=True lines=54 excluded=0 paths=1764 same-first(1,other)=1764,228 rank3=[40, 45, 45] exact transforms OK
+GF(5) planted=False lines=53 excluded=1 paths=1280 same-first(1,other)=1280,24 rank3=[0, 1, 1, 2] exact transforms OK
+GF(5) planted=True lines=56 excluded=0 paths=2240 same-first(1,other)=2258,516 rank3=[8, 4, 4, 8] exact transforms OK
+GF(7) planted=False lines=54 excluded=1 paths=1944 same-first(1,other)=1944,0 rank3=[0, 1, 1, 1, 1, 2] exact transforms OK
+GF(7) planted=True lines=57 excluded=0 paths=4824 same-first(1,other)=4824,756 rank3=[8, 2, 3, 2, 3, 6] exact transforms OK

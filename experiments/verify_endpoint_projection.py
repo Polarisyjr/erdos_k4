@@ -9,12 +9,10 @@ if not __debug__:
     raise RuntimeError("Run with assertions enabled")
 
 
-def check(q,method):
+def sample(q):
     K = range(q)
     add, mul = field(q)
     neg = [next(y for y in K if add(x,y)==0) for x in K]
-    inv = [0]+[next(y for y in K if mul(x,y)==1) for x in range(1,q)]
-    sub = lambda a,b: add(a,neg[b])
     plus = lambda x,y: tuple(map(add,x,y))
     scale = lambda t,x: tuple(mul(t,a) for a in x)
     rng = Random(828+q)
@@ -39,6 +37,13 @@ def check(q,method):
     insert(next(iter(lines[0]-{zero})),(0,0,0,1))
     for _ in range(48):
         insert(rng.choice(vectors),rng.choice(dirs))
+    return lines, dirs, rng, plus, scale, neg
+
+
+def check(q,method):
+    K = range(q)
+    add, mul = field(q)
+    lines, dirs, rng, plus, scale, neg = sample(q)
     at = defaultdict(list)
     for i,L in enumerate(lines):
         for X in L:

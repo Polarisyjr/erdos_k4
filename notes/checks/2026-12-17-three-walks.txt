@@ -1,0 +1,8 @@
+Boundary Taylor coefficients and discriminant OK
+q=5 Z=64 equal=64 tr0=64 sum_traces=320 OK
+q=7 Z=8088 equal=5208 tr0=8088 sum_traces=36456 OK
+q=9 Z=101760 equal=55152 tr0=101760 sum_traces=496368 OK
+q=11 Z=320920 equal=173080 tr0=320920 sum_traces=1903880 OK
+q=13 Z=1036392 equal=508416 tr0=1036392 sum_traces=6609408 OK
+q=17 Z=8657344 equal=3113248 tr0=8657344 sum_traces=52925216 OK
+q=19 Z=17126820 equal=5792112 tr0=17126820 sum_traces=110050128 OK

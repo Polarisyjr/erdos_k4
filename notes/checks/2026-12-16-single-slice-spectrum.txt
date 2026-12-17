@@ -1,0 +1,8 @@
+GF(3) pencil=True triples=6 parallel_budget=2 slices_checked=112 negative=54 identities_OK
+GF(3) pencil=False triples=0 parallel_budget=10 slices_checked=120 negative=69 identities_OK
+GF(4) pencil=True triples=8 parallel_budget=2 slices_checked=197 negative=96 identities_OK
+GF(4) pencil=False triples=0 parallel_budget=6 slices_checked=339 negative=146 identities_OK
+GF(5) pencil=True triples=10 parallel_budget=2 slices_checked=506 negative=275 identities_OK
+GF(5) pencil=False triples=0 parallel_budget=4 slices_checked=776 negative=277 identities_OK
+GF(7) pencil=True triples=14 parallel_budget=2 slices_checked=2066 negative=1225 identities_OK
+GF(7) pencil=False triples=0 parallel_budget=2 slices_checked=2787 negative=341 identities_OK

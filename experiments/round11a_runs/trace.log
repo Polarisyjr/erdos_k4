@@ -1,0 +1,4 @@
+  q=5 rand   : trace formula N_C4 = 12765.0, direct count = 12765; last psi: tr A^2/n = 20.0 (m2=20), tr A^3/n = 60.0 (m3=60); min_psi tr A^4/n = 904.0 vs moment bound m2^2+m3^2/m2 = 580.0
+  q=5 a2     : trace formula N_C4 = 12500.0, direct count = 12500; last psi: tr A^2/n = 20.0 (m2=20), tr A^3/n = 60.0 (m3=60); min_psi tr A^4/n = 900.0 vs moment bound m2^2+m3^2/m2 = 580.0
+  q=5 Q      : trace formula N_C4 = 7500.0, direct count = 7500; last psi: tr A^2/n = 20.0 (m2=20), tr A^3/n = 60.0 (m3=60); min_psi tr A^4/n = 820.0 vs moment bound m2^2+m3^2/m2 = 580.0
+  q=5 alpha0 : trace formula N_C4 = 11760.0, direct count = 11760; last psi: tr A^2/n = 20.0 (m2=20), tr A^3/n = 60.0 (m3=60); min_psi tr A^4/n = 867.4 vs moment bound m2^2+m3^2/m2 = 580.0

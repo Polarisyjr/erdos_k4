@@ -1,0 +1,6 @@
+q=5 b0=s^2: OPTIMAL, kept 17/20 star points (bound 17) -> independent set 68 = 0.850|V|, verified=True (5s)
+q=5 b0=s^3: OPTIMAL, kept 16/20 star points (bound 16) -> independent set 64 = 0.800|V|, verified=True (5s)
+q=5 b0=random: OPTIMAL, kept 17/20 star points (bound 17) -> independent set 68 = 0.850|V|, verified=True (2s)
+q=7 b0=s^2: FEASIBLE, kept 31/42 star points (bound 42) -> independent set 186 = 0.738|V|, verified=True (100s)
+q=7 b0=s^3: FEASIBLE, kept 29/42 star points (bound 41) -> independent set 174 = 0.690|V|, verified=True (100s)
+q=7 b0=random: FEASIBLE, kept 32/42 star points (bound 41) -> independent set 192 = 0.762|V|, verified=True (100s)

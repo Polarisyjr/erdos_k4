@@ -1,0 +1,8 @@
+p=101 eta=0.2 maxVar/p^2=0.158 maxVar/(eta p)^2=3.939 K=25 Cheb=112.5
+p=101 eta=0.4 maxVar/p^2=0.552 maxVar/(eta p)^2=3.451 K=0 Cheb=23.4
+p=211 eta=0.2 maxVar/p^2=0.265 maxVar/(eta p)^2=6.615 K=56 Cheb=175.2
+p=211 eta=0.4 maxVar/p^2=1.103 maxVar/(eta p)^2=6.891 K=1 Cheb=44.8
+p=401 eta=0.2 maxVar/p^2=0.158 maxVar/(eta p)^2=3.938 K=0 Cheb=101.6
+p=401 eta=0.4 maxVar/p^2=0.550 maxVar/(eta p)^2=3.435 K=0 Cheb=21.9
+p=809 eta=0.2 maxVar/p^2=0.133 maxVar/(eta p)^2=3.334 K=0 Cheb=86.0
+p=809 eta=0.4 maxVar/p^2=0.511 maxVar/(eta p)^2=3.197 K=0 Cheb=20.2

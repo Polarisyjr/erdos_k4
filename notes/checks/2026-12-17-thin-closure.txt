@@ -1,0 +1,7 @@
+greedy F_2^4 lines=31 max_bends=1 closures=510 discarded=0 targets=89
+greedy F_2^4 lines=29 max_bends=1 closures=430 discarded=0 targets=91
+greedy F_3^4 lines=85 max_bends=2 closures=10772 discarded=0 targets=995
+greedy F_3^4 lines=82 max_bends=2 closures=9824 discarded=0 targets=998
+greedy F_5^3 lines=40 max_bends=3 closures=11898 discarded=360 targets=735
+greedy F_5^3 lines=40 max_bends=3 closures=13196 discarded=288 targets=735
+pencil F_5^3 lines=8 max_bends=4 closures=180 discarded=680 targets=23

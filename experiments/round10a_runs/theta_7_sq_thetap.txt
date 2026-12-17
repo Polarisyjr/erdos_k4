@@ -1,0 +1,1 @@
+q=7 b0=sq thetap: value=252.000 status=optimal |V|=252 value/|V|=1.0000 value/(q-1)^2=7.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [536s]

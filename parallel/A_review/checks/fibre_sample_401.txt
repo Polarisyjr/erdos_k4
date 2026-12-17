@@ -1,0 +1,1 @@
+p=401 pairs=60: N/p mean=0.9738 std=0.0777 min=0.791 max=1.130  E[N^2]/p^2=0.9543  (N-p)/sqrt p: mean=-0.525 maxabs=4.195  collisions C/(N+N^2/p) mean=1.002  C/N^2 mean=0.0051

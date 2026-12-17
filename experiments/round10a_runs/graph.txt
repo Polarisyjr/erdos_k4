@@ -1,0 +1,36 @@
+=== round10a_graph.py ===
+K1 brute-force closure graph at the origin vs round9b_local_graph.build
+  q=5: |V|=80 (q(q-1)^2=80), brute edges=400, 9b edges=400, symmetric difference=0; expected q(q-1)^2(q^2-4q+5)/2=400
+  q=7: |V|=252 (q(q-1)^2=252), brute edges=3276, 9b edges=3276, symmetric difference=0; expected q(q-1)^2(q^2-4q+5)/2=3276
+  q=9: |V|=576 (q(q-1)^2=576), brute edges=14400, 9b edges=14400, symmetric difference=0; expected q(q-1)^2(q^2-4q+5)/2=14400
+K2 clique/matching structure in coordinates (u, r, s)
+  q=5: cliques=16 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=48 (predicted by delta!=0: 48, (q-1)^2(q-2)(q-3)/2=48); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+  q=7: cliques=36 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=360 (predicted by delta!=0: 360, (q-1)^2(q-2)(q-3)/2=360); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+  q=9: cliques=64 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=1344 (predicted by delta!=0: 1344, (q-1)^2(q-2)(q-3)/2=1344); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+  q=11: cliques=100 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=3600 (predicted by delta!=0: 3600, (q-1)^2(q-2)(q-3)/2=3600); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+  q=13: cliques=144 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=7920 (predicted by delta!=0: 7920, (q-1)^2(q-2)(q-3)/2=7920); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+K3 lambda form of the label rule
+  q=5: lambda-form of the survival rule agrees with 9b's H on 5 random labellings: True; gamma*delta = 1/u - 1/u' on all four-time edges: True
+  q=7: lambda-form of the survival rule agrees with 9b's H on 5 random labellings: True; gamma*delta = 1/u - 1/u' on all four-time edges: True
+  q=9: lambda-form of the survival rule agrees with 9b's H on 5 random labellings: True; gamma*delta = 1/u - 1/u' on all four-time edges: True
+  q=11: lambda-form of the survival rule agrees with 9b's H on 5 random labellings: True; gamma*delta = 1/u - 1/u' on all four-time edges: True
+K4 explicit labelling with no surviving edge
+  q=5: |V|=80, |E|=400; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=7: |V|=252, |E|=3276; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=9: |V|=576, |E|=14400; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=11: |V|=1100, |E|=45100; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=13: |V|=1872, |E|=114192; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=17: |V|=4352, |E|=491776; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=19: |V|=6156, |E|=892620; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=23: |V|=11132, |E|=2460172; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+K5 exact K^4 check
+  q=5: alpha_0 (two star labellings, random elsewhere): max_X3 W(X0,X3) over all q lifts X0 = 1 (<=1: no quadrilateral through X0); random alpha: surviving edges by H = 75, sum_X3 C(W,2) in K^4 = 75
+  q=7: alpha_0 (two star labellings, random elsewhere): max_X3 W(X0,X3) over all q lifts X0 = 1 (<=1: no quadrilateral through X0); random alpha: surviving edges by H = 427, sum_X3 C(W,2) in K^4 = 427
+  q=9: alpha_0 (two star labellings, random elsewhere): max_X3 W(X0,X3) over all q lifts X0 = 1 (<=1: no quadrilateral through X0); random alpha: surviving edges by H = 1672, sum_X3 C(W,2) in K^4 = 1672
+  q=11: alpha_0 (two star labellings, random elsewhere): max_X3 W(X0,X3) over all q lifts X0 = 1 (<=1: no quadrilateral through X0); random alpha: surviving edges by H = 4107, sum_X3 C(W,2) in K^4 = 4107
+K6 Prop. 4.2 (alpha_Q) algebra
+  q=5: 480 (clique pair, sigma) cases: delta-condition <=> quadratic <=> invariant I: True
+  q=7: 5040 (clique pair, sigma) cases: delta-condition <=> quadratic <=> invariant I: True
+  q=11: 79200 (clique pair, sigma) cases: delta-condition <=> quadratic <=> invariant I: True
+  q=13: 205920 (clique pair, sigma) cases: delta-condition <=> quadratic <=> invariant I: True
+ALL OK: True   [13s]

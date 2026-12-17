@@ -1,0 +1,1 @@
+  q=9 pencil1    base pts=1: CL=256.00 = 4.000(q-1)^2 = 0.444|V|; min/max alpha(G) = 256/256 (0.444/0.444|V|); #alpha(G)>=|V|/2: 0; mean e/|V| = 3.333 (clique 1.000, match 2.333); exact=True indep-check=True [1s]

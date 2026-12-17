@@ -1,0 +1,15 @@
+p=13: min_kappa |B|=2 (kappa=1), |B|/(p-2)=0.18; greedy |Y| with Y/Y avoiding B: 5 (0.42(p-1)), sqrt(p)=3.6
+p=17: min_kappa |B|=2 (kappa=9), |B|/(p-2)=0.13; greedy |Y| with Y/Y avoiding B: 8 (0.50(p-1)), sqrt(p)=4.1
+p=19: min_kappa |B|=2 (kappa=12), |B|/(p-2)=0.12; greedy |Y| with Y/Y avoiding B: 6 (0.33(p-1)), sqrt(p)=4.4
+p=23: min_kappa |B|=6 (kappa=10), |B|/(p-2)=0.29; greedy |Y| with Y/Y avoiding B: 6 (0.27(p-1)), sqrt(p)=4.8
+p=29: min_kappa |B|=8 (kappa=13), |B|/(p-2)=0.30; greedy |Y| with Y/Y avoiding B: 8 (0.29(p-1)), sqrt(p)=5.4
+p=31: min_kappa |B|=8 (kappa=8), |B|/(p-2)=0.28; greedy |Y| with Y/Y avoiding B: 6 (0.20(p-1)), sqrt(p)=5.6
+p=37: min_kappa |B|=12 (kappa=12), |B|/(p-2)=0.34; greedy |Y| with Y/Y avoiding B: 6 (0.17(p-1)), sqrt(p)=6.1
+p=41: min_kappa |B|=12 (kappa=5), |B|/(p-2)=0.31; greedy |Y| with Y/Y avoiding B: 8 (0.20(p-1)), sqrt(p)=6.4
+p=53: min_kappa |B|=18 (kappa=13), |B|/(p-2)=0.35; greedy |Y| with Y/Y avoiding B: 7 (0.13(p-1)), sqrt(p)=7.3
+p=61: min_kappa |B|=20 (kappa=43), |B|/(p-2)=0.34; greedy |Y| with Y/Y avoiding B: 9 (0.15(p-1)), sqrt(p)=7.8
+p=79: min_kappa |B|=30 (kappa=28), |B|/(p-2)=0.39; greedy |Y| with Y/Y avoiding B: 8 (0.10(p-1)), sqrt(p)=8.9
+p=101: min_kappa |B|=38 (kappa=1), |B|/(p-2)=0.38; greedy |Y| with Y/Y avoiding B: 9 (0.09(p-1)), sqrt(p)=10.0
+p=131: min_kappa |B|=54 (kappa=22), |B|/(p-2)=0.42; greedy |Y| with Y/Y avoiding B: 8 (0.06(p-1)), sqrt(p)=11.4
+p=151: min_kappa |B|=62 (kappa=22), |B|/(p-2)=0.42; greedy |Y| with Y/Y avoiding B: 8 (0.05(p-1)), sqrt(p)=12.3
+p=199: min_kappa |B|=84 (kappa=16), |B|/(p-2)=0.43; greedy |Y| with Y/Y avoiding B: 11 (0.06(p-1)), sqrt(p)=14.1

@@ -1,0 +1,2 @@
+q=101 j=4 coeffs(A..H)=(1, 0, 1, 100, 0, 0, 0) pairs=150: deg mean=97.06 (q=101) deg range=[75,115]; N/q^(j-3): mean=0.863 min=0.436 max=3.970; E[N^2]/E[N]^2=1.118; max|N-q^(j-3)|/q^(j-3.5)=29.85; frac N=0: 0.000 [22s]
+q=211 j=4 coeffs(A..H)=(1, 0, 1, 210, 0, 0, 0) pairs=150: deg mean=206.93 (q=211) deg range=[176,235]; N/q^(j-3): mean=0.946 min=0.659 max=3.725; E[N^2]/E[N]^2=1.072; max|N-q^(j-3)|/q^(j-3.5)=39.58; frac N=0: 0.000 [196s]

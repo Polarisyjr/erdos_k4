@@ -1,0 +1,4 @@
+q=2 parameter choices=2 max coincidences=0 projection kernels=21 variance numerator=3605
+q=3 parameter choices=6 max coincidences=3 projection kernels=91 variance numerator=63094
+q=5 parameter choices=20 max coincidences=3 projection kernels=651 variance numerator=4150800
+q=7 parameter choices=42 max coincidences=3 projection kernels=2451 variance numerator=57513554

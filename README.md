@@ -6,6 +6,16 @@
 
 **一般问题仍未解决。** 目标是所有素数幂上 $M_4(q)=o(q^4)$。四条不同线须交于四个互异有限点，允许三角形。[第二轮五项进展与完整归约](notes/conlon_round2.md) · [本轮核验输出](notes/checks/2026-12-16-round2.txt)
 
+[原图上的单片负二次型](proofs/conlon_single_slice_spectrum.md)。对一般反例，正比例三维片各自有一个零均值向量，在完整简单图上的 Rayleigh 商至多 $-c_\delta q^2$。允许对片内点度偏差作相对二范数 $O(q^{-1/100})$ 的调整。
+
+[平行切片上的负二次型](proofs/conlon_parallel_slice_spectrum.md)。一般反例要求正比例的平行片对都有同一组末线产生的零均值负二次型。本稿 §7 的单片版本另有条件，见上方的加强稿。
+
+[固定简单图上的切片负相关](proofs/conlon_simple_slice_graph.md)。可固定三组方向互斥的线和一张稠密简单图。正比例三维片的诱导子图都须在另两组的点度偏差之间产生 $\Omega_\delta(q^5)$ 的负相关。固定图版本见 §8，仍未排除这种相关。
+
+[三维切片检测终点重合](proofs/conlon_slice_covariance.md)。若有正密度反例，去掉过大的平行类后，至少常数比例的三维片各有 $\Omega_\delta(q^5)$ 的平方和亏损。尚未排除这种亏损。
+
+[一般反例的径向投影](proofs/conlon_radial_closure.md)。对正比例起点，任取足够多个非零倍率，其中两个不同倍率之比会给出大量红蓝路径匹配。四条边的方向已限制在三维。仍缺倍率恰为 $1$ 的匹配。
+
 [一般反例的终点投影](proofs/conlon_endpoint_projection.md)。每个起点可以独立选终点的三维线性投影。存在一个染色使所有这些方案都产生 $\Omega_\delta(q^9)$ 个正反向投影匹配。尚缺原空间的精确闭合。
 
 [素域上排除任意横截折点超平面](proofs/conlon_semilinear_centers.md) · [扩域中的切片](proofs/conlon_semilinear_slices.md)。新候选证明把一般域上的横截超平面集中归约到非平凡域自同构。素域上尚需处理其他类型的集中和折点分散。

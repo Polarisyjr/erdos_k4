@@ -1,0 +1,6 @@
+q=4 a^2+e^2 base (1,1,0,1): every (u,r)-fibre is a clique in G_X: True  => alpha(G_X) <= (q-1)^2 = 9
+q=4 e (He, C=0) base (1,1,0,1): every (u,r)-fibre is a clique in G_X: True  => alpha(G_X) <= (q-1)^2 = 9
+q=8 a^2+e^2 base (1,1,0,1): every (u,r)-fibre is a clique in G_X: True  => alpha(G_X) <= (q-1)^2 = 49
+q=8 e (He, C=0) base (1,1,0,1): every (u,r)-fibre is a clique in G_X: True  => alpha(G_X) <= (q-1)^2 = 49
+q=16 a^2+e^2 base (1,1,0,1): every (u,r)-fibre is a clique in G_X: True  => alpha(G_X) <= (q-1)^2 = 225
+q=16 e (He, C=0) base (1,1,0,1): every (u,r)-fibre is a clique in G_X: True  => alpha(G_X) <= (q-1)^2 = 225

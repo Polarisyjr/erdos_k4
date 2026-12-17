@@ -1,0 +1,14 @@
+p=7 verify formula vs brute force: (300, 300)
+p=7: pair-compat density=0.563  best #cols=7 (frac 1.00) conflicts=0 sol=[(0, 3), (1, 2), (2, 2), (3, 5), (4, 2), (5, 5), (6, 5)]
+p=11 verify formula vs brute force: (300, 300)
+p=11: pair-compat density=0.525  best #cols=10 (frac 0.91) conflicts=0 sol=[(1, 1), (2, 8), (3, 5), (4, 9), (5, 4), (6, 7), (7, 2), (8, 6), (9, 3), (10, 10)]
+p=13 verify formula vs brute force: (300, 300)
+p=13: pair-compat density=0.518  best #cols=8 (frac 0.62) conflicts=0 sol=[(1, 9), (4, 3), (5, 11), (6, 11), (7, 2), (8, 2), (9, 10), (12, 4)]
+p=17: pair-compat density=0.511  best #cols=10 (frac 0.59) conflicts=0 sol=[(2, 16), (3, 14), (5, 6), (7, 10), (8, 2), (9, 15), (10, 7), (12, 11), (14, 3), (15, 1)]
+p=19: pair-compat density=0.508  best #cols=10 (frac 0.53) conflicts=0 sol=[(1, 14), (2, 16), (3, 1), (4, 4), (5, 15), (14, 4), (15, 15), (16, 18), (17, 3), (18, 5)]
+p=23: pair-compat density=0.506  best #cols=10 (frac 0.43) conflicts=0 sol=[(2, 15), (4, 13), (8, 2), (9, 11), (11, 12), (12, 11), (14, 12), (15, 21), (19, 10), (21, 8)]
+p=29: best #cols=11 frac=0.38 ratio to sqrt(p)=2.04
+p=31: best #cols=11 frac=0.35 ratio to sqrt(p)=1.98
+p=37: best #cols=12 frac=0.32 ratio to sqrt(p)=1.97
+p=41: best #cols=12 frac=0.29 ratio to sqrt(p)=1.87
+p=47: best #cols=13 frac=0.28 ratio to sqrt(p)=1.90

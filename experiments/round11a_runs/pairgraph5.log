@@ -1,0 +1,5 @@
+  q=5 Q         : |V(GG)|=12500 = q^5(q-1), |E(GG)|=30000; alpha(GG) in [7500, 7500] (OPTIMAL, indep check True); in units q^4(q-1): [3.000, 3.000] [23s]
+  q=5 a2        : |V(GG)|=12500 = q^5(q-1), |E(GG)|=50000; alpha(GG) in [4991, 5833] (FEASIBLE, indep check True); in units q^4(q-1): [1.996, 2.333] [606s]
+  q=5 rand      : |V(GG)|=12500 = q^5(q-1), |E(GG)|=51060; alpha(GG) in [4097, 5017] (FEASIBLE, indep check True); in units q^4(q-1): [1.639, 2.007] [602s]
+  q=5 alpha0    : |V(GG)|=12500 = q^5(q-1), |E(GG)|=47040; alpha(GG) in [4864, 5304] (FEASIBLE, indep check True); in units q^4(q-1): [1.946, 2.122] [602s]
+  q=5 mab       : |V(GG)|=12500 = q^5(q-1), |E(GG)|=40000; alpha(GG) in [4500, 4500] (OPTIMAL, indep check True); in units q^4(q-1): [1.800, 1.800] [5s]

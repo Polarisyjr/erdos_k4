@@ -1,0 +1,1 @@
+q=9 b0=sq theta (eps=0.001): value=633.360 status=optimal |V|=576 value/|V|=1.0996 value/(q-1)^2=9.896  [LP(clique)=|V|: s1!=s2 on all edges True]  [960s]

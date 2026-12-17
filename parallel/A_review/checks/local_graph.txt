@@ -1,0 +1,75 @@
+== q=5: |V|=80, edges=40, predicted q(q-1)(q-3)^2/2=40
+  translation structure OK; edge set == D condition; delta formula OK; base edges(ordered)=16
+  degree: min=0 max=2 mean=1.0000 (q-3)^2/(q-1)=1.0000; (max-q)/sqrt q=-1.342 (min-q)/sqrt q=-2.236
+  block xi=0: lambda_min=-1.4142 lambda_2nd_min=-1.4142 lambda_max=1.4142 2nd_max=1.4142  |lambda_min|/sqrt q=0.632 /q=0.283 /q^(11/12)=0.323
+  block xi=square(1): lambda_min=-1.4142 lambda_2nd_min=-1.4142 lambda_max=1.4142 2nd_max=1.4142  |lambda_min|/sqrt q=0.632 /q=0.283 /q^(11/12)=0.323
+  block xi=nonsquare(2): lambda_min=-1.4142 lambda_2nd_min=-1.4142 lambda_max=1.4142 2nd_max=1.4142  |lambda_min|/sqrt q=0.632 /q=0.283 /q^(11/12)=0.323
+  all nonzero xi isospectral to their square-class rep: OK; square vs nonsquare same spectrum: True
+  full local graph spectrum == union of blocks: True; full lambda_min=-1.4142
+  tr(T0^6)=64.0  |Z(F_q)| direct=64  ratio tr0/q^6=0.0041  lambda_max^6/q^6=0.0005
+  sum_xi tr(T_xi^6)=320.0  q|Z_eq| direct=320  |Z_eq|/q^5=0.0205
+  sum of lambda^6 over non-top eigenvalues of T0 = 56.0; /q^(11/2)=0.0080
+  tr6 per class: square=64.0 nonsquare=64.0; /q^5: 0.0205, 0.0205
+  overall lambda_min(T)=-1.4142; density bound |lmin|/(min deg + |lmin|) ~ nan
+  base point (3, 4, 0, 4): edges=40 (origin 40); degree multiset equal: True
+  base point (2, 2, 3, 1): edges=40 (origin 40); degree multiset equal: True
+== q=7: |V|=252, edges=336, predicted q(q-1)(q-3)^2/2=336
+  translation structure OK; edge set == D condition; delta formula OK; base edges(ordered)=96
+  degree: min=0 max=5 mean=2.6667 (q-3)^2/(q-1)=2.6667; (max-q)/sqrt q=-0.756 (min-q)/sqrt q=-2.646
+  block xi=0: lambda_min=-2.5106 lambda_2nd_min=-2.5035 lambda_max=4.2588 2nd_max=2.8051  |lambda_min|/sqrt q=0.949 /q=0.359 /q^(11/12)=0.422
+  block xi=square(1): lambda_min=-2.7337 lambda_2nd_min=-2.7004 lambda_max=3.4986 2nd_max=3.2301  |lambda_min|/sqrt q=1.033 /q=0.391 /q^(11/12)=0.459
+  block xi=nonsquare(3): lambda_min=-2.7337 lambda_2nd_min=-2.7004 lambda_max=3.4986 2nd_max=3.2301  |lambda_min|/sqrt q=1.033 /q=0.391 /q^(11/12)=0.459
+  all nonzero xi isospectral to their square-class rep: OK; square vs nonsquare same spectrum: True
+  full local graph spectrum == union of blocks: True; full lambda_min=-2.7337
+  tr(T0^6)=8088.0  |Z(F_q)| direct=8088  ratio tr0/q^6=0.0687  lambda_max^6/q^6=0.0507
+  sum_xi tr(T_xi^6)=36456.0  q|Z_eq| direct=36456  |Z_eq|/q^5=0.3099
+  sum of lambda^6 over non-top eigenvalues of T0 = 2121.6; /q^(11/2)=0.0477
+  tr6 per class: square=4728.0 nonsquare=4728.0; /q^5: 0.2813, 0.2813
+  overall lambda_min(T)=-2.7337; density bound |lmin|/(min deg + |lmin|) ~ nan
+  base point (6, 4, 4, 6): edges=336 (origin 336); degree multiset equal: True
+  base point (4, 5, 5, 1): edges=336 (origin 336); degree multiset equal: True
+== q=9: |V|=576, edges=1296, predicted q(q-1)(q-3)^2/2=1296
+  translation structure OK; edge set == D condition; delta formula OK; base edges(ordered)=288
+  degree: min=2 max=8 mean=4.5000 (q-3)^2/(q-1)=4.5000; (max-q)/sqrt q=-0.333 (min-q)/sqrt q=-2.333
+  block xi=0: lambda_min=-3.5077 lambda_2nd_min=-3.3028 lambda_max=6.5106 2nd_max=4.0289  |lambda_min|/sqrt q=1.169 /q=0.390 /q^(11/12)=0.468
+  block xi=square(1): lambda_min=-3.5743 lambda_2nd_min=-3.5628 lambda_max=5.3580 2nd_max=4.2837  |lambda_min|/sqrt q=1.191 /q=0.397 /q^(11/12)=0.477
+  block xi=nonsquare(4): lambda_min=-3.9749 lambda_2nd_min=-3.9749 lambda_max=4.5659 2nd_max=4.1333  |lambda_min|/sqrt q=1.325 /q=0.442 /q^(11/12)=0.530
+  all nonzero xi isospectral to their square-class rep: OK; square vs nonsquare same spectrum: False
+  full local graph spectrum == union of blocks: True; full lambda_min=-3.9749
+  tr(T0^6)=101760.0  |Z(F_q)| direct=101760  ratio tr0/q^6=0.1915  lambda_max^6/q^6=0.1433
+  sum_xi tr(T_xi^6)=496368.0  q|Z_eq| direct=496368  |Z_eq|/q^5=0.9340
+  sum of lambda^6 over non-top eigenvalues of T0 = 25600.7; /q^(11/2)=0.1445
+  tr6 per class: square=56292.0 nonsquare=42360.0; /q^5: 0.9533, 0.7174
+  overall lambda_min(T)=-3.9749; density bound |lmin|/(min deg + |lmin|) ~ 0.6653
+  base point (3, 7, 8, 2): edges=1296 (origin 1296); degree multiset equal: True
+  base point (1, 5, 6, 6): edges=1296 (origin 1296); degree multiset equal: True
+== q=11: |V|=1100, edges=3520, predicted q(q-1)(q-3)^2/2=3520
+  translation structure OK; edge set == D condition; delta formula OK; base edges(ordered)=640
+  degree: min=1 max=10 mean=6.4000 (q-3)^2/(q-1)=6.4000; (max-q)/sqrt q=-0.302 (min-q)/sqrt q=-3.015
+  block xi=0: lambda_min=-3.9443 lambda_2nd_min=-3.9443 lambda_max=7.5577 2nd_max=5.0414  |lambda_min|/sqrt q=1.189 /q=0.359 /q^(11/12)=0.438
+  block xi=square(1): lambda_min=-4.2224 lambda_2nd_min=-4.1053 lambda_max=5.3130 2nd_max=5.1962  |lambda_min|/sqrt q=1.273 /q=0.384 /q^(11/12)=0.469
+  block xi=nonsquare(2): lambda_min=-4.2224 lambda_2nd_min=-4.1053 lambda_max=5.3130 2nd_max=5.1962  |lambda_min|/sqrt q=1.273 /q=0.384 /q^(11/12)=0.469
+  all nonzero xi isospectral to their square-class rep: OK; square vs nonsquare same spectrum: True
+  full local graph spectrum == union of blocks: True; full lambda_min=-4.2224
+  tr(T0^6)=320920.0  |Z(F_q)| direct=320920  ratio tr0/q^6=0.1812  lambda_max^6/q^6=0.1052
+  sum_xi tr(T_xi^6)=1903880.0  q|Z_eq| direct=1903880  |Z_eq|/q^5=1.0747
+  sum of lambda^6 over non-top eigenvalues of T0 = 134566.1; /q^(11/2)=0.2519
+  tr6 per class: square=158296.0 nonsquare=158296.0; /q^5: 0.9829, 0.9829
+  overall lambda_min(T)=-4.2224; density bound |lmin|/(min deg + |lmin|) ~ 0.8085
+  base point (1, 1, 8, 5): edges=3520 (origin 3520); degree multiset equal: True
+  base point (6, 6, 7, 0): edges=3520 (origin 3520); degree multiset equal: True
+== q=13: |V|=1872, edges=7800, predicted q(q-1)(q-3)^2/2=7800
+  translation structure OK; edge set == D condition; delta formula OK; base edges(ordered)=1200
+  degree: min=4 max=13 mean=8.3333 (q-3)^2/(q-1)=8.3333; (max-q)/sqrt q=0.000 (min-q)/sqrt q=-2.496
+  block xi=0: lambda_min=-4.4674 lambda_2nd_min=-4.4674 lambda_max=9.2378 2nd_max=5.9948  |lambda_min|/sqrt q=1.239 /q=0.344 /q^(11/12)=0.426
+  block xi=square(1): lambda_min=-4.7568 lambda_2nd_min=-4.6574 lambda_max=6.2335 2nd_max=5.8297  |lambda_min|/sqrt q=1.319 /q=0.366 /q^(11/12)=0.453
+  block xi=nonsquare(2): lambda_min=-4.9075 lambda_2nd_min=-4.6592 lambda_max=6.1226 2nd_max=5.9180  |lambda_min|/sqrt q=1.361 /q=0.378 /q^(11/12)=0.467
+  all nonzero xi isospectral to their square-class rep: OK; square vs nonsquare same spectrum: False
+  full local graph spectrum == union of blocks: True; full lambda_min=-4.9075
+  tr(T0^6)=1036392.0  |Z(F_q)| direct=1036392  ratio tr0/q^6=0.2147  lambda_max^6/q^6=0.1288
+  sum_xi tr(T_xi^6)=6609408.0  q|Z_eq| direct=6609408  |Z_eq|/q^5=1.3693
+  sum of lambda^6 over non-top eigenvalues of T0 = 414933.0; /q^(11/2)=0.3099
+  tr6 per class: square=458425.6 nonsquare=470410.4; /q^5: 1.2347, 1.2670
+  overall lambda_min(T)=-4.9075; density bound |lmin|/(min deg + |lmin|) ~ 0.5509
+  base point (11, 11, 10, 11): edges=7800 (origin 7800); degree multiset equal: True
+  base point (0, 10, 12, 3): edges=7800 (origin 7800); degree multiset equal: True

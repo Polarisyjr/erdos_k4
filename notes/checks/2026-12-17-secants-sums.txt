@@ -1,0 +1,4 @@
+Q=2 cone=10 Fourier values=[10, 2, -2] invertible targets=6 decompositions per target=6 direction tests=3
+Q=3 cone=33 Fourier values=[33, 6, -3] invertible targets=48 decompositions per target=12 direction tests=3
+Q=5 cone=145 Fourier values=[145, 20, -5] invertible targets=480 decompositions per target=30 direction tests=3
+Q=7 cone=385 Fourier values=[385, 42, -7] invertible targets=2016 decompositions per target=56 direction tests=3

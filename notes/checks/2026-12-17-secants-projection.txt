@@ -1,0 +1,8 @@
+symbolic inverse A,B,l,m OK
+Pluecker degree 1 restriction rank 6 max affine degree 2
+Pluecker degree 2 restriction rank 20 max affine degree 4
+Pluecker degree 3 restriction rank 50 max affine degree 6
+Pluecker degree 4 restriction rank 105 max affine degree 8
+q 2 nonrational kernels 70 ordered column pairs per kernel 3
+q 3 nonrational kernels 780 ordered column pairs per kernel 8
+q 5 nonrational kernels 16120 ordered column pairs per kernel 24

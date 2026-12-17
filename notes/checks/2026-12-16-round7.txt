@@ -1,0 +1,71 @@
+====================================================================================================
+PART A: K^6 random side
+A0 q=5: eigenvalue classes {class: values} = {'zero': {620}, 'a=tb,b!=0': {120}, 'other': {-5}};  predicted zero:620, a=tb:120, other:-5
+A0 q=7: eigenvalue classes {class: values} = {'zero': {2394}, 'a=tb,b!=0': {336}, 'other': {-7}};  predicted zero:2394, a=tb:336, other:-7
+A1 q=5 random |S|=171: brute ordered quads=1056, trA4-Back-Coll-Tri=1056, variance form=1056
+A1 q=5 random |S|=266: brute ordered quads=4288, trA4-Back-Coll-Tri=4288, variance form=4288
+A2 q=5 |S|=252: tr A^4=160224.0  main+V+C+H=160224.0  (H from slice matrices=142531.7; Back+Coll+Tri=155784.0)
+A3 decomposition (ordered quadrilaterals); delta=|S|/q^4; all quantities / q^8
+family              q  delta       Q4     main       V        C    Hcirc    Back    Coll     Tri    exVar  genFour  lrgFour
+random d=.5         5  0.496   0.0237   0.0252  0.0408   0.0147  -0.0570  0.4267  0.0952  0.0262   0.0118   0.1791   0.1446
+random d=.2         5  0.187   0.0010   0.0005  0.0025   0.0030  -0.0050  0.0939  0.0359  0.0020   0.0014   0.2684   0.2198
+Wenger              5  1.000   0.5120   0.4160  0.0000   0.0000   0.0960  1.2480  0.1920  0.0000   0.2494   0.7236   0.0000
+v5                  5  1.000   0.2560   0.4160  0.0000   0.0000  -0.1600  1.2480  0.1920  0.0000  -0.0066   1.0000   0.0000
+MonsterA            5  1.000   0.5120   0.4160  0.0000   0.0000   0.0960  1.2480  0.1920  0.0000   0.2494   1.0000   0.0000
+F_{q^3}             5  1.000   0.5120   0.4160  0.0000   0.0000   0.0960  1.2480  0.1920  0.0000   0.2494   1.0000   0.0000
+v5 Sidon|A|=3       5  0.600   0.0000   0.0539  0.0000   0.0000  -0.0539  0.4416  0.1152  0.0000  -0.0236   1.0000   0.0000
+random d=.5         7  0.485   0.0293   0.0301  0.0354   0.0101  -0.0462  0.4394  0.1698  0.0282   0.0135   0.0916   0.0874
+random d=.2         7  0.189   0.0008   0.0007  0.0021   0.0015  -0.0036  0.0885  0.0662  0.0018   0.0010   0.1545   0.1281
+Wenger              7  1.000   0.6297   0.5423  0.0000   0.0000   0.0875  1.4519  0.3499  0.0000   0.2330   0.6773   0.0000
+v5                  7  1.000   0.4198   0.5423  0.0000   0.0000  -0.1224  1.4519  0.3499  0.0000   0.0231   1.0000   0.0000
+MonsterA            7  1.000   0.6297   0.5423  0.0000   0.0000   0.0875  1.4519  0.3499  0.0000   0.2330   1.0000   0.0000
+F_{q^3}             7  1.000   0.6297   0.5423  0.0000   0.0000   0.0875  1.4519  0.3499  0.0000   0.2330   1.0000   0.0000
+v5 Sidon|A|=4       7  0.571   0.0000   0.0578  0.0000   0.0000  -0.0578  0.4698  0.1999  0.0000  -0.0324   1.0000   0.0000
+A4 coloured counts: brute-force check (q=5, random family, random colours)
+   |S|=211  N_alt: matrix=16 brute(R,B,R,B)=16;  N_pair: matrix=16 brute(R,R,B,B)=16
+A4 colourings; ratios N/main; Fourier biases (generic, large spectrum) of red class
+colouring                   q  I_RB/q^6  N_alt/main N_pair/main  genFourR  lrgFourR  genFourB
+A1 MonsterA lin             5    0.0240      0.0000      4.5703    1.0000    1.0000    1.0000
+A2 v5 slope                 5    0.0400      0.0000      0.0000    1.0000    0.0000    1.0000
+A3 Wenger interval          5    0.1600      9.7500      0.0000    1.0000    0.0000    1.0000
+A3r Wenger random dirs      5    0.2400      6.5000      0.0000    1.0000    0.0000    1.0000
+random S, random col        5    0.0647      0.9956      1.0784    0.2389    0.1711    0.2738
+A1 MonsterA lin             7    0.0583      0.0000      3.1398    1.0000    0.9010    1.0000
+A2 v5 slope                 7    0.0816      0.0000      5.5556    1.0000    0.0000    1.0000
+A3 Wenger interval          7    0.1837      7.4074      0.0000    1.0000    0.0000    1.0000
+A3r Wenger random dirs      7    0.2449      5.5556      0.0000    1.0000    0.0000    0.9267
+random S, random col        7    0.0571      0.9549      0.9678    0.1344    0.1082    0.1360
+A5 A3q (Wenger, red = directions t in QR, blue = t in non-residues) K^6 Fourier bias of colour classes: q=11: R=0.911 B=0.911 (q^-1/2=0.302); q=13: R=0.971 B=0.971 (q^-1/2=0.277); q=17: R=0.805 B=0.805 (q^-1/2=0.243); q=19: R=0.782 B=0.782 (q^-1/2=0.229); q=23: R=0.693 B=0.693 (q^-1/2=0.209); q=29: R=0.693 B=0.693 (q^-1/2=0.186); q=31: R=0.654 B=0.654 (q^-1/2=0.180); q=37: R=0.675 B=0.675 (q^-1/2=0.164); q=41: R=0.608 B=0.608 (q^-1/2=0.156); q=43: R=0.576 B=0.576 (q^-1/2=0.152); q=47: R=0.577 B=0.577 (q^-1/2=0.146); q=53: R=0.516 B=0.516 (q^-1/2=0.137)
+A5 q=7: |gamma-gamma+gamma|/q^3=0.449, so |S-S+S|/|S| for the Wenger host is 22.00 = 0.449 q^2
+A5 q=11: |gamma-gamma+gamma|/q^3=0.463, so |S-S+S|/|S| for the Wenger host is 56.00 = 0.463 q^2
+A5 q=13: |gamma-gamma+gamma|/q^3=0.467, so |S-S+S|/|S| for the Wenger host is 79.00 = 0.467 q^2
+====================================================================================================
+PART B: v5 host
+B1 q=5: base points=625, ordered quadrilaterals per base point=[160] (predicted q(q-1)^2(q-3)=160), non-closing=0, failing parabola/additivity=0
+B1 q=7: base points=40, ordered quadrilaterals per base point=[1008] (predicted q(q-1)^2(q-3)=1008), non-closing=0, failing parabola/additivity=0
+B2 q=7: sheet pairs tested=3087, adjacency != Cayley(C) prediction: 0
+B2 q=11: sheet pairs tested=19965, adjacency != Cayley(C) prediction: 0
+B2 q=13: sheet pairs tested=39546, adjacency != Cayley(C) prediction: 0
+B3 M(q)/(2 sqrt q + 1): 5:0.591 7:0.859 11:0.683 13:0.969 17:0.868 19:0.774 23:0.911 29:0.785 31:0.851 37:0.990 41:0.872 43:0.957 47:0.968 53:0.923 59:0.874 61:0.911 67:0.977 71:0.931 73:0.957 79:0.995 83:0.952 89:0.894 97:0.941 101:0.921
+B4 q=11 dens=0.15: N_pair=2 (dense model nu^2*sum r_R r_B=12.4); min_a [T_a - (nu X_a - M sqrt X_a)]=12.3 (>=0 required); sum_C r_R r_B=106 >= bound -2068
+B4 q=11 dens=0.3: N_pair=26 (dense model nu^2*sum r_R r_B=49.1); min_a [T_a - (nu X_a - M sqrt X_a)]=29.3 (>=0 required); sum_C r_R r_B=576 >= bound -4124
+B4 q=13 dens=0.15: N_pair=10 (dense model nu^2*sum r_R r_B=16.4); min_a [T_a - (nu X_a - M sqrt X_a)]=0.0 (>=0 required); sum_C r_R r_B=116 >= bound -5229
+B4 q=13 dens=0.3: N_pair=112 (dense model nu^2*sum r_R r_B=190.0); min_a [T_a - (nu X_a - M sqrt X_a)]=77.1 (>=0 required); sum_C r_R r_B=2214 >= bound -17111
+B4 q=17 dens=0.15: N_pair=20 (dense model nu^2*sum r_R r_B=17.8); min_a [T_a - (nu X_a - M sqrt X_a)]=17.7 (>=0 required); sum_C r_R r_B=276 >= bound -9238
+B4 q=17 dens=0.3: N_pair=712 (dense model nu^2*sum r_R r_B=807.4); min_a [T_a - (nu X_a - M sqrt X_a)]=221.3 (>=0 required); sum_C r_R r_B=14976 >= bound -55112
+B5 q=7 forbid=pair secs=5 seed=1 iters=793600 best_E_RB=126 recount_E=126 viol=0 |R|=21 |B|=28 E/q^2=2.571 E/q^2.5=0.9719 bound2phi_q^2.5=419.5
+B5 q=7 forbid=22 secs=5 seed=1 iters=779264 best_E_RB=63 recount_E=63 viol=0 |R|=21 |B|=21 E/q^2=1.286 E/q^2.5=0.4860 bound2phi_q^2.5=419.5
+B5 q=11 forbid=pair secs=8 seed=1 iters=370688 best_E_RB=290 recount_E=290 viol=0 |R|=92 |B|=29 E/q^2=2.397 E/q^2.5=0.7226 bound2phi_q^2.5=1298.7
+B5 q=11 forbid=22 secs=8 seed=1 iters=375808 best_E_RB=153 recount_E=153 viol=0 |R|=74 |B|=25 E/q^2=1.264 E/q^2.5=0.3812 bound2phi_q^2.5=1298.7
+B5 q=13 forbid=pair secs=10 seed=1 iters=310272 best_E_RB=552 recount_E=552 viol=0 |R|=46 |B|=123 E/q^2=3.266 E/q^2.5=0.9059 bound2phi_q^2.5=1971.9
+B5 q=13 forbid=22 secs=10 seed=1 iters=312320 best_E_RB=238 recount_E=238 viol=0 |R|=34 |B|=102 E/q^2=1.408 E/q^2.5=0.3906 bound2phi_q^2.5=1971.9
+B5 q=17 forbid=pair secs=14 seed=1 iters=233472 best_E_RB=864 recount_E=864 viol=0 |R|=54 |B|=235 E/q^2=2.990 E/q^2.5=0.7251 bound2phi_q^2.5=3856.0
+B5 q=17 forbid=22 secs=14 seed=1 iters=236544 best_E_RB=381 recount_E=381 viol=0 |R|=43 |B|=177 E/q^2=1.318 E/q^2.5=0.3197 bound2phi_q^2.5=3856.0
+B5 q=19 forbid=pair secs=16 seed=1 iters=207872 best_E_RB=1062 recount_E=1062 viol=0 |R|=59 |B|=302 E/q^2=2.942 E/q^2.5=0.6749 bound2phi_q^2.5=5092.2
+B5 q=19 forbid=22 secs=16 seed=1 iters=209920 best_E_RB=469 recount_E=469 viol=0 |R|=229 |B|=45 E/q^2=1.299 E/q^2.5=0.2980 bound2phi_q^2.5=5092.2
+B5 q=23 forbid=pair secs=20 seed=1 iters=169984 best_E_RB=1716 recount_E=1716 viol=0 |R|=78 |B|=451 E/q^2=3.244 E/q^2.5=0.6764 bound2phi_q^2.5=8209.9
+B5 q=23 forbid=22 secs=20 seed=1 iters=172032 best_E_RB=661 recount_E=661 viol=0 |R|=57 |B|=318 E/q^2=1.250 E/q^2.5=0.2605 bound2phi_q^2.5=8209.9
+
+real	7m3.631s
+user	7m2.523s
+sys	0m1.001s

@@ -1,0 +1,4 @@
+q=2 transverse=72 pairs=2556 good_edges=0 matching=11 proper_cycles=0 degenerate_cycles=0
+q=3 transverse=864 pairs=372816 good_edges=15552 matching=70 proper_cycles=4 degenerate_cycles=13
+q=5 transverse=18000 pairs=660675 good_edges=16469 matching=582 proper_cycles=2283 degenerate_cycles=9238
+q=7 transverse=131712 pairs=660675 good_edges=9915 matching=2320 proper_cycles=95020 degenerate_cycles=257236

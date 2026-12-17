@@ -1,0 +1,3 @@
+base 25 final 314 q=5 nlines=314 max_in_complex=111 frac=0.3535 n_maximizers=1
+base 229 final 316 q=5 nlines=316 max_in_complex=204 frac=0.6456 n_maximizers=1
+base 351 final 356 q=5 nlines=356 max_in_complex=326 frac=0.9157 n_maximizers=1

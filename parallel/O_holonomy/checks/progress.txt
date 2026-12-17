@@ -1,0 +1,8 @@
+2026-12-17 07:02:44 start route O
+07:05:22 hosts.py/triangle_hol.py: cocycle formula mu=-cyc ratio verified p=5 all 9 hosts (formula_bad=0, axis_bad=0)
+07:09:57 general_family.py: records q5/q7 are surface hosts (q7: classes of 49 lines each in one hyperplane, 96% of intersections in pairs |E_ab|>=2q); greedy/random families: max|E_ab|<=6, no heavy pairs
+07:09:57 record_host.py: record hosts q5,q7 have normal span rank 2 => triangle holonomy translations only (abelian)
+07:40 flat_anatomy.py/sympl_cond.py: flat 4-cycle <=> dirs rank3 + C2 (xy beta(c,a)=zw beta(d,b)) + C3 (offset relation); C2 automatic for symmetric beta, ~1/q for alternating rank 4
+07:50 flat_scaling.py: flat*q^2/m^4 const for quadric (~0.6) and K_q (~1.2); decays for symplectic-random-k (0.060->0.045, p=11->17) and generic (0.0062->0.0043, p=13->17)
+07:55 parallelogram lemma (quad-free => |E_ab|<=n_a+n_b) => heavy pairs need classes of size >= theta q^2 ; concurrent quadric host: levels Q(X-X0)=r are GQ-type, Bondy-Simonovits => O(q^{15/4})
+07:17:39 report.md write blocked by harness; full report returned as final message

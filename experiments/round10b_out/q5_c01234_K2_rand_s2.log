@@ -1,0 +1,2 @@
+init rand: obj=43 pen=1614749
+q=5 classes=0,1,2,3,4 K0=2.00 init=rand seed=2 it=5556400 best_cross=2139  best/q^5=0.6845 best/q^6=0.1369 final(obj=2139 pen=0)

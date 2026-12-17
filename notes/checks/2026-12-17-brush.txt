@@ -1,0 +1,10 @@
+GF(2) pencil plus transversal cases=4
+GF(3) pencil plus transversal cases=6
+GF(5) pencil plus transversal cases=10
+GF(7) pencil plus transversal cases=14
+GF(11) pencil plus transversal cases=22
+AG(2,3) all subsets=4096 admissible=704
+AG(4,2) greedy admissible prefixes=226
+AG(4,3) greedy admissible prefixes=274
+AG(4,5) greedy admissible prefixes=288
+AG(4,7) greedy admissible prefixes=288

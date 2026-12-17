@@ -1,0 +1,2 @@
+q=5 alpha=random: lines=625 points/line=5 lines/point min/max=5/5 brute quadrilaterals=12575  formula=12575 (ordered tuples 4024)
+q=5 alpha=a^2: lines=625 points/line=5 lines/point min/max=5/5 brute quadrilaterals=12500  formula=12500 (ordered tuples 4000)

@@ -1,0 +1,2 @@
+q=7 b0=sq: full labelling (U=V) ILP status=1 (Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None))  [840s]
+q=7 b0=sq: max labelled independent set: incumbent=190.99999999999997 dual bound=251.99999999999932 status=1 |V|=252  [840s]

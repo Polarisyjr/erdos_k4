@@ -1,0 +1,2 @@
+q=9 b0=zero: N=5184, degree in [58,58] (q^2-3q+4=58), lambda_max=58.000, lambda_min=-9.000, second=49.000, Hoffman N(-lmin)/(d-lmin)=696.4 = 10.88 (q-1)^2, |V|=576 = 9 (q-1)^2  [49s]
+q=9 b0=sq: N=5184, degree in [58,58] (q^2-3q+4=58), lambda_max=58.000, lambda_min=-8.989, second=18.000, Hoffman N(-lmin)/(d-lmin)=695.6 = 10.87 (q-1)^2, |V|=576 = 9 (q-1)^2  [47s]

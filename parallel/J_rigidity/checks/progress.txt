@@ -1,0 +1,8 @@
+05:38 start J_rigidity
+05:46 check_shared: shared-table criterion (M(Y) vs -V_phi, both pairings => no exemption for v!=0) and regulus form verified q=7,11,13, 1200 trials
+05:49 kY_search: annealed max K(Y)=|F_p^*\M(Y)|, eta=1/4: p=61:35,101:22,151:32,211:14 ; eta=1/8 not yet asymptotic (eta^2 p<4)
+05:51 shared_misc: intermediate target REFUTED (greedy |Y|~0.54p with M(Y) missing 1 square & 1 nonsquare, p<=1601); incidence lemma sanity ok. Tao 2015 only gives moderate expansion |P(A,B)|>=c|F| (web check), not small exceptional set
+05:51 kY_greedy: max density of Y missing K given values ~ p-independent (K=2:0.60, 8:0.34, 32:0.14 for p=401..1601), random/interval/geom/subgroup T alike => supports Conj E: K(Y)<=C(eta)
+05:56 scaling ansatz t=x^2 psi(R/x): 1D reformulation (Y/Y avoids B(psi)) verified p=7,11,13; annealed A(psi)<=3 gives |B|=(p-2) for p>=17; kappa/z: |B|/(p-2)=0.12 (p=19) -> 0.43 (p=199), greedy Y ~ sqrt(p): Weil artifacts at small p
+05:57 done; report.md write blocked -> full report returned to coordinator (J1/J2 shared-table rigidity, reduction to Conj E')
+06:08 note: scaling_ansatz.py anneal timed out (900s) at p=29,31; checks/scaling_ansatz.txt has rows through p=23 only, which is all the report cites

@@ -1,0 +1,14 @@
+paths q=3 lines=86 T=33 J=632 marks=1264 lost=146 conflicts=96 collisions=198
+paths q=5 lines=321 T=90 J=3048 marks=12192 lost=536 conflicts=810 collisions=1620
+local edges q=3 coefficient tuples=81 OK
+local edges q=4 coefficient tuples=256 OK
+local edges q=5 coefficient tuples=625 OK
+local edges q=7 coefficient tuples=22 OK
+local edges q=8 coefficient tuples=22 OK
+local edges q=9 coefficient tuples=22 OK
+local edges q=11 coefficient tuples=22 OK
+polar q=3 exceptional=216/729 moments OK
+polar q=4 exceptional=384/4096 moments OK
+polar q=5 exceptional=1816/15625 moments OK
+polar q=7 exceptional=6876/117649 moments OK
+polar q=8 exceptional=7168/262144 moments OK

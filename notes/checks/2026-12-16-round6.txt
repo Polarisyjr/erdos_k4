@@ -1,0 +1,109 @@
+# Round 6 checks (2026-12-16). Small-field numerics only; not asymptotic evidence.
+
+## python3 experiments/round6_driver.py  (compiles experiments/round6_c4tool.cpp)
+== host quadrilateral counts (all lines one color) ==
+host=monsterA q=5 scheme=all m=0 hostlines=625 deg[5,5] red=625 blue=0 I_RB=0 I_RB/q^5=0.0000 I_RB/q^6=0.00000 quads: mono=25000 three-one=0 alternating=0 paired=0
+host=v5 q=5 scheme=all m=0 hostlines=625 deg[5,5] red=625 blue=0 I_RB=0 I_RB/q^5=0.0000 I_RB/q^6=0.00000 quads: mono=12500 three-one=0 alternating=0 paired=0
+host=wenger q=5 scheme=all m=0 hostlines=625 deg[5,5] red=625 blue=0 I_RB=0 I_RB/q^5=0.0000 I_RB/q^6=0.00000 quads: mono=25000 three-one=0 alternating=0 paired=0
+host=monsterA q=7 scheme=all m=0 hostlines=2401 deg[7,7] red=2401 blue=0 I_RB=0 I_RB/q^5=0.0000 I_RB/q^6=0.00000 quads: mono=453789 three-one=0 alternating=0 paired=0
+host=v5 q=7 scheme=all m=0 hostlines=2401 deg[7,7] red=2401 blue=0 I_RB=0 I_RB/q^5=0.0000 I_RB/q^6=0.00000 quads: mono=302526 three-one=0 alternating=0 paired=0
+host=wenger q=7 scheme=all m=0 hostlines=2401 deg[7,7] red=2401 blue=0 I_RB=0 I_RB/q^5=0.0000 I_RB/q^6=0.00000 quads: mono=453789 three-one=0 alternating=0 paired=0
+== Theorem A: alternating-free colorings (A1 Monster A, A2 v5) and pair-free coloring (A3 Wenger) ==
+host=monsterA q=7 scheme=lin m=2 hostlines=2401 deg[7,7] red=686 blue=686 I_RB=6860 I_RB/q^5=0.4082 I_RB/q^6=0.05831 quads: mono=32928 three-one=6860 alternating=0 paired=48020
+host=v5 q=7 scheme=slope m=2 hostlines=2401 deg[7,7] red=686 blue=686 I_RB=9604 I_RB/q^5=0.5714 I_RB/q^6=0.08163 quads: mono=0 three-one=0 alternating=0 paired=14406
+host=wenger q=7 scheme=slope m=3 hostlines=2401 deg[7,7] red=1029 blue=1029 I_RB=21609 I_RB/q^5=1.2857 I_RB/q^6=0.18367 quads: mono=129654 three-one=0 alternating=194481 paired=0
+host=monsterA q=11 scheme=lin m=3 hostlines=14641 deg[11,11] red=3993 blue=3993 I_RB=107811 I_RB/q^5=0.6694 I_RB/q^6=0.06086 quads: mono=1014222 three-one=383328 alternating=0 paired=1557270
+host=v5 q=11 scheme=slope m=3 hostlines=14641 deg[11,11] red=3993 blue=3993 I_RB=131769 I_RB/q^5=0.8182 I_RB/q^6=0.07438 quads: mono=0 three-one=292820 alternating=0 paired=732050
+host=wenger q=11 scheme=slope m=5 hostlines=14641 deg[11,11] red=6655 blue=6655 I_RB=366025 I_RB/q^5=2.2727 I_RB/q^6=0.20661 quads: mono=7320500 three-one=0 alternating=9150625 paired=0
+host=monsterA q=13 scheme=lin m=3 hostlines=28561 deg[13,13] red=6591 blue=6591 I_RB=217503 I_RB/q^5=0.5858 I_RB/q^6=0.04506 quads: mono=2456246 three-one=966680 alternating=0 paired=3818386
+host=v5 q=13 scheme=slope m=3 hostlines=28561 deg[13,13] red=6591 blue=6591 I_RB=257049 I_RB/q^5=0.6923 I_RB/q^6=0.05325 quads: mono=0 three-one=685464 alternating=0 paired=1713660
+host=wenger q=13 scheme=slope m=6 hostlines=28561 deg[13,13] red=13182 blue=13182 I_RB=1028196 I_RB/q^5=2.7692 I_RB/q^6=0.21302 quads: mono=30845880 three-one=0 alternating=37015056 paired=0
+== Sidon slope colorings (v5: union of the two slope sets has no quadrilateral; Monster A: shown for contrast) ==
+host=monsterA q=5 scheme=sidon m=1 hostlines=625 deg[5,5] red=250 blue=125 I_RB=750 I_RB/q^5=0.2400 I_RB/q^6=0.04800 quads: mono=3000 three-one=375 alternating=0 paired=3000
+host=v5 q=5 scheme=sidon m=1 hostlines=625 deg[5,5] red=250 blue=125 I_RB=1250 I_RB/q^5=0.4000 I_RB/q^6=0.08000 quads: mono=0 three-one=0 alternating=0 paired=0
+host=monsterA q=7 scheme=sidon m=2 hostlines=2401 deg[7,7] red=686 blue=686 I_RB=6860 I_RB/q^5=0.4082 I_RB/q^6=0.05831 quads: mono=32928 three-one=6860 alternating=3430 paired=41160
+host=v5 q=7 scheme=sidon m=2 hostlines=2401 deg[7,7] red=686 blue=686 I_RB=9604 I_RB/q^5=0.5714 I_RB/q^6=0.08163 quads: mono=0 three-one=0 alternating=0 paired=0
+host=monsterA q=11 scheme=sidon m=3 hostlines=14641 deg[11,11] red=3993 blue=2662 I_RB=71874 I_RB/q^5=0.4463 I_RB/q^6=0.04057 quads: mono=693451 three-one=95832 alternating=95832 paired=718740
+host=v5 q=11 scheme=sidon m=3 hostlines=14641 deg[11,11] red=3993 blue=2662 I_RB=87846 I_RB/q^5=0.5455 I_RB/q^6=0.04959 quads: mono=0 three-one=0 alternating=0 paired=0
+== Monster A, cubic coloring attaining the two-layer bound q^4(q-1)/2 (Theorem B1') ==
+host=monsterA q=5 scheme=cubic m=1 hostlines=625 deg[5,5] red=125 blue=250 I_RB=1250 I_RB/q^5=0.4000 I_RB/q^6=0.08000 quads: mono=0 three-one=1250 alternating=0 paired=0
+host=monsterA q=7 scheme=cubic m=2 hostlines=2401 deg[7,7] red=343 blue=1029 I_RB=7203 I_RB/q^5=0.4286 I_RB/q^6=0.06122 quads: mono=7203 three-one=21609 alternating=0 paired=0
+host=monsterA q=11 scheme=cubic m=3 hostlines=14641 deg[11,11] red=1331 blue=6655 I_RB=73205 I_RB/q^5=0.4545 I_RB/q^6=0.04132 quads: mono=732050 three-one=732050 alternating=0 paired=0
+
+## local searches: round6_c4tool search <host> <q> <forbid> <secs> <seed>  (same as round6_driver.py --search)
+search host=monsterA q=5 forbid=22 hostquads=25000 secs=60 seed=1 best_I_RB=764 I_RB/q^5=0.2445 I_RB/q^6=0.04890 red=370 blue=68
+  recheck: I_RB=764 mono=3288 three-one=2350 alternating=0 paired=0
+search host=monsterA q=5 forbid=22 hostquads=25000 secs=60 seed=2 best_I_RB=773 I_RB/q^5=0.2474 I_RB/q^6=0.04947 red=71 blue=366
+  recheck: I_RB=773 mono=3655 three-one=2477 alternating=0 paired=0
+search host=monsterA q=5 forbid=22 hostquads=25000 secs=60 seed=3 best_I_RB=765 I_RB/q^5=0.2448 I_RB/q^6=0.04896 red=66 blue=382
+  recheck: I_RB=765 mono=3802 three-one=2515 alternating=0 paired=0
+search host=v5 q=5 forbid=22 hostquads=12500 secs=60 seed=1 best_I_RB=1875 I_RB/q^5=0.6000 I_RB/q^6=0.12000 red=245 blue=255
+  recheck: I_RB=1875 mono=0 three-one=2500 alternating=0 paired=0
+search host=v5 q=5 forbid=22 hostquads=12500 secs=60 seed=2 best_I_RB=2500 I_RB/q^5=0.8000 I_RB/q^6=0.16000 red=125 blue=500
+  recheck: I_RB=2500 mono=2500 three-one=10000 alternating=0 paired=0
+search host=v5 q=5 forbid=22 hostquads=12500 secs=60 seed=3 best_I_RB=1875 I_RB/q^5=0.6000 I_RB/q^6=0.12000 red=245 blue=255
+  recheck: I_RB=1875 mono=0 three-one=2500 alternating=0 paired=0
+search host=wenger q=5 forbid=22 hostquads=25000 secs=60 seed=1 best_I_RB=1116 I_RB/q^5=0.3571 I_RB/q^6=0.07142 red=63 blue=523
+  recheck: I_RB=1116 mono=11869 three-one=7687 alternating=0 paired=0
+search host=wenger q=5 forbid=22 hostquads=25000 secs=60 seed=2 best_I_RB=1112 I_RB/q^5=0.3558 I_RB/q^6=0.07117 red=64 blue=512
+  recheck: I_RB=1112 mono=10765 three-one=7351 alternating=0 paired=0
+search host=wenger q=5 forbid=22 hostquads=25000 secs=60 seed=3 best_I_RB=1097 I_RB/q^5=0.3510 I_RB/q^6=0.07021 red=66 blue=490
+  recheck: I_RB=1097 mono=9155 three-one=6754 alternating=0 paired=0
+search host=monsterA q=7 forbid=22 hostquads=453789 secs=240 seed=1 best_I_RB=2730 I_RB/q^5=0.1624 I_RB/q^6=0.02320 red=1573 blue=116
+  recheck: I_RB=2730 mono=94745 three-one=20098 alternating=0 paired=0
+search host=monsterA q=7 forbid=22 hostquads=453789 secs=240 seed=2 best_I_RB=2793 I_RB/q^5=0.1662 I_RB/q^6=0.02374 red=122 blue=1537
+  recheck: I_RB=2793 mono=88279 three-one=19908 alternating=0 paired=0
+search host=monsterA q=7 forbid=22 hostquads=453789 secs=240 seed=3 best_I_RB=2748 I_RB/q^5=0.1635 I_RB/q^6=0.02336 red=118 blue=1534
+  recheck: I_RB=2748 mono=85056 three-one=19586 alternating=0 paired=0
+search host=monsterA q=7 forbid=alt hostquads=453789 secs=240 seed=1 best_I_RB=7376 I_RB/q^5=0.4389 I_RB/q^6=0.06269 red=812 blue=833
+  recheck: I_RB=7376 mono=38151 three-one=36835 alternating=0 paired=24406
+search host=monsterA q=7 forbid=pair hostquads=453789 secs=240 seed=1 best_I_RB=8568 I_RB/q^5=0.5098 I_RB/q^6=0.07283 red=204 blue=2197
+  recheck: I_RB=8568 mono=306866 three-one=139622 alternating=7301 paired=0
+search host=v5 q=7 forbid=22 hostquads=302526 secs=240 seed=1 best_I_RB=14406 I_RB/q^5=0.8571 I_RB/q^6=0.12245 red=343 blue=2058
+  recheck: I_RB=14406 mono=129654 three-one=172872 alternating=0 paired=0
+search host=v5 q=7 forbid=22 hostquads=302526 secs=240 seed=2 best_I_RB=14406 I_RB/q^5=0.8571 I_RB/q^6=0.12245 red=343 blue=2058
+  recheck: I_RB=14406 mono=129654 three-one=172872 alternating=0 paired=0
+search host=v5 q=7 forbid=22 hostquads=302526 secs=240 seed=3 best_I_RB=14406 I_RB/q^5=0.8571 I_RB/q^6=0.12245 red=343 blue=2058
+  recheck: I_RB=14406 mono=129654 three-one=172872 alternating=0 paired=0
+search host=v5 q=7 forbid=alt hostquads=302526 secs=240 seed=1 best_I_RB=7772 I_RB/q^5=0.4624 I_RB/q^6=0.06606 red=851 blue=852
+  recheck: I_RB=7772 mono=29247 three-one=26824 alternating=0 paired=17225
+search host=v5 q=7 forbid=pair hostquads=302526 secs=240 seed=1 best_I_RB=9744 I_RB/q^5=0.5798 I_RB/q^6=0.08282 red=232 blue=2169
+  recheck: I_RB=9744 mono=192064 three-one=103996 alternating=6466 paired=0
+search host=wenger q=7 forbid=22 hostquads=453789 secs=240 seed=1 best_I_RB=5252 I_RB/q^5=0.3125 I_RB/q^6=0.04464 red=161 blue=1841
+  recheck: I_RB=5252 mono=187669 three-one=64712 alternating=0 paired=0
+search host=wenger q=7 forbid=22 hostquads=453789 secs=240 seed=2 best_I_RB=5086 I_RB/q^5=0.3026 I_RB/q^6=0.04323 red=149 blue=1939
+  recheck: I_RB=5086 mono=199810 three-one=68878 alternating=0 paired=0
+search host=wenger q=7 forbid=22 hostquads=453789 secs=240 seed=3 best_I_RB=5272 I_RB/q^5=0.3137 I_RB/q^6=0.04481 red=158 blue=1884
+  recheck: I_RB=5272 mono=190089 three-one=68049 alternating=0 paired=0
+search host=wenger q=7 forbid=alt hostquads=453789 secs=240 seed=1 best_I_RB=10866 I_RB/q^5=0.6465 I_RB/q^6=0.09236 red=295 blue=2106
+  recheck: I_RB=10866 mono=258201 three-one=168156 alternating=0 paired=27432
+search host=wenger q=7 forbid=pair hostquads=453789 secs=240 seed=1 best_I_RB=27178 I_RB/q^5=1.6171 I_RB/q^6=0.23101 red=1136 blue=1202
+  recheck: I_RB=27178 mono=125601 three-one=98563 alternating=185256 paired=0
+search host=monsterA q=11 forbid=22 hostquads=20131375 secs=600 seed=1 best_I_RB=13215 I_RB/q^5=0.0821 I_RB/q^6=0.00746 red=10904 blue=189
+  recheck: I_RB=13215 mono=6447017 three-one=325081 alternating=0 paired=0
+search host=v5 q=11 forbid=22 hostquads=16105100 secs=600 seed=1 best_I_RB=14349 I_RB/q^5=0.0891 I_RB/q^6=0.00810 red=11171 blue=193
+  recheck: I_RB=14349 mono=5639586 three-one=304990 alternating=0 paired=0
+
+## python3 experiments/round6_v5_invariants.py
+q=11: generated 142 quadrilaterals, closure and distinctness asserted
+  alternating invariants of degree <= 3: dimension 1: 1*a^1b^0d^0e^0
+  opposite invariants of degree <= 3: dimension 0
+q=13: generated 142 quadrilaterals, closure and distinctness asserted
+  alternating invariants of degree <= 3: dimension 1: 1*a^1b^0d^0e^0
+  opposite invariants of degree <= 3: dimension 0
+
+## python3 experiments/round6_theoremA_checks.py   (A2 = v5 host, slope coloring)
+q=11 m=3 L0 slope=0: |F cap G| total=0, max m on U_B=0, |U_B|/q^3=0.248, mean m/q=0.058, 4th central moment/q^7=0.0003, paired endpoint collisions (F(X,Z)>=2) summed over X in L0: 550
+q=11 m=3 L0 slope=1: |F cap G| total=0, max m on U_B=0, |U_B|/q^3=0.248, mean m/q=0.058, 4th central moment/q^7=0.0006, paired endpoint collisions (F(X,Z)>=2) summed over X in L0: 550
+q=11 m=3 L0 slope=1: |F cap G| total=0, max m on U_B=0, |U_B|/q^3=0.248, mean m/q=0.058, 4th central moment/q^7=0.0006, paired endpoint collisions (F(X,Z)>=2) summed over X in L0: 550
+q=13 m=3 L0 slope=0: |F cap G| total=0, max m on U_B=0, |U_B|/q^3=0.213, mean m/q=0.043, 4th central moment/q^7=0.0003, paired endpoint collisions (F(X,Z)>=2) summed over X in L0: 780
+q=13 m=3 L0 slope=1: |F cap G| total=0, max m on U_B=0, |U_B|/q^3=0.213, mean m/q=0.043, 4th central moment/q^7=0.0002, paired endpoint collisions (F(X,Z)>=2) summed over X in L0: 780
+q=13 m=3 L0 slope=0: |F cap G| total=0, max m on U_B=0, |U_B|/q^3=0.213, mean m/q=0.043, 4th central moment/q^7=0.0003, paired endpoint collisions (F(X,Z)>=2) summed over X in L0: 780
+q=17 m=4 L0 slope=3: |F cap G| total=0, max m on U_B=0, |U_B|/q^3=0.221, mean m/q=0.046, 4th central moment/q^7=0.0002, paired endpoint collisions (F(X,Z)>=2) summed over X in L0: 3808
+q=17 m=4 L0 slope=0: |F cap G| total=0, max m on U_B=0, |U_B|/q^3=0.221, mean m/q=0.046, 4th central moment/q^7=0.0002, paired endpoint collisions (F(X,Z)>=2) summed over X in L0: 3808
+
+## additive energy of the moment curve C={(t,t^2,t^3)} in K^3 (A3 parameter set is C x K^3, energy q^9 E(C)); columns q, E(C), 2q^2-q
+5 45 45
+7 91 91
+11 231 231
+13 325 325

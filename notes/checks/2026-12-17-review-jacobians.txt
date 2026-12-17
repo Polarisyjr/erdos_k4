@@ -1,0 +1,14 @@
+degree 4: residue equations zero, ranks 6 and 3
+degree 5: residue equations zero, ranks 6 and 3
+degree 6: residue equations zero, ranks 6 and 3
+degree 7: residue equations zero, ranks 6 and 3
+degree 8: residue equations zero, ranks 6 and 3
+degree 9: residue equations zero, ranks 6 and 3
+degree 10: residue equations zero, ranks 6 and 3
+degree 11: residue equations zero, ranks 6 and 3
+degree 12: residue equations zero, ranks 6 and 3
+p=3, n=3: difference quotient, root coset and central equation OK
+p=3, n=9: difference quotient, root coset and central equation OK
+p=5, n=5: difference quotient, root coset and central equation OK
+p=5, n=25: difference quotient, root coset and central equation OK
+p=7, n=7: difference quotient, root coset and central equation OK

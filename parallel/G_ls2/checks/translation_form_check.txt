@@ -1,0 +1,6 @@
+q=7 random trial 0: K4 pairs=108 translation pairs=108 10a pairs=108 equal=True
+q=7 random trial 1: K4 pairs=154 translation pairs=154 10a pairs=154 equal=True
+q=7 Codex half: |U|/|V|=0.500 K4 conflicts=0 translation conflicts=0 mean A_P/(|M_P|+1)=1.000
+q=11 random trial 0: K4 pairs=1083 translation pairs=1083 10a pairs=1083 equal=True
+q=11 random trial 1: K4 pairs=1068 translation pairs=1068 10a pairs=1068 equal=True
+q=11 Codex half: |U|/|V|=0.500 K4 conflicts=0 translation conflicts=0 mean A_P/(|M_P|+1)=1.000

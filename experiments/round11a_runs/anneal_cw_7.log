@@ -1,0 +1,18 @@
+init score 22041.033 (per bp 64.260), edges/bp/|V| 1.863
+it 0 T 0.3000 score 22041.033 (per bp 64.260) best 64.260 edges/bp/|V| 1.863 [0s]
+it 4002 T 0.1992 score 23818.079 (per bp 69.440) best 69.440 edges/bp/|V| 1.703 [15s]
+it 10005 T 0.1077 score 24006.083 (per bp 69.989) best 69.989 edges/bp/|V| 1.684 [37s]
+it 12006 T 0.0878 score 24041.742 (per bp 70.093) best 70.093 edges/bp/|V| 1.684 [44s]
+it 14007 T 0.0715 score 24045.516 (per bp 70.104) best 70.104 edges/bp/|V| 1.684 [51s]
+it 16008 T 0.0583 score 24047.542 (per bp 70.109) best 70.109 edges/bp/|V| 1.684 [58s]
+it 20010 T 0.0387 score 24092.828 (per bp 70.241) best 70.241 edges/bp/|V| 1.679 [73s]
+it 22011 T 0.0315 score 24126.543 (per bp 70.340) best 70.340 edges/bp/|V| 1.675 [80s]
+it 24012 T 0.0257 score 24152.313 (per bp 70.415) best 70.415 edges/bp/|V| 1.673 [87s]
+it 26013 T 0.0209 score 24176.398 (per bp 70.485) best 70.485 edges/bp/|V| 1.673 [94s]
+it 28014 T 0.0171 score 24176.398 (per bp 70.485) best 70.485 edges/bp/|V| 1.673 [101s]
+it 30015 T 0.0139 score 24182.009 (per bp 70.501) best 70.501 edges/bp/|V| 1.671 [109s]
+it 32016 T 0.0113 score 24186.263 (per bp 70.514) best 70.514 edges/bp/|V| 1.672 [116s]
+it 34017 T 0.0092 score 24186.263 (per bp 70.514) best 70.514 edges/bp/|V| 1.672 [123s]
+it 36018 T 0.0075 score 24186.263 (per bp 70.514) best 70.514 edges/bp/|V| 1.672 [130s]
+it 38019 T 0.0061 score 24186.263 (per bp 70.514) best 70.514 edges/bp/|V| 1.672 [137s]
+best score 24188.4910 per bp 70.5204

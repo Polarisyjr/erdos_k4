@@ -1,0 +1,8 @@
+06:04 start L_structure (read J, I, G reports)
+06:13 mobius family t=kappa_x/R: exact Paley-type pair criterion verified p<=13; best #cols ~1.9-2.0 sqrt(p) (p=29..47)
+06:13 anneal_general (free t): density 0.44,0.40,0.35,0.29,0.28 at p=17..31 (~1.6/sqrt p), A_x<=5; codex_perturb: from >=60% of Codex returns exactly to Codex, from 30% falls to generic ~0.34
+06:16 slope_lines (t=aR+b_x, a!=0, full D): Paley criterion verified p<=13, best #cols ~1.8-2.0 sqrt(p) up to p=31
+06:16 weighted_E3: annealed K_{1/4}(Y), eta=1/4: p=211:36, 401:~20, 809:2, 1201:1 (K_{1/2}: 61,40,38,34) -- weak evidence, annealing weak at large p (p=801 runs invalid: not prime)
+06:16 check_L1: counting core of robust J1 (each Q-quadruple meets E) verified on 6 independent configs p=13
+06:16 check_L3: full-constant-column transfer lemma verified p=11,13,17 (only exception: origin point (0,0), exempt with everything)
+06:17 done; report.md write blocked -> full report returned to coordinator (robust J1 L1, Moebius/slope Paley criteria, homogeneous classification, transfer lemma L3)

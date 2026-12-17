@@ -1,0 +1,3 @@
+  local alpha(G_O): status=OPTIMAL value=126 ub=126 |V|=252 ratio=0.500; round11a bound q^3(1+sqrt(CL/(q-1)))=1915
+q=7: lines=2401 quadrilateral line-sets=201684
+  M: status=FEASIBLE found=1176 upper_bound=1800 q^3=343 q^4=2401

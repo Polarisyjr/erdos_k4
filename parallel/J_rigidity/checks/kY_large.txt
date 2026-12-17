@@ -1,0 +1,6 @@
+p=307 eta=0.25 |Y|=76 eta^2 p=19.2: annealed K=3, random K=0
+p=401 eta=0.25 |Y|=100 eta^2 p=25.1: annealed K=1, random K=0
+p=503 eta=0.25 |Y|=126 eta^2 p=31.4: annealed K=0, random K=0
+p=401 eta=0.125 |Y|=50 eta^2 p=6.3: annealed K=62, random K=25
+p=601 eta=0.125 |Y|=75 eta^2 p=9.4: annealed K=39, random K=7
+p=809 eta=0.125 |Y|=101 eta^2 p=12.6: annealed K=24, random K=3

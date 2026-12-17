@@ -1,0 +1,3 @@
+  q=11 mab x0=0: alpha(G)=1100 (1.000|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [0, 0, 0] [1s]
+  q=11 mab x0=1: alpha(G)=440 (0.400|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [4070, 4070, 4070] [10s]
+  q=11 mab x0=2: alpha(G)=440 (0.400|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [4070, 4070, 4070] [10s]

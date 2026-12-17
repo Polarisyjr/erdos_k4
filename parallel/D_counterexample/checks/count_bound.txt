@@ -1,0 +1,4 @@
+q=2: general M_4(q) <= 35;  triangle-free <= 35
+q=3: general M_4(q) <= 184;  triangle-free <= 135
+q=4: general M_4(q) <= 622;  triangle-free <= 373
+q=5: general M_4(q) <= 1625;  triangle-free <= 843

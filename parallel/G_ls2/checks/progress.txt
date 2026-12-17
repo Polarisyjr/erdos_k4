@@ -1,0 +1,11 @@
+2026-12-17 P3/G_ls2 start: read C report, Codex half, 10a, status notes
+[redirect] coordinator: focus on prime fields; verify Frobenius file §2/§3
+[phase1] own reformulation: conflict <=> Sigma_{P'} meets Sigma_P + v_{PP'}, v=(h^2 D, h*Db0); fold affine agreement <=> collinear points of Sigma_P=graph(R->lambda)
+[verify §2] scripts/frob_verify.py (own GF(p^2), K^4 far points, no 10a formulas): q=9,25,49 all far points distinct, alpha matches, root/fold affine agreement = p exactly -> §2 confirmed (已证+数值)
+[verify §3] counting lemma checked by hand: cross-multiplied degree<=2B*, (sum|E_s|)^2<=q*sum n_m^2<=q^3(1+2B*) ok
+[phase2] scripts/check_translation_form.py: translation form == K4 far-point build == C/10a model on random labellings q=7,11; Codex half re-verified (0 conflicts, A_P full)
+[phase3] cc_search (heuristic, clique-constant b0=s^2): best conflict-free densities with arc-capped columns 0.65,0.58,0.48,0.43,0.38,0.31,0.26 at q=11..37 (~1.6-2.2/sqrt q); uncapped search same (does not even find Codex 0.5) -> heuristic weak; K4-verified q=11,13,17 (0 conflicts, max A_P=4)
+[phase4] hoffman_kappa.py: kappa r/u^2 clique graph is Cayley on (K^*)^2 (brute-checked q<=13); exact Hoffman ratio kappa=1: 0.27(q=31) 0.248(q=97); kappa=2: 0.227(q=97); kappa=-1: 2/(q-1)-type (0.021 at q=97)
+[theory] prime-field Cauchy rigidity: R-independent (coherent) conflict differences on a triple with g!=0 force A_P >= (p-1)/4 over F_p; over F_{p^k} only >= p (sharp vs Frobenius)
+[theory] §4 dictionary: excluded classes <-> lambda_P Laurent in R; gap: polynomial fold tables of degree in (D, q^{2/3}] are not excluded
+[done] report.md write blocked by harness; full report returned in final reply

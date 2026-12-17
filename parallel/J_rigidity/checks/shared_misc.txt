@@ -1,0 +1,6 @@
+(1) p=101: greedy |Y|=53 = 0.530(p-1); v1=1 in M? False; v2=2 (nonsq) in M? False
+(1) p=211: greedy |Y|=114 = 0.543(p-1); v1=1 in M? False; v2=2 (nonsq) in M? False
+(1) p=401: greedy |Y|=215 = 0.537(p-1); v1=1 in M? False; v2=3 (nonsq) in M? False
+(1) p=809: greedy |Y|=447 = 0.553(p-1); v1=1 in M? False; v2=3 (nonsq) in M? False
+(1) p=1601: greedy |Y|=865 = 0.541(p-1); v1=1 in M? False; v2=3 (nonsq) in M? False
+(2) incidence lemma: max over 120 random (phi,T) of I/bound = 0.205 (must be <=1)

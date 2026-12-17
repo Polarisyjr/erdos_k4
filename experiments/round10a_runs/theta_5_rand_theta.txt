@@ -1,0 +1,1 @@
+q=5 b0=rand1 theta: value=80.000 status=optimal |V|=80 value/|V|=1.0000 value/(q-1)^2=5.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [6s]

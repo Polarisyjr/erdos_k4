@@ -1,0 +1,2 @@
+q5_cpsat_pool.txt: host classes=16 (lines covered 334/433), rank of normal span=2, triangle holonomy types={'identity': 180, 'nontransversal': 2460, 'translation': 720}
+q7_cpsat_pool.txt: host classes=28 (lines covered 1371/1480), rank of normal span=2, triangle holonomy types={'identity': 1176, 'nontransversal': 11424, 'translation': 7056}

@@ -1,0 +1,8 @@
+p=13 quadric_split_krandom m=196 flat=4776488 flat/m^4=3.237e-03 flat*q^2/m^4=0.5470
+p=13 sympl_Frand_krandom m=169 flat=260024 flat/m^4=3.188e-04 flat*q^2/m^4=0.0539
+p=13 generic m=169 flat=29928 flat/m^4=3.669e-05 flat*q^2/m^4=0.0062
+p=13 Kq_F(random) m=169 flat=5863024 flat/m^4=7.187e-03 flat*q^2/m^4=1.2147
+p=17 quadric_split_krandom m=324 flat=23973248 flat/m^4=2.175e-03 flat*q^2/m^4=0.6287
+p=17 sympl_Frand_krandom m=289 flat=1080104 flat/m^4=1.548e-04 flat*q^2/m^4=0.0447
+p=17 generic m=289 flat=103512 flat/m^4=1.484e-05 flat*q^2/m^4=0.0043
+p=17 Kq_F(random) m=289 flat=33226584 flat/m^4=4.763e-03 flat*q^2/m^4=1.3766

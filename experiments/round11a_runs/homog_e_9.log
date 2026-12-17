@@ -1,0 +1,1 @@
+  q=9 c=0 c2=1 seed=3: best f=[1, 0, 0, 2, 4, 7, 7, 3, 0] greedy=262; exact alpha(G_O)=270 (optimal=True, indep check=True) = 4.219(q-1)^2 = 0.469|V|; e(G) at O and 5 random base points: [1008, 1008, 1008, 1008, 1008, 1008] [17s]

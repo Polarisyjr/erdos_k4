@@ -2,6 +2,36 @@
 
 2026-12-16 · 本轮先处理一般四维问题与 Astra 的 B3 建议。保留原稿及其中的实验主张。下表是本轮的判断，未经逐行复核的定理均按草稿使用。
 
+## 原图的单片负二次型与横截线勘误
+
+[原图上的单片负二次型](../proofs/conlon_single_slice_spectrum.md)。对一般反例，正比例三维片各自有一个零均值向量，在完整简单图上的 Rayleigh 商至多 $-c_\delta q^2$。允许对片内点度偏差作相对二范数 $O(q^{-1/100})$ 的调整。
+
+[核验记录](checks/2026-12-16-single-slice-spectrum.txt)含两平行线加共点横截线的样本。[径向投影稿 §2.1](../proofs/conlon_radial_closure.md)原先断言两条平行线至多有一条公共横截线，这在共点时不成立。已按平面引理将共点情形改用相交线对计费，三线总数界仍是 $O(q^6)$。
+
+## 平行切片与平均密度
+
+[平行切片上的负二次型](../proofs/conlon_parallel_slice_spectrum.md)。一般反例要求正比例的平行片对都有同一组末线产生的零均值负二次型。本稿 §7 的单片版本另有条件，见上方的加强稿。
+
+[核验记录](checks/2026-12-16-parallel-slice-spectrum.txt)含无四边形样本与人为加入四边形的对照，核对矩阵恒等式和核范数上界。双片结论的图允许中点为高点，与前稿的定义不同。
+
+## 一般反例的简单图限制
+
+[固定简单图上的切片负相关](../proofs/conlon_simple_slice_graph.md)。可固定三组方向互斥的线和一张稠密简单图。正比例三维片的诱导子图都须在另两组的点度偏差之间产生 $\Omega_\delta(q^5)$ 的负相关。固定图版本见 §8，仍未排除这种相关。
+
+[小域核验](checks/2026-12-16-simple-slice-graph.txt)覆盖三角形删项和诱导子图的全片恒等式。§1 和 §8 对中点要求不同，§1 的唯一性按原族判定，§8 只要求存在性。
+
+## 一般反例的切片判别式
+
+[三维切片检测终点重合](../proofs/conlon_slice_covariance.md)。若有正密度反例，去掉过大的平行类后，至少常数比例的三维片各有 $\Omega_\delta(q^5)$ 的平方和亏损。尚未排除这种亏损。
+
+[小域核验](checks/2026-12-16-slice-covariance.txt)覆盖不同末方向的内积符号与退化项。非闭合的秩三记录中，有些内积为负但没有非零倍率匹配。
+
+## 一般反例的径向投影
+
+[一般反例的径向投影](../proofs/conlon_radial_closure.md)。对正比例起点，任取足够多个非零倍率，其中两个不同倍率之比会给出大量红蓝路径匹配。四条边的方向已限制在三维。仍缺倍率恰为 $1$ 的匹配。
+
+[小域核验](checks/2026-12-16-radial-closure.txt)使用整数检查全部非平凡乘性特征标的等式，含人工加入非共面四边形的阳性对照。未核验渐近界。
+
 ## 一般反例的终点投影
 
 [一般反例的终点投影](../proofs/conlon_endpoint_projection.md)。每个起点可以独立选终点的三维线性投影。存在一个染色使所有这些方案都产生 $\Omega_\delta(q^9)$ 个正反向投影匹配。尚缺原空间的精确闭合。
@@ -100,7 +130,7 @@
 | [A4](../proofs/routeA_v4_diffset_barriers.md)、[A5](../proofs/routeA_v5_multicoord_obstruction.md) | 能量传递与单坐标反例。仅用差集规模、固定坐标重复时刻，不能推出小 o。 |
 | [A6 跨坐标](../proofs/routeA_v6_cross_coord_second_moment.md) | 若事先有足够多四边形，研究多少坐标能看见它们。四边形总数的正下界仍待证明。 |
 | [A7 投影核](../proofs/routeA_v7_projection_kernel_bounds.md) | 三个独立核的像数均为 $O(q^3)$ 时直接代入得 $O(q^{15/4})$。两个小核给任意函数宿主。一般族未必存在两个小核。 |
-| [A8](../proofs/routeA_v8_plane_concentration_low_degree.md)、[A9](../proofs/routeA_v9_prime_field_arbitrary_plane.md)、[A10](../proofs/routeA_v10_general_plane_concentration.md) | 依次处理低次平面场、素域、素数幂。A10 的目标是 $\sum_X\max_{\Pi\ni X}d_\Pi(X)\ll q^{5-1/1600}$。本轮阅读了旗图与提取步骤，暂作独立待复核引理。优先交叉核查 §3 对偶指数、§4–5 插值清分母和 §6 密度损失。 |
+| [A8](../proofs/routeA_v8_plane_concentration_low_degree.md)、[A9](../proofs/routeA_v9_prime_field_arbitrary_plane.md)、[A10](../proofs/routeA_v10_general_plane_concentration.md) | 依次处理低次平面场、素域、素数幂。A10 的目标是 $\sum_X\max_{\Pi\ni X}d_\Pi(X)\ll q^{5-1/1600}$。2026-12-16 经[一次独立逐行复核](v10_audit.md)，未发现实质缺口，几处过简的步骤可补写且不改指数。[局部核对脚本](../experiments/verify_conlon_v10.py)只检验局部步骤，[输出](checks/2026-12-16-v10.txt)。[加强稿](../proofs/conlon_plane_review.md)的 $q^{49/10}$ 以 $M_3=O(q^2)$ 为条件。 |
 | [B1](../proofs/routeB_v1_dispersed_projection_loss.md)、[B2](../proofs/routeB_v2_cross_projection_and_3d_slices.md) | B1 讨论点端点，B2 讨论线端点。B2 结论一不依赖 v10，结论二依赖 (B)。B2 §5 正确区分共用交点和唯一横截线。仅把两条结论放到一个三维片中不能推出矛盾。 |
 
 | 补充材料 | 本轮判断及使用边界 |
@@ -145,4 +175,4 @@ done
 - [verify_path_bounds.py](../experiments/verify_path_bounds.py) 独立按有限交点判圈，对二阶、三阶仿射平面全枚举，在所有无禁形族的支撑点子集上检查碰撞恒等式和局部界。另测三维、四维贪心样本及上述反例。
 - [verify_b3_local.py](../experiments/verify_b3_local.py) 直接按有限点建立相交图，逐线核对 $q=3,4,5,7,8,9,11,13,16$ 的精确公式。
 - [verify_quadratic_two_offsets.py](../experiments/verify_quadratic_two_offsets.py) 核对两个任意截距函数的向量配对和四环提升。
-- 原稿提到的 verify_conlon_v3.py、v4、v5、v8、v9、v10 未在目录中找到。现有 verify_conlon_v6.py 测的是迹与斜角点，verify_conlon_v7.py 测的是 Plücker 版本，均不对应同编号的跨坐标、投影核原稿。原有实验不能据此视作对这些文稿的复核。
+- 原稿提到的 verify_conlon_v3.py、v4、v5、v8、v9、v10 未在目录中找到。现有 verify_conlon_v6.py 测的是迹与斜角点，verify_conlon_v7.py 测的是 Plücker 版本，均不对应同编号的跨坐标、投影核原稿。原有实验不能据此视作对这些文稿的复核。2026-12-16 另写的 verify_conlon_v10.py 不是原脚本，只核对 v8–v10 与加强稿的局部步骤。

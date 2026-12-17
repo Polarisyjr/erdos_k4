@@ -1,0 +1,5 @@
+q=7: (i, kappa) with t = kappa u^i r giving a full labelling: [(-2, 2), (-2, 3), (-2, 5)]
+q=11: (i, kappa) with t = kappa u^i r giving a full labelling: [(-2, 1)]
+q=13: (i, kappa) with t = kappa u^i r giving a full labelling: []
+q=17: (i, kappa) with t = kappa u^i r giving a full labelling: []
+q=19: (i, kappa) with t = kappa u^i r giving a full labelling: []

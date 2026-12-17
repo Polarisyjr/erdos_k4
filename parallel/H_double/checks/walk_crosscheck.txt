@@ -1,0 +1,10 @@
+p=7 P1 contact (b^2-ae+3a^2, b)    |V|=252 mismatched vertices=0 mean degree/p=0.41
+p=7 translation (a^2, a^3)         |V|=252 mismatched vertices=0 mean degree/p=0.86
+p=7 new (a^2, ad)                  |V|=252 mismatched vertices=0 mean degree/p=0.65
+p=7 new (ae+b^2, ad+e^2)           |V|=287 mismatched vertices=0 mean degree/p=0.49
+p=7 new (a^2+bd, b^2+ae)           |V|=356 mismatched vertices=0 mean degree/p=0.78
+p=11 P1 contact (b^2-ae+3a^2, b)    |V|=1100 mismatched vertices=0 mean degree/p=0.60
+p=11 translation (a^2, a^3)         |V|=1100 mismatched vertices=0 mean degree/p=0.91
+p=11 new (a^2, ad)                  |V|=1100 mismatched vertices=0 mean degree/p=0.68
+p=11 new (ae+b^2, ad+e^2)           |V|=1188 mismatched vertices=0 mean degree/p=0.66
+p=11 new (a^2+bd, b^2+ae)           |V|=1396 mismatched vertices=0 mean degree/p=0.94

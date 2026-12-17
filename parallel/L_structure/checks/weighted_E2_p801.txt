@@ -1,0 +1,3 @@
+p=801 eta=0.25 gamma=0.0: annealed max K_gamma=[178, 356] sqrt(p)=28.3 thr=0.00
+p=801 eta=0.25 gamma=0.25: annealed max K_gamma=[534, 534] sqrt(p)=28.3 thr=12.52
+p=801 eta=0.25 gamma=0.5: annealed max K_gamma=[536, 534] sqrt(p)=28.3 thr=25.03

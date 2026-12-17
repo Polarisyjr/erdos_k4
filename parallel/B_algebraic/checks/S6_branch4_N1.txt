@@ -1,0 +1,10 @@
+== P1 (c=3): b2-ae+3a2
+coef=(3, 0, 1, -1, 0, 0, 0) seed=3: kappa_x=-283/30, kappa_y=363881/7260, h0=-686/403, g0=6711628/20949149; order0 closed form ok=True; det J0=-28724197871173798064227/637400198306933600; first nonzero order of r_b-r_c: None; leading legality=True
+== a2+e
+coef=(1, 0, 0, 0, 0, 0, 1) seed=3: kappa_x=-32/3, kappa_y=14627/2420, h0=-1409/769, g0=109112960/33744489; order0 closed form ok=True; det J0=-57536338633628562776521/1523921669115084800000; first nonzero order of r_b-r_c: None; leading legality=True
+== e2-5a2 at x0=1 (local)
+coef=(-4, -4, 4, 2, -4, 1, 0) seed=3: kappa_x=-176/15, kappa_y=-1985843/26620, h0=-131/67, g0=-122750144/399154443; order0 closed form ok=True; det J0=-5324316136390980134443/99620481666252800; first nonzero order of r_b-r_c: None; leading legality=True
+== random quadratic
+coef=(2, -3, 5, 7, -1, 4, 6) seed=3: kappa_x=-4387/60, kappa_y=392507/26620, h0=6565/2209, g0=-38333671805/2601143889; order0 closed form ok=True; det J0=8103514100315086351931177401/2578626647484997495942270000; first nonzero order of r_b-r_c: None; leading legality=True
+== b2-ae+(1/2)a2
+coef=(1/2, 0, 1, -1, 0, 0, 0) seed=3: kappa_x=-124/15, kappa_y=614627/2420, h0=-1337/841, g0=80241392/1550703921; order0 closed form ok=True; det J0=-158929035575979385831874929/2554868616870753075200; first nonzero order of r_b-r_c: None; leading legality=True

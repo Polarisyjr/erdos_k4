@@ -1,0 +1,12 @@
+inc=round10a_runs/inc_alpha0_5.txt seed=1 mode=22 iters=14040576 I_RB=1313 |R|=124 |B|=310 maxdeg=5 init=-
+inc=round10a_runs/inc_alpha0_5.txt seed=2 mode=22 iters=13822208 I_RB=1317 |R|=114 |B|=332 maxdeg=5 init=-
+inc=round10a_runs/inc_alpha0_5.txt seed=3 mode=22 iters=13715712 I_RB=1320 |R|=116 |B|=330 maxdeg=5 init=-
+inc=round10a_runs/inc_alpha0_7.txt seed=2 mode=22 iters=4812032 I_RB=5029 |R|=207 |B|=1403 maxdeg=7 init=-
+inc=round10a_runs/inc_alpha0_7.txt seed=1 mode=22 iters=4587264 I_RB=4970 |R|=200 |B|=1437 maxdeg=7 init=-
+inc=round10a_runs/inc_alpha0_7.txt seed=3 mode=22 iters=4499200 I_RB=4919 |R|=195 |B|=1455 maxdeg=7 init=-
+inc=round10a_runs/inc_alpha0_9.txt seed=3 mode=22 iters=1330432 I_RB=12493 |R|=3904 |B|=317 maxdeg=9 init=-
+inc=round10a_runs/inc_alpha0_9.txt seed=1 mode=22 iters=1302528 I_RB=12932 |R|=329 |B|=3890 maxdeg=9 init=-
+inc=round10a_runs/inc_alpha0_9.txt seed=2 mode=22 iters=1265152 I_RB=11974 |R|=300 |B|=3972 maxdeg=9 init=-
+inc=round10a_runs/inc_alpha0_11.txt seed=3 mode=22 iters=736512 I_RB=24813 |R|=8696 |B|=436 maxdeg=11 init=-
+inc=round10a_runs/inc_alpha0_11.txt seed=2 mode=22 iters=738560 I_RB=26691 |R|=8557 |B|=473 maxdeg=11 init=-
+inc=round10a_runs/inc_alpha0_11.txt seed=1 mode=22 iters=719616 I_RB=26422 |R|=466 |B|=8581 maxdeg=11 init=-

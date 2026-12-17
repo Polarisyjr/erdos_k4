@@ -1,0 +1,8 @@
+06:15 start K_expansion; read J report. Plan: (a) energy/variance identity, (b) downstream only needs K(Y)<|V_phi|, V_phi = hyperbolic distance set of graph(phi), (c) numerics
+var_energy: Var(Y)/(eta^2 p^2) in [1.4,4.5] for random/interval/QR/cosets/Bohr/geom/greedy-max-K Y, p=1009..4001; Chebyshev K<=Var/mu^2 ~ C/eta^2 (supports VarC => E)
+var_anneal: annealed MAX Var/(eta p)^2 = 3.2-6.9 (p=101..809), no growth with p (no sign of Var ~ p^2.5)
+identity: E_m(Y)=sum_{v!=0}N(v)^2 = sum_rho Lambda_rho(2Y), Lambda_rho = #{a,b,al a+be b, be a+al b in Z}, al,be=(rho^3-+1)/(2rho): exact, 12/12 (p<=211)
+vphi_min: annealed min |V_phi\0| over non-constant phi = min(|D|-1 (single outlier), ~|D|/2 (kappa/R on mult. subgroup), (p-1)/2 (affine on F_p^*)); LINEAR in |D|, never ~sqrt(p) (p<=421)
+lit: Tao 1211.2894 gives K(Y)=O(p^{1-c}); Murphy-Petridis-Pham-Rudnev-Stevens 1908.04618 pinned distances >> |A|^{2/3} (applicability to hyperbolic form/graph: candidate)
+06:19 writing report
+kgamma: weighted K_gamma (route L) numerics + Chebyshev bound, see checks/kgamma.txt

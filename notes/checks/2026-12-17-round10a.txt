@@ -1,0 +1,277 @@
+# Round 10a output (2026-12-17).  Scripts: experiments/round10a_*.  Run directory: experiments/round10a_runs/
+
+=== round10a_graph.py ===
+K1 brute-force closure graph at the origin vs round9b_local_graph.build
+  q=5: |V|=80 (q(q-1)^2=80), brute edges=400, 9b edges=400, symmetric difference=0; expected q(q-1)^2(q^2-4q+5)/2=400
+  q=7: |V|=252 (q(q-1)^2=252), brute edges=3276, 9b edges=3276, symmetric difference=0; expected q(q-1)^2(q^2-4q+5)/2=3276
+  q=9: |V|=576 (q(q-1)^2=576), brute edges=14400, 9b edges=14400, symmetric difference=0; expected q(q-1)^2(q^2-4q+5)/2=14400
+K2 clique/matching structure in coordinates (u, r, s)
+  q=5: cliques=16 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=48 (predicted by delta!=0: 48, (q-1)^2(q-2)(q-3)/2=48); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+  q=7: cliques=36 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=360 (predicted by delta!=0: 360, (q-1)^2(q-2)(q-3)/2=360); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+  q=9: cliques=64 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=1344 (predicted by delta!=0: 1344, (q-1)^2(q-2)(q-3)/2=1344); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+  q=11: cliques=100 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=3600 (predicted by delta!=0: 3600, (q-1)^2(q-2)(q-3)/2=3600); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+  q=13: cliques=144 all of size q: True; two-time edges = inside-clique pairs: True; matched clique pairs=7920 (predicted by delta!=0: 7920, (q-1)^2(q-2)(q-3)/2=7920); every matched pair a perfect matching: True; s'=s+delta: True; meeting time w=(ru-r'u')/(r-r'): True
+K3 lambda form of the label rule
+  q=5: lambda-form of the survival rule agrees with 9b's H on 5 random labellings: True; gamma*delta = 1/u - 1/u' on all four-time edges: True
+  q=7: lambda-form of the survival rule agrees with 9b's H on 5 random labellings: True; gamma*delta = 1/u - 1/u' on all four-time edges: True
+  q=9: lambda-form of the survival rule agrees with 9b's H on 5 random labellings: True; gamma*delta = 1/u - 1/u' on all four-time edges: True
+  q=11: lambda-form of the survival rule agrees with 9b's H on 5 random labellings: True; gamma*delta = 1/u - 1/u' on all four-time edges: True
+K4 explicit labelling with no surviving edge
+  q=5: |V|=80, |E|=400; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=7: |V|=252, |E|=3276; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=9: |V|=576, |E|=14400; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=11: |V|=1100, |E|=45100; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=13: |V|=1872, |E|=114192; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=17: |V|=4352, |E|=491776; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=19: |V|=6156, |E|=892620; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+  q=23: |V|=11132, |E|=2460172; surviving edges for b0=0,B=-rs and 3 random affine b0: [0, 0, 0, 0]
+K5 exact K^4 check
+  q=5: alpha_0 (two star labellings, random elsewhere): max_X3 W(X0,X3) over all q lifts X0 = 1 (<=1: no quadrilateral through X0); random alpha: surviving edges by H = 75, sum_X3 C(W,2) in K^4 = 75
+  q=7: alpha_0 (two star labellings, random elsewhere): max_X3 W(X0,X3) over all q lifts X0 = 1 (<=1: no quadrilateral through X0); random alpha: surviving edges by H = 427, sum_X3 C(W,2) in K^4 = 427
+  q=9: alpha_0 (two star labellings, random elsewhere): max_X3 W(X0,X3) over all q lifts X0 = 1 (<=1: no quadrilateral through X0); random alpha: surviving edges by H = 1672, sum_X3 C(W,2) in K^4 = 1672
+  q=11: alpha_0 (two star labellings, random elsewhere): max_X3 W(X0,X3) over all q lifts X0 = 1 (<=1: no quadrilateral through X0); random alpha: surviving edges by H = 4107, sum_X3 C(W,2) in K^4 = 4107
+K6 Prop. 4.2 (alpha_Q) algebra
+  q=5: 480 (clique pair, sigma) cases: delta-condition <=> quadratic <=> invariant I: True
+  q=7: 5040 (clique pair, sigma) cases: delta-condition <=> quadratic <=> invariant I: True
+  q=11: 79200 (clique pair, sigma) cases: delta-condition <=> quadratic <=> invariant I: True
+  q=13: 205920 (clique pair, sigma) cases: delta-condition <=> quadratic <=> invariant I: True
+ALL OK: True   [13s]
+
+=== round9b_local_check.py on the Theorem 1 labelling (localdump_q_pencil_1.txt, U = V) ===
+   localdump_11_pencil_1.txt: q=11 |U|=1100 |V|=1100  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)
+   localdump_5_pencil_1.txt: q=5 |U|=80 |V|=80  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)
+   localdump_7_pencil_1.txt: q=7 |U|=252 |V|=252  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)
+   localdump_9_pencil_1.txt: q=9 |U|=576 |V|=576  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)
+
+=== round10a_theta.py: Lovasz theta / Schrijver theta' of Lambda'_{b0} (b0 fixed), SCS ===
+q=7 b0=zero theta: value=252.000 status=optimal |V|=252 value/|V|=1.0000 value/(q-1)^2=7.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [97s]
+q=7 b0=sq theta: value=252.000 status=optimal |V|=252 value/|V|=1.0000 value/(q-1)^2=7.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [258s]
+q=5 b0=rand1 theta: value=80.000 status=optimal |V|=80 value/|V|=1.0000 value/(q-1)^2=5.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [6s]
+q=5 b0=rand1 thetap: value=80.000 status=optimal |V|=80 value/|V|=1.0000 value/(q-1)^2=5.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [10s]
+q=5 b0=sq theta: value=80.000 status=optimal |V|=80 value/|V|=1.0000 value/(q-1)^2=5.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [5s]
+q=5 b0=sq thetap: value=80.000 status=optimal |V|=80 value/|V|=1.0000 value/(q-1)^2=5.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [10s]
+q=5 b0=zero theta: value=80.000 status=optimal |V|=80 value/|V|=1.0000 value/(q-1)^2=5.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [3s]
+q=7 b0=rand1 theta: value=252.000 status=optimal |V|=252 value/|V|=1.0000 value/(q-1)^2=7.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [260s]
+q=7 b0=sq thetap: value=252.000 status=optimal |V|=252 value/|V|=1.0000 value/(q-1)^2=7.000  [LP(clique)=|V|: s1!=s2 on all edges True]  [536s]
+
+=== round10a_full.py: ILP (HiGHS) full labelling / max labelled independent set ===
+q=5 b0=sq: full labelling (U=V) ILP status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal))  [0s]
+q=5 b0=sq: max labelled independent set: incumbent=79.99999999999999 dual bound=79.99999999999999 status=0 |V|=80  [12s]
+q=5 b0=rand: full labelling (U=V) ILP status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal))  [0s]
+q=5 b0=rand: max labelled independent set: incumbent=79.99999999999979 dual bound=79.99999999999979 status=0 |V|=80  [11s]
+
+=== round10a_local.cpp (fixed b0, free labels) raw log ===
+graph=round10a_runs/lg_cube_11.txt seed=1 q=11 |V|=1100 best|U|=698 recheck_kept=0 |U|/|V|=0.6345 |U|/(q-1)^2=6.980
+graph=round10a_runs/lg_cube_11.txt seed=2 q=11 |V|=1100 best|U|=696 recheck_kept=0 |U|/|V|=0.6327 |U|/(q-1)^2=6.960
+graph=round10a_runs/lg_cube_13.txt seed=1 q=13 |V|=1872 best|U|=1040 recheck_kept=0 |U|/|V|=0.5556 |U|/(q-1)^2=7.222
+graph=round10a_runs/lg_cube_13.txt seed=2 q=13 |V|=1872 best|U|=1046 recheck_kept=0 |U|/|V|=0.5588 |U|/(q-1)^2=7.264
+graph=round10a_runs/lg_cube_17.txt seed=1 q=17 |V|=4352 best|U|=1953 recheck_kept=0 |U|/|V|=0.4488 |U|/(q-1)^2=7.629
+graph=round10a_runs/lg_cube_17.txt seed=2 q=17 |V|=4352 best|U|=1936 recheck_kept=0 |U|/|V|=0.4449 |U|/(q-1)^2=7.562
+graph=round10a_runs/lg_cube_5.txt seed=1 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_cube_5.txt seed=2 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_cube_7.txt seed=1 q=7 |V|=252 best|U|=219 recheck_kept=0 |U|/|V|=0.8690 |U|/(q-1)^2=6.083
+graph=round10a_runs/lg_cube_7.txt seed=2 q=7 |V|=252 best|U|=217 recheck_kept=0 |U|/|V|=0.8611 |U|/(q-1)^2=6.028
+graph=round10a_runs/lg_cube_9.txt seed=1 q=9 |V|=576 best|U|=438 recheck_kept=0 |U|/|V|=0.7604 |U|/(q-1)^2=6.844
+graph=round10a_runs/lg_cube_9.txt seed=2 q=9 |V|=576 best|U|=434 recheck_kept=0 |U|/|V|=0.7535 |U|/(q-1)^2=6.781
+graph=round10a_runs/lg_rand1_11.txt seed=1 q=11 |V|=1100 best|U|=699 recheck_kept=0 |U|/|V|=0.6355 |U|/(q-1)^2=6.990
+graph=round10a_runs/lg_rand1_11.txt seed=2 q=11 |V|=1100 best|U|=697 recheck_kept=0 |U|/|V|=0.6336 |U|/(q-1)^2=6.970
+graph=round10a_runs/lg_rand1_13.txt seed=1 q=13 |V|=1872 best|U|=1043 recheck_kept=0 |U|/|V|=0.5572 |U|/(q-1)^2=7.243
+graph=round10a_runs/lg_rand1_13.txt seed=2 q=13 |V|=1872 best|U|=1045 recheck_kept=0 |U|/|V|=0.5582 |U|/(q-1)^2=7.257
+graph=round10a_runs/lg_rand1_17.txt seed=1 q=17 |V|=4352 best|U|=1943 recheck_kept=0 |U|/|V|=0.4465 |U|/(q-1)^2=7.590
+graph=round10a_runs/lg_rand1_17.txt seed=2 q=17 |V|=4352 best|U|=1948 recheck_kept=0 |U|/|V|=0.4476 |U|/(q-1)^2=7.609
+graph=round10a_runs/lg_rand1_5.txt seed=1 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_rand1_5.txt seed=2 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_rand1_7.txt seed=1 q=7 |V|=252 best|U|=219 recheck_kept=0 |U|/|V|=0.8690 |U|/(q-1)^2=6.083
+graph=round10a_runs/lg_rand1_7.txt seed=2 q=7 |V|=252 best|U|=219 recheck_kept=0 |U|/|V|=0.8690 |U|/(q-1)^2=6.083
+graph=round10a_runs/lg_rand1_9.txt seed=1 q=9 |V|=576 best|U|=423 recheck_kept=0 |U|/|V|=0.7344 |U|/(q-1)^2=6.609
+graph=round10a_runs/lg_rand1_9.txt seed=2 q=9 |V|=576 best|U|=425 recheck_kept=0 |U|/|V|=0.7378 |U|/(q-1)^2=6.641
+graph=round10a_runs/lg_rand2_11.txt seed=1 q=11 |V|=1100 best|U|=699 recheck_kept=0 |U|/|V|=0.6355 |U|/(q-1)^2=6.990
+graph=round10a_runs/lg_rand2_11.txt seed=2 q=11 |V|=1100 best|U|=698 recheck_kept=0 |U|/|V|=0.6345 |U|/(q-1)^2=6.980
+graph=round10a_runs/lg_rand2_13.txt seed=1 q=13 |V|=1872 best|U|=1045 recheck_kept=0 |U|/|V|=0.5582 |U|/(q-1)^2=7.257
+graph=round10a_runs/lg_rand2_13.txt seed=2 q=13 |V|=1872 best|U|=1044 recheck_kept=0 |U|/|V|=0.5577 |U|/(q-1)^2=7.250
+graph=round10a_runs/lg_rand2_17.txt seed=1 q=17 |V|=4352 best|U|=1939 recheck_kept=0 |U|/|V|=0.4455 |U|/(q-1)^2=7.574
+graph=round10a_runs/lg_rand2_17.txt seed=2 q=17 |V|=4352 best|U|=1958 recheck_kept=0 |U|/|V|=0.4499 |U|/(q-1)^2=7.648
+graph=round10a_runs/lg_rand2_5.txt seed=1 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_rand2_5.txt seed=2 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_rand2_7.txt seed=1 q=7 |V|=252 best|U|=219 recheck_kept=0 |U|/|V|=0.8690 |U|/(q-1)^2=6.083
+graph=round10a_runs/lg_rand2_7.txt seed=2 q=7 |V|=252 best|U|=218 recheck_kept=0 |U|/|V|=0.8651 |U|/(q-1)^2=6.056
+graph=round10a_runs/lg_rand2_9.txt seed=1 q=9 |V|=576 best|U|=420 recheck_kept=0 |U|/|V|=0.7292 |U|/(q-1)^2=6.562
+graph=round10a_runs/lg_rand2_9.txt seed=2 q=9 |V|=576 best|U|=421 recheck_kept=0 |U|/|V|=0.7309 |U|/(q-1)^2=6.578
+graph=round10a_runs/lg_sq_11.txt seed=1 q=11 |V|=1100 best|U|=702 recheck_kept=0 |U|/|V|=0.6382 |U|/(q-1)^2=7.020
+graph=round10a_runs/lg_sq_11.txt seed=2 q=11 |V|=1100 best|U|=698 recheck_kept=0 |U|/|V|=0.6345 |U|/(q-1)^2=6.980
+graph=round10a_runs/lg_sq_13.txt seed=1 q=13 |V|=1872 best|U|=1038 recheck_kept=0 |U|/|V|=0.5545 |U|/(q-1)^2=7.208
+graph=round10a_runs/lg_sq_13.txt seed=2 q=13 |V|=1872 best|U|=1042 recheck_kept=0 |U|/|V|=0.5566 |U|/(q-1)^2=7.236
+graph=round10a_runs/lg_sq_17.txt seed=1 q=17 |V|=4352 best|U|=1958 recheck_kept=0 |U|/|V|=0.4499 |U|/(q-1)^2=7.648
+graph=round10a_runs/lg_sq_17.txt seed=2 q=17 |V|=4352 best|U|=1964 recheck_kept=0 |U|/|V|=0.4513 |U|/(q-1)^2=7.672
+graph=round10a_runs/lg_sq_5.txt seed=1 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_sq_5.txt seed=2 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_sq_7.txt seed=1 q=7 |V|=252 best|U|=219 recheck_kept=0 |U|/|V|=0.8690 |U|/(q-1)^2=6.083
+graph=round10a_runs/lg_sq_7.txt seed=2 q=7 |V|=252 best|U|=219 recheck_kept=0 |U|/|V|=0.8690 |U|/(q-1)^2=6.083
+graph=round10a_runs/lg_sq_9.txt seed=1 q=9 |V|=576 best|U|=423 recheck_kept=0 |U|/|V|=0.7344 |U|/(q-1)^2=6.609
+graph=round10a_runs/lg_sq_9.txt seed=2 q=9 |V|=576 best|U|=422 recheck_kept=0 |U|/|V|=0.7326 |U|/(q-1)^2=6.594
+graph=round10a_runs/lg_zero_11.txt seed=1 q=11 |V|=1100 best|U|=828 recheck_kept=0 |U|/|V|=0.7527 |U|/(q-1)^2=8.280
+graph=round10a_runs/lg_zero_11.txt seed=2 q=11 |V|=1100 best|U|=838 recheck_kept=0 |U|/|V|=0.7618 |U|/(q-1)^2=8.380
+graph=round10a_runs/lg_zero_13.txt seed=1 q=13 |V|=1872 best|U|=1210 recheck_kept=0 |U|/|V|=0.6464 |U|/(q-1)^2=8.403
+graph=round10a_runs/lg_zero_13.txt seed=2 q=13 |V|=1872 best|U|=1180 recheck_kept=0 |U|/|V|=0.6303 |U|/(q-1)^2=8.194
+graph=round10a_runs/lg_zero_17.txt seed=1 q=17 |V|=4352 best|U|=2105 recheck_kept=0 |U|/|V|=0.4837 |U|/(q-1)^2=8.223
+graph=round10a_runs/lg_zero_17.txt seed=2 q=17 |V|=4352 best|U|=2120 recheck_kept=0 |U|/|V|=0.4871 |U|/(q-1)^2=8.281
+graph=round10a_runs/lg_zero_5.txt seed=1 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_zero_5.txt seed=2 q=5 |V|=80 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=round10a_runs/lg_zero_7.txt seed=1 q=7 |V|=252 best|U|=243 recheck_kept=0 |U|/|V|=0.9643 |U|/(q-1)^2=6.750
+graph=round10a_runs/lg_zero_7.txt seed=2 q=7 |V|=252 best|U|=252 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=7.000
+graph=round10a_runs/lg_zero_9.txt seed=1 q=9 |V|=576 best|U|=486 recheck_kept=0 |U|/|V|=0.8438 |U|/(q-1)^2=7.594
+graph=round10a_runs/lg_zero_9.txt seed=2 q=9 |V|=576 best|U|=488 recheck_kept=0 |U|/|V|=0.8472 |U|/(q-1)^2=7.625
+
+=== round10a_anneal.py check ===
+   cube_11_1: q=11 |U|=698 |U|/(q-1)^2=6.980 |U|/|V|=0.635 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_11_2: q=11 |U|=696 |U|/(q-1)^2=6.960 |U|/|V|=0.633 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_13_1: q=13 |U|=1040 |U|/(q-1)^2=7.222 |U|/|V|=0.556 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_13_2: q=13 |U|=1046 |U|/(q-1)^2=7.264 |U|/|V|=0.559 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_17_1: q=17 |U|=1953 |U|/(q-1)^2=7.629 |U|/|V|=0.449 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_17_2: q=17 |U|=1936 |U|/(q-1)^2=7.562 |U|/|V|=0.445 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_5_1: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_5_2: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_7_1: q=7 |U|=219 |U|/(q-1)^2=6.083 |U|/|V|=0.869 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_7_2: q=7 |U|=217 |U|/(q-1)^2=6.028 |U|/|V|=0.861 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_9_1: q=9 |U|=438 |U|/(q-1)^2=6.844 |U|/|V|=0.760 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   cube_9_2: q=9 |U|=434 |U|/(q-1)^2=6.781 |U|/|V|=0.753 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   rand1_11_1: q=11 |U|=699 |U|/(q-1)^2=6.990 |U|/|V|=0.635 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   rand1_11_2: q=11 |U|=697 |U|/(q-1)^2=6.970 |U|/|V|=0.634 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   rand1_13_1: q=13 |U|=1043 |U|/(q-1)^2=7.243 |U|/|V|=0.557 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand1_13_2: q=13 |U|=1045 |U|/(q-1)^2=7.257 |U|/|V|=0.558 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand1_17_1: q=17 |U|=1943 |U|/(q-1)^2=7.590 |U|/|V|=0.446 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   rand1_17_2: q=17 |U|=1948 |U|/(q-1)^2=7.609 |U|/|V|=0.448 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   rand1_5_1: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand1_5_2: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand1_7_1: q=7 |U|=219 |U|/(q-1)^2=6.083 |U|/|V|=0.869 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   rand1_7_2: q=7 |U|=219 |U|/(q-1)^2=6.083 |U|/|V|=0.869 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   rand1_9_1: q=9 |U|=423 |U|/(q-1)^2=6.609 |U|/|V|=0.734 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand1_9_2: q=9 |U|=425 |U|/(q-1)^2=6.641 |U|/|V|=0.738 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand2_11_1: q=11 |U|=699 |U|/(q-1)^2=6.990 |U|/|V|=0.635 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand2_11_2: q=11 |U|=698 |U|/(q-1)^2=6.980 |U|/|V|=0.635 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand2_13_1: q=13 |U|=1045 |U|/(q-1)^2=7.257 |U|/|V|=0.558 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   rand2_13_2: q=13 |U|=1044 |U|/(q-1)^2=7.250 |U|/|V|=0.558 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   rand2_17_1: q=17 |U|=1939 |U|/(q-1)^2=7.574 |U|/|V|=0.446 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand2_17_2: q=17 |U|=1958 |U|/(q-1)^2=7.648 |U|/|V|=0.450 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand2_5_1: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   rand2_5_2: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   rand2_7_1: q=7 |U|=219 |U|/(q-1)^2=6.083 |U|/|V|=0.869 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   rand2_7_2: q=7 |U|=218 |U|/(q-1)^2=6.056 |U|/|V|=0.865 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 3
+   rand2_9_1: q=9 |U|=420 |U|/(q-1)^2=6.562 |U|/|V|=0.729 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   rand2_9_2: q=9 |U|=421 |U|/(q-1)^2=6.578 |U|/|V|=0.731 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 4
+   sq_11_1: q=11 |U|=702 |U|/(q-1)^2=7.020 |U|/|V|=0.638 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_11_2: q=11 |U|=698 |U|/(q-1)^2=6.980 |U|/|V|=0.635 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_13_1: q=13 |U|=1038 |U|/(q-1)^2=7.208 |U|/|V|=0.554 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_13_2: q=13 |U|=1042 |U|/(q-1)^2=7.236 |U|/|V|=0.557 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_17_1: q=17 |U|=1958 |U|/(q-1)^2=7.648 |U|/|V|=0.450 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_17_2: q=17 |U|=1964 |U|/(q-1)^2=7.672 |U|/|V|=0.451 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_5_1: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_5_2: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_7_1: q=7 |U|=219 |U|/(q-1)^2=6.083 |U|/|V|=0.869 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_7_2: q=7 |U|=219 |U|/(q-1)^2=6.083 |U|/|V|=0.869 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_9_1: q=9 |U|=423 |U|/(q-1)^2=6.609 |U|/|V|=0.734 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   sq_9_2: q=9 |U|=422 |U|/(q-1)^2=6.594 |U|/|V|=0.733 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 2
+   zero_11_1: q=11 |U|=828 |U|/(q-1)^2=8.280 |U|/|V|=0.753 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 11
+   zero_11_2: q=11 |U|=838 |U|/(q-1)^2=8.380 |U|/|V|=0.762 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 11
+   zero_13_1: q=13 |U|=1210 |U|/(q-1)^2=8.403 |U|/|V|=0.646 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 13
+   zero_13_2: q=13 |U|=1180 |U|/(q-1)^2=8.194 |U|/|V|=0.630 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 13
+   zero_17_1: q=17 |U|=2105 |U|/(q-1)^2=8.223 |U|/|V|=0.484 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 17
+   zero_17_2: q=17 |U|=2120 |U|/(q-1)^2=8.281 |U|/|V|=0.487 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 17
+   zero_5_1: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   zero_5_2: q=5 |U|=80 |U|/(q-1)^2=5.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 5
+   zero_7_1: q=7 |U|=243 |U|/(q-1)^2=6.750 |U|/|V|=0.964 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 7
+   zero_7_2: q=7 |U|=252 |U|/(q-1)^2=7.000 |U|/|V|=1.000 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 7
+   zero_9_1: q=9 |U|=486 |U|/(q-1)^2=7.594 |U|/|V|=0.844 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 9
+   zero_9_2: q=9 |U|=488 |U|/(q-1)^2=7.625 |U|/|V|=0.847 surviving edges inside U (9b H formula) = 0; affine agreement A(b0) = 9
+
+=== round10a_fixed.py a2 ===
+   alpha=a2 q=5: |V|=80, surviving edges=80 (two-time 0), components=4 (sizes [20]), alpha(G_O)=40 (exact) = 2.500(q-1)^2 = 0.500|V|  [0s]
+   alpha=a2 q=7: |V|=252, surviving edges=504 (two-time 0), components=6 (sizes [42]), alpha(G_O)=96 (exact) = 2.667(q-1)^2 = 0.381|V|  [0s]
+   alpha=a2 q=9: |V|=576, surviving edges=1728 (two-time 0), components=8 (sizes [72]), alpha(G_O)=216 (exact) = 3.375(q-1)^2 = 0.375|V|  [3s]
+   alpha=a2 q=11: |V|=1100, surviving edges=4400 (two-time 0), components=10 (sizes [110]), alpha(G_O)=390 (exact) = 3.900(q-1)^2 = 0.355|V|  [30s]
+=== round10a_fixed.py Q ===
+   alpha=Q q=5: |V|=80, surviving edges=48 (two-time 0), components=48 (sizes [1, 3]), alpha(G_O)=48 (exact) = 3.000(q-1)^2 = 0.600|V|  [0s]
+   alpha=Q q=7: |V|=252, surviving edges=360 (two-time 0), components=108 (sizes [1, 5]), alpha(G_O)=108 (exact) = 3.000(q-1)^2 = 0.429|V|  [0s]
+   alpha=Q q=9: |V|=576, surviving edges=1344 (two-time 0), components=192 (sizes [1, 7]), alpha(G_O)=192 (exact) = 3.000(q-1)^2 = 0.333|V|  [0s]
+   alpha=Q q=11: |V|=1100, surviving edges=3600 (two-time 0), components=300 (sizes [1, 9]), alpha(G_O)=300 (exact) = 3.000(q-1)^2 = 0.273|V|  [1s]
+   alpha=Q q=13: |V|=1872, surviving edges=7920 (two-time 0), components=432 (sizes [1, 11]), alpha(G_O)=432 (exact) = 3.000(q-1)^2 = 0.231|V|  [3s]
+
+=== alpha_Q: Theorem A column-difference sets (round9b_bounds.block_D_stats) ===
+   alpha_Q q=5: |D| values over all blocks/column pairs = [5]; Theorem A bound = 6250 = 0.400 q^6 (trivial q^6/4)
+   alpha_Q q=7: |D| values over all blocks/column pairs = [7]; Theorem A bound = 50421 = 0.429 q^6 (trivial q^6/4)
+   alpha_Q q=9: |D| values over all blocks/column pairs = [9]; Theorem A bound = 236196 = 0.444 q^6 (trivial q^6/4)
+   alpha_Q q=11: |D| values over all blocks/column pairs = [11]; Theorem A bound = 805255 = 0.455 q^6 (trivial q^6/4)
+
+=== round10a_global.py census: quadrilaterals through each Wenger base point (exact, K^4) ===
+   q=5 alpha=alpha0: base points with no quadrilateral = 1/125; mean e(G_X0)/|V| = 0.941, min = 0.000, max = 1.550; #base points with e(G_X0) <= |V|/2: 17  [0s]
+   q=5 alpha=Q     : base points with no quadrilateral = 0/125; mean e(G_X0)/|V| = 0.600, min = 0.600, max = 0.600; #base points with e(G_X0) <= |V|/2: 0  [0s]
+   q=5 alpha=a2    : base points with no quadrilateral = 0/125; mean e(G_X0)/|V| = 1.000, min = 1.000, max = 1.000; #base points with e(G_X0) <= |V|/2: 0  [0s]
+   q=5 alpha=rand  : base points with no quadrilateral = 0/125; mean e(G_X0)/|V| = 0.966, min = 0.650, max = 1.238; #base points with e(G_X0) <= |V|/2: 0  [0s]
+   q=5 alpha=const : base points with no quadrilateral = 0/125; mean e(G_X0)/|V| = 5.000, min = 5.000, max = 5.000; #base points with e(G_X0) <= |V|/2: 0  [0s]
+   q=7 alpha=alpha0: base points with no quadrilateral = 1/343; mean e(G_X0)/|V| = 1.808, min = 0.000, max = 2.643; #base points with e(G_X0) <= |V|/2: 1  [2s]
+   q=7 alpha=Q     : base points with no quadrilateral = 0/343; mean e(G_X0)/|V| = 1.429, min = 1.429, max = 1.429; #base points with e(G_X0) <= |V|/2: 0  [2s]
+   q=7 alpha=a2    : base points with no quadrilateral = 0/343; mean e(G_X0)/|V| = 2.000, min = 2.000, max = 2.000; #base points with e(G_X0) <= |V|/2: 0  [2s]
+   q=7 alpha=rand  : base points with no quadrilateral = 0/343; mean e(G_X0)/|V| = 1.862, min = 1.667, max = 2.075; #base points with e(G_X0) <= |V|/2: 0  [2s]
+   q=7 alpha=const : base points with no quadrilateral = 0/343; mean e(G_X0)/|V| = 13.000, min = 13.000, max = 13.000; #base points with e(G_X0) <= |V|/2: 0  [2s]
+   q=9 alpha=alpha0: base points with no quadrilateral = 1/729; mean e(G_X0)/|V| = 2.728, min = 0.000, max = 3.708; #base points with e(G_X0) <= |V|/2: 1  [9s]
+   q=9 alpha=Q     : base points with no quadrilateral = 0/729; mean e(G_X0)/|V| = 2.333, min = 2.333, max = 2.333; #base points with e(G_X0) <= |V|/2: 0  [9s]
+   q=9 alpha=a2    : base points with no quadrilateral = 0/729; mean e(G_X0)/|V| = 3.000, min = 3.000, max = 3.000; #base points with e(G_X0) <= |V|/2: 0  [9s]
+   q=9 alpha=rand  : base points with no quadrilateral = 0/729; mean e(G_X0)/|V| = 2.787, min = 2.509, max = 3.012; #base points with e(G_X0) <= |V|/2: 0  [9s]
+   q=9 alpha=const : base points with no quadrilateral = 0/729; mean e(G_X0)/|V| = 25.000, min = 25.000, max = 25.000; #base points with e(G_X0) <= |V|/2: 0  [9s]
+
+=== round9b_search raw logs (alpha0, alpha_Q) ===
+inc=round10a_runs/inc_alpha0_5.txt seed=1 mode=22 iters=14040576 I_RB=1313 |R|=124 |B|=310 maxdeg=5 init=-
+inc=round10a_runs/inc_alpha0_5.txt seed=2 mode=22 iters=13822208 I_RB=1317 |R|=114 |B|=332 maxdeg=5 init=-
+inc=round10a_runs/inc_alpha0_5.txt seed=3 mode=22 iters=13715712 I_RB=1320 |R|=116 |B|=330 maxdeg=5 init=-
+inc=round10a_runs/inc_alpha0_7.txt seed=2 mode=22 iters=4812032 I_RB=5029 |R|=207 |B|=1403 maxdeg=7 init=-
+inc=round10a_runs/inc_alpha0_7.txt seed=1 mode=22 iters=4587264 I_RB=4970 |R|=200 |B|=1437 maxdeg=7 init=-
+inc=round10a_runs/inc_alpha0_7.txt seed=3 mode=22 iters=4499200 I_RB=4919 |R|=195 |B|=1455 maxdeg=7 init=-
+inc=round10a_runs/inc_alpha0_9.txt seed=3 mode=22 iters=1330432 I_RB=12493 |R|=3904 |B|=317 maxdeg=9 init=-
+inc=round10a_runs/inc_alpha0_9.txt seed=1 mode=22 iters=1302528 I_RB=12932 |R|=329 |B|=3890 maxdeg=9 init=-
+inc=round10a_runs/inc_alpha0_9.txt seed=2 mode=22 iters=1265152 I_RB=11974 |R|=300 |B|=3972 maxdeg=9 init=-
+inc=round10a_runs/inc_alpha0_11.txt seed=3 mode=22 iters=736512 I_RB=24813 |R|=8696 |B|=436 maxdeg=11 init=-
+inc=round10a_runs/inc_alpha0_11.txt seed=2 mode=22 iters=738560 I_RB=26691 |R|=8557 |B|=473 maxdeg=11 init=-
+inc=round10a_runs/inc_alpha0_11.txt seed=1 mode=22 iters=719616 I_RB=26422 |R|=466 |B|=8581 maxdeg=11 init=-
+inc=round10a_runs/inc_Q_5.txt seed=1 mode=22 iters=10305536 I_RB=2788 |R|=158 |B|=461 maxdeg=5 init=-
+inc=round10a_runs/inc_Q_5.txt seed=2 mode=22 iters=10391296 I_RB=2776 |R|=160 |B|=455 maxdeg=5 init=-
+inc=round10a_runs/inc_Q_5.txt seed=3 mode=22 iters=10279168 I_RB=2791 |R|=464 |B|=157 maxdeg=5 init=-
+inc=round10a_runs/inc_Q_7.txt seed=1 mode=22 iters=2232832 I_RB=15192 |R|=1959 |B|=389 maxdeg=7 init=-
+inc=round10a_runs/inc_Q_7.txt seed=2 mode=22 iters=3141888 I_RB=15283 |R|=390 |B|=1964 maxdeg=7 init=-
+inc=round10a_runs/inc_Q_7.txt seed=3 mode=22 iters=3232512 I_RB=15263 |R|=1966 |B|=389 maxdeg=7 init=-
+inc=round10a_runs/inc_Q_9.txt seed=3 mode=22 iters=850176 I_RB=54072 |R|=5645 |B|=786 maxdeg=9 init=-
+inc=round10a_runs/inc_Q_9.txt seed=2 mode=22 iters=851200 I_RB=54230 |R|=5664 |B|=785 maxdeg=9 init=-
+inc=round10a_runs/inc_Q_9.txt seed=1 mode=22 iters=816384 I_RB=54110 |R|=787 |B|=5642 maxdeg=9 init=-
+inc=round10a_runs/inc_Q_11.txt seed=2 mode=22 iters=476672 I_RB=148981 |R|=13023 |B|=1394 maxdeg=11 init=-
+inc=round10a_runs/inc_Q_11.txt seed=1 mode=22 iters=454400 I_RB=148921 |R|=13019 |B|=1394 maxdeg=11 init=-
+inc=round10a_runs/inc_Q_11.txt seed=3 mode=22 iters=454656 I_RB=148859 |R|=1390 |B|=13045 maxdeg=11 init=-
+
+=== round10a_global.py verify (2+2 searches on F_alpha0, F_alphaQ) ===
+   col_Q_11_22_rnd_1.txt: q=11 I_RB=148921 = 0.925 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 219615
+   col_Q_11_22_rnd_2.txt: q=11 I_RB=148981 = 0.925 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 219615
+   col_Q_11_22_rnd_3.txt: q=11 I_RB=148859 = 0.924 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 219615
+   col_Q_5_22_rnd_1.txt: q=5 I_RB=2788 = 0.892 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 3750
+   col_Q_5_22_rnd_2.txt: q=5 I_RB=2776 = 0.888 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 3750
+   col_Q_5_22_rnd_3.txt: q=5 I_RB=2791 = 0.893 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 3750
+   col_Q_7_22_rnd_1.txt: q=7 I_RB=15192 = 0.904 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 21609
+   col_Q_7_22_rnd_2.txt: q=7 I_RB=15283 = 0.909 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 21609
+   col_Q_7_22_rnd_3.txt: q=7 I_RB=15263 = 0.908 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 21609
+   col_Q_9_22_rnd_1.txt: q=9 I_RB=54110 = 0.916 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 78732
+   col_Q_9_22_rnd_2.txt: q=9 I_RB=54230 = 0.918 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 78732
+   col_Q_9_22_rnd_3.txt: q=9 I_RB=54072 = 0.916 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 78732
+   col_alpha0_11_22_rnd_1.txt: q=11 I_RB=26422 = 0.164 q^5, 2+2 quadrilaterals=0
+   col_alpha0_11_22_rnd_2.txt: q=11 I_RB=26691 = 0.166 q^5, 2+2 quadrilaterals=0
+   col_alpha0_11_22_rnd_3.txt: q=11 I_RB=24813 = 0.154 q^5, 2+2 quadrilaterals=0
+   col_alpha0_5_22_rnd_1.txt: q=5 I_RB=1313 = 0.420 q^5, 2+2 quadrilaterals=0
+   col_alpha0_5_22_rnd_2.txt: q=5 I_RB=1317 = 0.421 q^5, 2+2 quadrilaterals=0
+   col_alpha0_5_22_rnd_3.txt: q=5 I_RB=1320 = 0.422 q^5, 2+2 quadrilaterals=0
+   col_alpha0_7_22_rnd_1.txt: q=7 I_RB=4970 = 0.296 q^5, 2+2 quadrilaterals=0
+   col_alpha0_7_22_rnd_2.txt: q=7 I_RB=5029 = 0.299 q^5, 2+2 quadrilaterals=0
+   col_alpha0_7_22_rnd_3.txt: q=7 I_RB=4919 = 0.293 q^5, 2+2 quadrilaterals=0
+   col_alpha0_9_22_rnd_1.txt: q=9 I_RB=12932 = 0.219 q^5, 2+2 quadrilaterals=0
+   col_alpha0_9_22_rnd_2.txt: q=9 I_RB=11974 = 0.203 q^5, 2+2 quadrilaterals=0
+   col_alpha0_9_22_rnd_3.txt: q=9 I_RB=12493 = 0.212 q^5, 2+2 quadrilaterals=0
+(colorings)
+q=5: alpha(Gbar) = 16 (status 0, (q-1)^2 = 16); max independent set NOT equal to a star class: 16 (status 0: 0 = optimal proven, 1 = time limit)  [0s + 0s]
+q=7: alpha(Gbar) = 36 (status 0, (q-1)^2 = 36); max independent set NOT equal to a star class: 36 (status 0: 0 = optimal proven, 1 = time limit)  [8s + 3s]
+(q=9 theta SDPs and q=7 b0=s^2 ILP still running in background at write-up time; outputs: experiments/round10a_runs/theta_9_*.txt, full_7.txt, colorings.txt)
+[later] colorings q=9: q=9: alpha(Gbar) = 59 (status 1, (q-1)^2 = 64); max independent set NOT equal to a star class: 60 (status 1: 0 = optimal proven, 1 = time limit)  [200s + 200s]  -> time limit, inconclusive

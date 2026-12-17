@@ -1,0 +1,25 @@
+Quadratic identities OK. Reduced five-walk determinant: -m*n
+Degree 1-7 divided differences, two specializations and boundary slope OK
+GF(4), coefficients (1, 0, 1, 1, 0, 0, 0): 9 edges, difference 0
+GF(4), coefficients (1, 1, 0, 0, 0, 1, 0): 0 edges, difference 0
+GF(4), coefficients (1, 1, 1, 0, 0, 0, 1): 8 edges, difference 0
+GF(4), coefficients (0, 0, 1, 1, 0, 0, 0): 9 edges, difference 0
+GF(4), coefficients (2, 3, 1, 2, 3, 1, 2): 9 edges, difference 0
+GF(8), coefficients (1, 0, 1, 1, 0, 0, 0): 735 edges, difference 0
+GF(8), coefficients (1, 1, 0, 0, 0, 1, 0): 1008 edges, difference 0
+GF(8), coefficients (1, 1, 1, 0, 0, 0, 1): 720 edges, difference 0
+GF(8), coefficients (0, 0, 1, 1, 0, 0, 0): 735 edges, difference 0
+GF(8), coefficients (2, 3, 1, 2, 3, 1, 2): 735 edges, difference 0
+GF(16), coefficients (1, 0, 1, 1, 0, 0, 0): 20475 edges, difference 0
+GF(16), coefficients (1, 1, 0, 0, 0, 1, 0): 18240 edges, difference 0
+GF(16), coefficients (1, 1, 1, 0, 0, 0, 1): 20576 edges, difference 0
+GF(16), coefficients (0, 0, 1, 1, 0, 0, 0): 20475 edges, difference 0
+GF(16), coefficients (2, 3, 1, 2, 3, 1, 2): 20475 edges, difference 0
+GF(3), C half-set: 12 distinct far points, no collisions
+GF(5), C half-set: 160 distinct far points, no collisions
+GF(7), C half-set: 756 distinct far points, no collisions
+GF(9), C half-set: 2304 distinct far points, no collisions
+GF(11), C half-set: 5500 distinct far points, no collisions
+GF(13), C half-set: 11232 distinct far points, no collisions
+GF(17), C half-set: 34816 distinct far points, no collisions
+GF(19), C half-set: 55404 distinct far points, no collisions

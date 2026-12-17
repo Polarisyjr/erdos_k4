@@ -1,0 +1,4 @@
+[M] gauss.py brute p<=2017 (p=1 mod 4): Gaussian-conjugation graph x=a+b*iota, phi=a-b*iota; V = {da^2+db^2}; brute==formula. full D=F_p: |V\0|<(p-1)/2 from p=197 on; disk |D|~0.785p: |V|/|D|<1/2 from p=197.
+[M] gauss_large.py p<=1e6: disk |V|*sqrt(ln p)/p -> ~0.80 (Landau-Ramanujan), |V|/|D|=0.275 at p=1e6. LDC (linear) FALSE; truth >= ? , <= C p/sqrt(log p).
+[M] gauss_Y.py: Gaussian phi + greedy Y avoiding -V: max|Y| ~ 0.3-0.8 sqrt p (p<=2017) -> no dense configuration (consistent with K3).
+[M] MPPRS 1908.04618 read (pdftotext): Thm2 any field char p, |A|<=p^{4/3}, <=|A|/3 on one isotropic line => pinned >> |A|^{2/3}; Prop9 T*<<|A|^{7/3}; Cor10 Q*<<|A|^{10/3}. Applies to Q=xy via F_{p^2} change of variables (xy=u^2+v^2) => |V_phi\0| >> |D|^{2/3} when f<=|D|/3 (else K>=f).

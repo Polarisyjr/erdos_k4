@@ -1,0 +1,14 @@
+q= 11 cap=  3: density=0.650 (density*sqrt(q)=2.16) conflicts=0 max-collinear/column=3 mean column=6.5
+q= 11 cap= 11: density=0.680 (density*sqrt(q)=2.26) conflicts=0 max-collinear/column=4 mean column=6.8
+q= 13 cap=  3: density=0.583 (density*sqrt(q)=2.10) conflicts=0 max-collinear/column=3 mean column=7.0
+q= 13 cap= 13: density=0.576 (density*sqrt(q)=2.08) conflicts=0 max-collinear/column=4 mean column=6.9
+q= 17 cap=  3: density=0.480 (density*sqrt(q)=1.98) conflicts=0 max-collinear/column=3 mean column=7.7
+q= 17 cap= 17: density=0.492 (density*sqrt(q)=2.03) conflicts=0 max-collinear/column=4 mean column=7.9
+q= 19 cap=  3: density=0.432 (density*sqrt(q)=1.88) conflicts=0 max-collinear/column=3 mean column=7.8
+q= 19 cap= 19: density=0.432 (density*sqrt(q)=1.88) conflicts=0 max-collinear/column=5 mean column=7.8
+q= 23 cap=  3: density=0.378 (density*sqrt(q)=1.81) conflicts=0 max-collinear/column=3 mean column=8.3
+q= 23 cap= 23: density=0.386 (density*sqrt(q)=1.85) conflicts=0 max-collinear/column=7 mean column=8.5
+q= 29 cap=  3: density=0.314 (density*sqrt(q)=1.69) conflicts=0 max-collinear/column=3 mean column=8.8
+q= 29 cap= 29: density=0.318 (density*sqrt(q)=1.71) conflicts=0 max-collinear/column=5 mean column=8.9
+q= 37 cap=  3: density=0.262 (density*sqrt(q)=1.60) conflicts=0 max-collinear/column=3 mean column=9.4
+q= 37 cap= 37: density=0.257 (density*sqrt(q)=1.56) conflicts=0 max-collinear/column=4 mean column=9.2

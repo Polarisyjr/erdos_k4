@@ -1,0 +1,8 @@
+2026-12-17 start: read status, F_p4, C report, path_bounds, quadratics, weighted agreement, 10a
+phase1: LS2' single-base-point full config (arc star at X, arc-ish P-stars, 0 edges, |V|=q(q-1)^2) verified p=5,7,11,13 + independent walk check p=5,7,11 -> checks/ls2prime_*.txt
+phase2: reduction Thm A proved (random affine coords + Jensen on u^2/(u+c) + path bound); numerics q=3,5,7 records: E C = 0.62*S2/q^2 (exact prob), E kept 65-82% of M, above Jensen bound -> checks/reduction_check.txt
+phase3: test census p=5 (h distribution, Plucker rank, fibration, local graph, exact MIS via HiGHS) -> checks/test_cases_q5.txt
+phase3: translation family (a^2,a^3): G_X = disjoint K_{q-1,q-1} (proved), alpha=|V|/2; global 3-direction bound M<=q^4/3+2q^3; greedy density .35/.24 (p=5/7) -> checks/translation_greedy.txt
+phase4: endpoint-lemma proxies p=23,31: contact P1 R~1; translation R=0; (a^2,ad),(ae+b^2,ad+e^2) local graphs split into ~q / ~2q components (p=11,13); (a^2+bd,b^2+ae) one big comp, R~0.5-0.9 -> checks/walk_test_*.txt, components_p11_13.txt, walk_crosscheck.txt (neighbour fn = brute force)
+phase5: verdict drafted: host carries no info beyond slice-0 injectivity; LS' false for all q; P3' has one interpolation direction only.
+phase6: report.md write blocked by harness (not retried); full report returned in final reply

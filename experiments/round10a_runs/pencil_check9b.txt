@@ -1,0 +1,5 @@
+=== round9b_local_check.py ===
+   localdump_11_pencil_1.txt: q=11 |U|=1100 |V|=1100  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)
+   localdump_5_pencil_1.txt: q=5 |U|=80 |V|=80  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)
+   localdump_7_pencil_1.txt: q=7 |U|=252 |V|=252  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)
+   localdump_9_pencil_1.txt: q=9 |U|=576 |V|=576  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)

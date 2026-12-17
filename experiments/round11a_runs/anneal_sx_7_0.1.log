@@ -1,0 +1,9 @@
+init score 0.000 (per bp 0.000), edges/bp/|V| 1.866
+it 0 T 0.5000 score 0.000 (per bp 0.000) best 0.000 edges/bp/|V| 1.866 [0s]
+it 2001 T 0.3971 score 0.000 (per bp 0.000) best 0.000 edges/bp/|V| 1.855 [8s]
+it 4002 T 0.3154 score 0.000 (per bp 0.000) best 0.000 edges/bp/|V| 1.853 [16s]
+it 6003 T 0.2505 score 0.000 (per bp 0.000) best 0.000 edges/bp/|V| 1.842 [24s]
+it 8004 T 0.1990 score 0.000 (per bp 0.000) best 0.000 edges/bp/|V| 1.845 [32s]
+it 10005 T 0.1580 score 0.000 (per bp 0.000) best 0.000 edges/bp/|V| 1.863 [40s]
+it 12006 T 0.1255 score 0.000 (per bp 0.000) best 0.000 edges/bp/|V| 1.847 [47s]
+it 14007 T 0.0997 score 0.000 (per bp 0.000) best 0.000 edges/bp/|V| 1.865 [54s]

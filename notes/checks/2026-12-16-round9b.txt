@@ -1,0 +1,586 @@
+# Round 9b output (2026-12-16): slope fields F_alpha, proofs/conlon_round9b_slope_fields.md
+
+## round9b_bounds.py (K1-K7)
+=== round9b_bounds.py ===
+--- K1  two-slice block formula (every 7th line, three time pairs)
+   q=5 alpha=rand : mismatches = 0
+   q=5 alpha=a2   : mismatches = 0
+   q=5 alpha=b2   : mismatches = 0
+   q=7 alpha=rand : mismatches = 0
+   q=7 alpha=a2   : mismatches = 0
+   q=7 alpha=b2   : mismatches = 0
+   q=9 alpha=rand : mismatches = 0
+   q=9 alpha=a2   : mismatches = 0
+   q=9 alpha=b2   : mismatches = 0
+--- K2  Theorem A bound  sum_t min_u q*S[t,u]  (S = sum_g sum_{y1<y2} |D|), and |D| histogram
+        columns: alpha, q, bound/q^6, bound/(q^4(q-1)/2), mean|D|/q, |D|-histogram {size: count}
+   const  q= 5: bound/q^6=0.0800  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.200  {1: 1000}
+   e      q= 5: bound/q^6=0.0800  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.200  {1: 1000}
+   k2     q= 5: bound/q^6=0.2400  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.600  {3: 1000}
+   twoval q= 5: bound/q^6=0.1984  bound/(q^4(q-1)/2)=  2.480  mean|D|/q=0.513  {1: 26, 2: 384, 3: 590}
+   a2     q= 5: bound/q^6=0.4000  bound/(q^4(q-1)/2)=  5.000  mean|D|/q=1.000  {5: 1000}
+   a3     q= 5: bound/q^6=0.2400  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.600  {3: 1000}
+   fa     q= 5: bound/q^6=0.3200  bound/(q^4(q-1)/2)=  4.000  mean|D|/q=0.800  {3: 500, 5: 500}
+   b2     q= 5: bound/q^6=0.0800  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.680  {1: 400, 5: 600}
+   a2e    q= 5: bound/q^6=0.4000  bound/(q^4(q-1)/2)=  5.000  mean|D|/q=1.000  {5: 1000}
+   a2p    q= 5: bound/q^6=0.3459  bound/(q^4(q-1)/2)=  4.324  mean|D|/q=0.872  {3: 88, 4: 463, 5: 449}
+   rand   q= 5: bound/q^6=0.2624  bound/(q^4(q-1)/2)=  3.280  mean|D|/q=0.676  {1: 1, 2: 101, 3: 452, 4: 408, 5: 38}
+   const  q= 7: bound/q^6=0.0612  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.143  {1: 6174}
+   e      q= 7: bound/q^6=0.0612  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.143  {1: 6174}
+   k2     q= 7: bound/q^6=0.1837  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.429  {3: 6174}
+   twoval q= 7: bound/q^6=0.1651  bound/(q^4(q-1)/2)=  2.697  mean|D|/q=0.390  {1: 49, 2: 1560, 3: 4565}
+   a2     q= 7: bound/q^6=0.4286  bound/(q^4(q-1)/2)=  7.000  mean|D|/q=1.000  {7: 6174}
+   a3     q= 7: bound/q^6=0.2449  bound/(q^4(q-1)/2)=  4.000  mean|D|/q=0.571  {4: 6174}
+   fa     q= 7: bound/q^6=0.3061  bound/(q^4(q-1)/2)=  5.000  mean|D|/q=0.714  {5: 6174}
+   b2     q= 7: bound/q^6=0.0612  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.755  {1: 1764, 7: 4410}
+   a2e    q= 7: bound/q^6=0.4286  bound/(q^4(q-1)/2)=  7.000  mean|D|/q=1.000  {7: 6174}
+   a2p    q= 7: bound/q^6=0.3797  bound/(q^4(q-1)/2)=  6.201  mean|D|/q=0.891  {3: 1, 4: 73, 5: 839, 6: 2831, 7: 2430}
+   rand   q= 7: bound/q^6=0.2803  bound/(q^4(q-1)/2)=  4.578  mean|D|/q=0.663  {2: 18, 3: 438, 4: 2171, 5: 2698, 6: 814, 7: 35}
+   const  q= 9: bound/q^6=0.0494  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.111  {1: 23328}
+   e      q= 9: bound/q^6=0.0494  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.111  {1: 23328}
+   k2     q= 9: bound/q^6=0.1481  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.333  {3: 23328}
+   twoval q= 9: bound/q^6=0.1389  bound/(q^4(q-1)/2)=  2.812  mean|D|/q=0.318  {1: 40, 2: 3203, 3: 20085}
+   a2     q= 9: bound/q^6=0.4444  bound/(q^4(q-1)/2)=  9.000  mean|D|/q=1.000  {9: 23328}
+   a3     q= 9: bound/q^6=0.0494  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.111  {1: 23328}
+   fa     q= 9: bound/q^6=0.2840  bound/(q^4(q-1)/2)=  5.750  mean|D|/q=0.639  {5: 11664, 6: 5832, 7: 5832}
+   b2     q= 9: bound/q^6=0.0494  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.802  {1: 5184, 9: 18144}
+   a2e    q= 9: bound/q^6=0.4444  bound/(q^4(q-1)/2)=  9.000  mean|D|/q=1.000  {9: 23328}
+   a2p    q= 9: bound/q^6=0.3836  bound/(q^4(q-1)/2)=  7.768  mean|D|/q=0.867  {4: 6, 5: 172, 6: 1675, 7: 6328, 8: 9451, 9: 5696}
+   rand   q= 9: bound/q^6=0.2867  bound/(q^4(q-1)/2)=  5.806  mean|D|/q=0.653  min=2 max=9 (#|D|=1: 0/23328)
+   norm   q= 9: bound/q^6=0.1481  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.333  {3: 23328}
+   const  q=11: bound/q^6=0.0413  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.091  {1: 66550}
+   e      q=11: bound/q^6=0.0413  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.091  {1: 66550}
+   k2     q=11: bound/q^6=0.1240  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.273  {3: 66550}
+   twoval q=11: bound/q^6=0.1188  bound/(q^4(q-1)/2)=  2.875  mean|D|/q=0.265  {1: 37, 2: 5894, 3: 60619}
+   a2     q=11: bound/q^6=0.4545  bound/(q^4(q-1)/2)= 11.000  mean|D|/q=1.000  {11: 66550}
+   a3     q=11: bound/q^6=0.2479  bound/(q^4(q-1)/2)=  6.000  mean|D|/q=0.545  {6: 66550}
+   fa     q=11: bound/q^6=0.2727  bound/(q^4(q-1)/2)=  6.600  mean|D|/q=0.600  {5: 13310, 6: 13310, 7: 26620, 8: 13310}
+   b2     q=11: bound/q^6=0.0413  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.835  {1: 12100, 11: 54450}
+   a2e    q=11: bound/q^6=0.4545  bound/(q^4(q-1)/2)= 11.000  mean|D|/q=1.000  {11: 66550}
+   a2p    q=11: bound/q^6=0.3914  bound/(q^4(q-1)/2)=  9.471  mean|D|/q=0.864  min=5 max=11 (#|D|=1: 0/66550)
+   rand   q=11: bound/q^6=0.2925  bound/(q^4(q-1)/2)=  7.079  mean|D|/q=0.650  min=3 max=11 (#|D|=1: 0/66550)
+   const  q=13: bound/q^6=0.0355  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.077  {1: 158184}
+   e      q=13: bound/q^6=0.0355  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.077  {1: 158184}
+   k2     q=13: bound/q^6=0.1065  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.231  {3: 158184}
+   twoval q=13: bound/q^6=0.1043  bound/(q^4(q-1)/2)=  2.937  mean|D|/q=0.227  {1: 22, 2: 7349, 3: 150813}
+   a2     q=13: bound/q^6=0.4615  bound/(q^4(q-1)/2)= 13.000  mean|D|/q=1.000  {13: 158184}
+   a3     q=13: bound/q^6=0.2485  bound/(q^4(q-1)/2)=  7.000  mean|D|/q=0.538  {7: 158184}
+   fa     q=13: bound/q^6=0.2899  bound/(q^4(q-1)/2)=  8.167  mean|D|/q=0.628  {6: 26364, 7: 26364, 8: 52728, 9: 26364, 11: 26364}
+   b2     q=13: bound/q^6=0.0355  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.858  {1: 24336, 13: 133848}
+   a2e    q=13: bound/q^6=0.4615  bound/(q^4(q-1)/2)= 13.000  mean|D|/q=1.000  {13: 158184}
+   a2p    q=13: bound/q^6=0.3954  bound/(q^4(q-1)/2)= 11.138  mean|D|/q=0.859  min=6 max=13 (#|D|=1: 0/158184)
+   rand   q=13: bound/q^6=0.2958  bound/(q^4(q-1)/2)=  8.331  mean|D|/q=0.646  min=4 max=13 (#|D|=1: 0/158184)
+--- K3  block-separable alpha  <=>  F_p-affine alpha
+   q=5: kernel dim of sampled separability system = 4; F_p-affine basis size = 4; violations of affine basis on 3000 fresh conditions = 0
+   q=7: kernel dim of sampled separability system = 4; F_p-affine basis size = 4; violations of affine basis on 3000 fresh conditions = 0
+   q=9: kernel dim of sampled separability system = 7; F_p-affine basis size = 7; violations of affine basis on 3000 fresh conditions = 0
+--- K4  Theorem B (pigeonhole with voltage images): bound/q^6
+   q=5 alpha=const: bound/q^6 = 0.1200
+   q=5 alpha=e    : bound/q^6 = 0.3200
+   q=5 alpha=k2   : bound/q^6 = 0.3200
+   q=5 alpha=a2   : bound/q^6 = 0.3000
+   q=5 alpha=a3   : bound/q^6 = 0.3200
+   q=5 alpha=rand : bound/q^6 = 0.3114
+   q=7 alpha=const: bound/q^6 = 0.0816
+   q=7 alpha=e    : bound/q^6 = 0.3673
+   q=7 alpha=k2   : bound/q^6 = 0.2755
+   q=7 alpha=a2   : bound/q^6 = 0.2857
+   q=7 alpha=a3   : bound/q^6 = 0.3163
+   q=7 alpha=rand : bound/q^6 = 0.3154
+--- K5  star example alpha = 1 on the Wenger star of the origin, 0 elsewhere (lifts X0 of the origin)
+   q=5: per lift X0: (#X3 off time 0 with W>=2, #X3 at time 0 with W>=2, values of W there) = [(0, 16, (5,))];  (q-1)^2 = 16
+   q=7: per lift X0: (#X3 off time 0 with W>=2, #X3 at time 0 with W>=2, values of W there) = [(0, 36, (7,))];  (q-1)^2 = 36
+--- K6  Theorem C on search colourings: sum_X0 |U_X0| = 2(q-1) I_RB and U_X0 independent
+        (all-collisions must be 0 for 2+2-free colourings; same-star-colour collisions must be 0 for
+         RRBB-free colourings: Theorem C' gives I_RB <= (1/(q-1)) sum_X0 alpha(G_X0) in that case)
+   a2     q=5 mode=22  : I_RB=2500  sum|U_X0|=20000  2(q-1)I_RB=20000  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=2.000
+   a2     q=5 mode=pair: I_RB=2240  sum|U_X0|=17920  2(q-1)I_RB=17920  all-collisions=4556  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=1.792
+   a2     q=7 mode=22  : I_RB=14406  sum|U_X0|=172872  2(q-1)I_RB=172872  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=2.000
+   a2     q=7 mode=pair: I_RB=9030  sum|U_X0|=108360  2(q-1)I_RB=108360  all-collisions=22392  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.833  mean|U_X0|/(q-1)^2=1.254
+   a3     q=5 mode=22  : I_RB=2050  sum|U_X0|=16400  2(q-1)I_RB=16400  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=1.640
+   a3     q=5 mode=pair: I_RB=3750  sum|U_X0|=30000  2(q-1)I_RB=30000  all-collisions=11816  same-star-colour collisions=0  max|U_X0|/(q-1)^2=3.312  mean|U_X0|/(q-1)^2=3.000
+   a3     q=7 mode=22  : I_RB=9604  sum|U_X0|=115248  2(q-1)I_RB=115248  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.333  mean|U_X0|/(q-1)^2=1.333
+   a3     q=7 mode=pair: I_RB=20237  sum|U_X0|=242844  2(q-1)I_RB=242844  all-collisions=148176  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.889  mean|U_X0|/(q-1)^2=2.810
+   const  q=5 mode=22  : I_RB=594  sum|U_X0|=4752  2(q-1)I_RB=4752  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=0.875  mean|U_X0|/(q-1)^2=0.475
+   const  q=5 mode=pair: I_RB=2180  sum|U_X0|=17440  2(q-1)I_RB=17440  all-collisions=19572  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=1.744
+   const  q=7 mode=22  : I_RB=1864  sum|U_X0|=22368  2(q-1)I_RB=22368  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=0.722  mean|U_X0|/(q-1)^2=0.259
+   const  q=7 mode=pair: I_RB=8904  sum|U_X0|=106848  2(q-1)I_RB=106848  all-collisions=143100  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.806  mean|U_X0|/(q-1)^2=1.236
+   fa1    q=5 mode=22  : I_RB=2050  sum|U_X0|=16400  2(q-1)I_RB=16400  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=1.640
+   fa1    q=7 mode=22  : I_RB=9604  sum|U_X0|=115248  2(q-1)I_RB=115248  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.333  mean|U_X0|/(q-1)^2=1.333
+   k2     q=5 mode=22  : I_RB=2500  sum|U_X0|=20000  2(q-1)I_RB=20000  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=2.000
+   k2     q=7 mode=22  : I_RB=14406  sum|U_X0|=172872  2(q-1)I_RB=172872  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=2.000
+   rand1  q=5 mode=22  : I_RB=1201  sum|U_X0|=9608  2(q-1)I_RB=9608  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.812  mean|U_X0|/(q-1)^2=0.961
+   rand1  q=5 mode=pair: I_RB=1944  sum|U_X0|=15552  2(q-1)I_RB=15552  all-collisions=3440  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.562  mean|U_X0|/(q-1)^2=1.555
+   rand1  q=7 mode=22  : I_RB=4150  sum|U_X0|=49800  2(q-1)I_RB=49800  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.333  mean|U_X0|/(q-1)^2=0.576
+   rand1  q=7 mode=pair: I_RB=8811  sum|U_X0|=105732  2(q-1)I_RB=105732  all-collisions=21544  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.222  mean|U_X0|/(q-1)^2=1.223
+done in 21.2s
+--- K7  clique-matching structure of the Wenger-level closure graph at a point
+   q=5: #cliques=16 (=(q-1)^2=16), clique sizes=[5], two-time edges inside cliques=True, cliques complete=True; four-time edges per joined clique pair=[5], #joined pairs=48 (formula (q-1)^2(q-2)(q-3)/2=48), joined pairs in the same star-time layer=0
+   q=7: #cliques=36 (=(q-1)^2=36), clique sizes=[7], two-time edges inside cliques=True, cliques complete=True; four-time edges per joined clique pair=[7], #joined pairs=360 (formula (q-1)^2(q-2)(q-3)/2=360), joined pairs in the same star-time layer=0
+   q=9: #cliques=64 (=(q-1)^2=64), clique sizes=[9], two-time edges inside cliques=True, cliques complete=True; four-time edges per joined clique pair=[9], #joined pairs=1344 (formula (q-1)^2(q-2)(q-3)/2=1344), joined pairs in the same star-time layer=0
+   q=11: #cliques=100 (=(q-1)^2=100), clique sizes=[11], two-time edges inside cliques=True, cliques complete=True; four-time edges per joined clique pair=[11], #joined pairs=3600 (formula (q-1)^2(q-2)(q-3)/2=3600), joined pairs in the same star-time layer=0
+   q=13: #cliques=144 (=(q-1)^2=144), clique sizes=[13], two-time edges inside cliques=True, cliques complete=True; four-time edges per joined clique pair=[13], #joined pairs=7920 (formula (q-1)^2(q-2)(q-3)/2=7920), joined pairs in the same star-time layer=0
+
+## round9b_lift_spectrum.py (q=5,7,9)
+q=5 b0=zero: N=400, degree in [14,14] (q^2-3q+4=14), lambda_max=14.000, lambda_min=-5.000, second=10.000, Hoffman N(-lmin)/(d-lmin)=105.3 = 6.58 (q-1)^2, |V|=80 = 5 (q-1)^2  [0s]
+q=5 b0=sq: N=400, degree in [14,14] (q^2-3q+4=14), lambda_max=14.000, lambda_min=-5.000, second=10.000, Hoffman N(-lmin)/(d-lmin)=105.3 = 6.58 (q-1)^2, |V|=80 = 5 (q-1)^2  [0s]
+q=7 b0=zero: N=1764, degree in [32,32] (q^2-3q+4=32), lambda_max=32.000, lambda_min=-7.000, second=25.000, Hoffman N(-lmin)/(d-lmin)=316.6 = 8.79 (q-1)^2, |V|=252 = 7 (q-1)^2  [2s]
+q=7 b0=sq: N=1764, degree in [32,32] (q^2-3q+4=32), lambda_max=32.000, lambda_min=-6.983, second=14.000, Hoffman N(-lmin)/(d-lmin)=316.0 = 8.78 (q-1)^2, |V|=252 = 7 (q-1)^2  [2s]
+q=9 b0=zero: N=5184, degree in [58,58] (q^2-3q+4=58), lambda_max=58.000, lambda_min=-9.000, second=49.000, Hoffman N(-lmin)/(d-lmin)=696.4 = 10.88 (q-1)^2, |V|=576 = 9 (q-1)^2  [49s]
+q=9 b0=sq: N=5184, degree in [58,58] (q^2-3q+4=58), lambda_max=58.000, lambda_min=-8.989, second=18.000, Hoffman N(-lmin)/(d-lmin)=695.6 = 10.87 (q-1)^2, |V|=576 = 9 (q-1)^2  [47s]
+
+## round9b_local.cpp (local closure graph, fixed and free labels; best |U| per run)
+graph=localG_5.txt mode=fixed alpha=walpha_a2_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=40 recheck_kept=0 |U|/|V|=0.5000 |U|/(q-1)^2=2.500
+graph=localG_5.txt mode=fixed alpha=walpha_const_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=16 recheck_kept=0 |U|/|V|=0.2000 |U|/(q-1)^2=1.000
+graph=localG_5.txt mode=fixed alpha=walpha_rand_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=46 recheck_kept=0 |U|/|V|=0.5750 |U|/(q-1)^2=2.875
+graph=localG_5.txt mode=fixed alpha=walpha_e_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=16 recheck_kept=0 |U|/|V|=0.2000 |U|/(q-1)^2=1.000
+graph=localG_5.txt mode=fixed alpha=walpha_k2_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=40 recheck_kept=0 |U|/|V|=0.5000 |U|/(q-1)^2=2.500
+graph=localG_5.txt mode=fixed alpha=walpha_b2_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=16 recheck_kept=0 |U|/|V|=0.2000 |U|/(q-1)^2=1.000
+graph=localG_5.txt mode=fixed alpha=walpha_a3_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=40 recheck_kept=0 |U|/|V|=0.5000 |U|/(q-1)^2=2.500
+graph=localG_5.txt mode=fixed alpha=walpha_fa_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=48 recheck_kept=0 |U|/|V|=0.6000 |U|/(q-1)^2=3.000
+graph=localG_5.txt mode=fixed alpha=walpha_hyp_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=52 recheck_kept=0 |U|/|V|=0.6500 |U|/(q-1)^2=3.250
+graph=localG_7.txt mode=fixed alpha=walpha_a2_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=96 recheck_kept=0 |U|/|V|=0.3810 |U|/(q-1)^2=2.667
+graph=localG_7.txt mode=fixed alpha=walpha_const_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=36 recheck_kept=0 |U|/|V|=0.1429 |U|/(q-1)^2=1.000
+graph=localG_7.txt mode=fixed alpha=walpha_rand_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=119 recheck_kept=0 |U|/|V|=0.4722 |U|/(q-1)^2=3.306
+graph=localG_7.txt mode=fixed alpha=walpha_e_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=36 recheck_kept=0 |U|/|V|=0.1429 |U|/(q-1)^2=1.000
+graph=localG_7.txt mode=fixed alpha=walpha_k2_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=96 recheck_kept=0 |U|/|V|=0.3810 |U|/(q-1)^2=2.667
+graph=localG_7.txt mode=fixed alpha=walpha_b2_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=36 recheck_kept=0 |U|/|V|=0.1429 |U|/(q-1)^2=1.000
+graph=localG_7.txt mode=fixed alpha=walpha_a3_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=114 recheck_kept=0 |U|/|V|=0.4524 |U|/(q-1)^2=3.167
+graph=localG_7.txt mode=fixed alpha=walpha_fa_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=113 recheck_kept=0 |U|/|V|=0.4484 |U|/(q-1)^2=3.139
+graph=localG_7.txt mode=fixed alpha=walpha_hyp_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=126 recheck_kept=0 |U|/|V|=0.5000 |U|/(q-1)^2=3.500
+graph=localG_9.txt mode=fixed alpha=walpha_a2_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=216 recheck_kept=0 |U|/|V|=0.3750 |U|/(q-1)^2=3.375
+graph=localG_9.txt mode=fixed alpha=walpha_const_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=64 recheck_kept=0 |U|/|V|=0.1111 |U|/(q-1)^2=1.000
+graph=localG_9.txt mode=fixed alpha=walpha_rand_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=229 recheck_kept=0 |U|/|V|=0.3976 |U|/(q-1)^2=3.578
+graph=localG_9.txt mode=fixed alpha=walpha_e_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=64 recheck_kept=0 |U|/|V|=0.1111 |U|/(q-1)^2=1.000
+graph=localG_9.txt mode=fixed alpha=walpha_k2_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=192 recheck_kept=0 |U|/|V|=0.3333 |U|/(q-1)^2=3.000
+graph=localG_9.txt mode=fixed alpha=walpha_b2_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=64 recheck_kept=0 |U|/|V|=0.1111 |U|/(q-1)^2=1.000
+graph=localG_9.txt mode=fixed alpha=walpha_a3_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=64 recheck_kept=0 |U|/|V|=0.1111 |U|/(q-1)^2=1.000
+graph=localG_9.txt mode=fixed alpha=walpha_fa_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=216 recheck_kept=0 |U|/|V|=0.3750 |U|/(q-1)^2=3.375
+graph=localG_9.txt mode=fixed alpha=walpha_hyp_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=230 recheck_kept=0 |U|/|V|=0.3993 |U|/(q-1)^2=3.594
+graph=localG_11.txt mode=fixed alpha=walpha_a2_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=390 recheck_kept=0 |U|/|V|=0.3545 |U|/(q-1)^2=3.900
+graph=localG_11.txt mode=fixed alpha=walpha_const_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=92 recheck_kept=0 |U|/|V|=0.0836 |U|/(q-1)^2=0.920
+graph=localG_11.txt mode=fixed alpha=walpha_rand_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=386 recheck_kept=0 |U|/|V|=0.3509 |U|/(q-1)^2=3.860
+graph=localG_11.txt mode=fixed alpha=walpha_e_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=100 recheck_kept=0 |U|/|V|=0.0909 |U|/(q-1)^2=1.000
+graph=localG_11.txt mode=fixed alpha=walpha_k2_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=270 recheck_kept=0 |U|/|V|=0.2455 |U|/(q-1)^2=2.700
+graph=localG_11.txt mode=fixed alpha=walpha_b2_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=100 recheck_kept=0 |U|/|V|=0.0909 |U|/(q-1)^2=1.000
+graph=localG_11.txt mode=fixed alpha=walpha_a3_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=400 recheck_kept=0 |U|/|V|=0.3636 |U|/(q-1)^2=4.000
+graph=localG_11.txt mode=fixed alpha=walpha_hyp_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=390 recheck_kept=0 |U|/|V|=0.3545 |U|/(q-1)^2=3.900
+graph=localG_11.txt mode=fixed alpha=walpha_fa_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=366 recheck_kept=0 |U|/|V|=0.3327 |U|/(q-1)^2=3.660
+graph=localG_13.txt mode=fixed alpha=walpha_const_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=123 recheck_kept=0 |U|/|V|=0.0657 |U|/(q-1)^2=0.854
+graph=localG_13.txt mode=fixed alpha=walpha_a2_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=600 recheck_kept=0 |U|/|V|=0.3205 |U|/(q-1)^2=4.167
+graph=localG_13.txt mode=fixed alpha=walpha_e_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=144 recheck_kept=0 |U|/|V|=0.0769 |U|/(q-1)^2=1.000
+graph=localG_13.txt mode=fixed alpha=walpha_b2_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=144 recheck_kept=0 |U|/|V|=0.0769 |U|/(q-1)^2=1.000
+graph=localG_13.txt mode=fixed alpha=walpha_k2_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=378 recheck_kept=0 |U|/|V|=0.2019 |U|/(q-1)^2=2.625
+graph=localG_13.txt mode=fixed alpha=walpha_rand_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=583 recheck_kept=0 |U|/|V|=0.3114 |U|/(q-1)^2=4.049
+graph=localG_13.txt mode=fixed alpha=walpha_a3_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=540 recheck_kept=0 |U|/|V|=0.2885 |U|/(q-1)^2=3.750
+graph=localG_13.txt mode=fixed alpha=walpha_fa_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=609 recheck_kept=0 |U|/|V|=0.3253 |U|/(q-1)^2=4.229
+graph=localG_13.txt mode=fixed alpha=walpha_hyp_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=591 recheck_kept=0 |U|/|V|=0.3157 |U|/(q-1)^2=4.104
+graph=localG_17.txt mode=fixed alpha=walpha_const_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=141 recheck_kept=0 |U|/|V|=0.0324 |U|/(q-1)^2=0.551
+graph=localG_17.txt mode=fixed alpha=walpha_b2_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=256 recheck_kept=0 |U|/|V|=0.0588 |U|/(q-1)^2=1.000
+graph=localG_17.txt mode=fixed alpha=walpha_a2_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=1104 recheck_kept=0 |U|/|V|=0.2537 |U|/(q-1)^2=4.312
+graph=localG_17.txt mode=fixed alpha=walpha_e_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=256 recheck_kept=0 |U|/|V|=0.0588 |U|/(q-1)^2=1.000
+graph=localG_17.txt mode=fixed alpha=walpha_rand_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=1126 recheck_kept=0 |U|/|V|=0.2587 |U|/(q-1)^2=4.398
+graph=localG_17.txt mode=fixed alpha=walpha_a3_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=1101 recheck_kept=0 |U|/|V|=0.2530 |U|/(q-1)^2=4.301
+graph=localG_17.txt mode=fixed alpha=walpha_k2_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=637 recheck_kept=0 |U|/|V|=0.1464 |U|/(q-1)^2=2.488
+graph=localG_17.txt mode=fixed alpha=walpha_fa_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=1145 recheck_kept=0 |U|/|V|=0.2631 |U|/(q-1)^2=4.473
+graph=localG_17.txt mode=fixed alpha=walpha_hyp_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=1147 recheck_kept=0 |U|/|V|=0.2636 |U|/(q-1)^2=4.480
+graph=localG_5.txt mode=free alpha=- seed=1 q=5 |V|=80 |E|=400 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=localG_5.txt mode=free alpha=- seed=2 q=5 |V|=80 |E|=400 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=localG_5.txt mode=free alpha=walpha_a2_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=localG_5.txt mode=free alpha=walpha_a2_5.txt seed=2 q=5 |V|=80 |E|=400 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=localG_5.txt mode=free alpha=walpha_hyp_5.txt seed=2 q=5 |V|=80 |E|=400 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=localG_5.txt mode=free alpha=walpha_hyp_5.txt seed=1 q=5 |V|=80 |E|=400 best|U|=80 recheck_kept=0 |U|/|V|=1.0000 |U|/(q-1)^2=5.000
+graph=localG_7.txt mode=free alpha=- seed=1 q=7 |V|=252 |E|=3276 best|U|=206 recheck_kept=0 |U|/|V|=0.8175 |U|/(q-1)^2=5.722
+graph=localG_7.txt mode=free alpha=- seed=2 q=7 |V|=252 |E|=3276 best|U|=204 recheck_kept=0 |U|/|V|=0.8095 |U|/(q-1)^2=5.667
+graph=localG_7.txt mode=free alpha=walpha_a2_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=201 recheck_kept=0 |U|/|V|=0.7976 |U|/(q-1)^2=5.583
+graph=localG_7.txt mode=free alpha=walpha_a2_7.txt seed=2 q=7 |V|=252 |E|=3276 best|U|=200 recheck_kept=0 |U|/|V|=0.7937 |U|/(q-1)^2=5.556
+graph=localG_7.txt mode=free alpha=walpha_hyp_7.txt seed=1 q=7 |V|=252 |E|=3276 best|U|=202 recheck_kept=0 |U|/|V|=0.8016 |U|/(q-1)^2=5.611
+graph=localG_7.txt mode=free alpha=walpha_hyp_7.txt seed=2 q=7 |V|=252 |E|=3276 best|U|=206 recheck_kept=0 |U|/|V|=0.8175 |U|/(q-1)^2=5.722
+graph=localG_9.txt mode=free alpha=- seed=1 q=9 |V|=576 |E|=14400 best|U|=368 recheck_kept=0 |U|/|V|=0.6389 |U|/(q-1)^2=5.750
+graph=localG_9.txt mode=free alpha=walpha_a2_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=371 recheck_kept=0 |U|/|V|=0.6441 |U|/(q-1)^2=5.797
+graph=localG_9.txt mode=free alpha=- seed=2 q=9 |V|=576 |E|=14400 best|U|=375 recheck_kept=0 |U|/|V|=0.6510 |U|/(q-1)^2=5.859
+graph=localG_9.txt mode=free alpha=walpha_a2_9.txt seed=2 q=9 |V|=576 |E|=14400 best|U|=374 recheck_kept=0 |U|/|V|=0.6493 |U|/(q-1)^2=5.844
+graph=localG_9.txt mode=free alpha=walpha_hyp_9.txt seed=1 q=9 |V|=576 |E|=14400 best|U|=373 recheck_kept=0 |U|/|V|=0.6476 |U|/(q-1)^2=5.828
+graph=localG_9.txt mode=free alpha=walpha_hyp_9.txt seed=2 q=9 |V|=576 |E|=14400 best|U|=379 recheck_kept=0 |U|/|V|=0.6580 |U|/(q-1)^2=5.922
+graph=localG_11.txt mode=free alpha=- seed=1 q=11 |V|=1100 |E|=45100 best|U|=594 recheck_kept=0 |U|/|V|=0.5400 |U|/(q-1)^2=5.940
+graph=localG_11.txt mode=free alpha=- seed=2 q=11 |V|=1100 |E|=45100 best|U|=605 recheck_kept=0 |U|/|V|=0.5500 |U|/(q-1)^2=6.050
+graph=localG_11.txt mode=free alpha=walpha_a2_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=588 recheck_kept=0 |U|/|V|=0.5345 |U|/(q-1)^2=5.880
+graph=localG_11.txt mode=free alpha=walpha_a2_11.txt seed=2 q=11 |V|=1100 |E|=45100 best|U|=600 recheck_kept=0 |U|/|V|=0.5455 |U|/(q-1)^2=6.000
+graph=localG_11.txt mode=free alpha=walpha_hyp_11.txt seed=1 q=11 |V|=1100 |E|=45100 best|U|=598 recheck_kept=0 |U|/|V|=0.5436 |U|/(q-1)^2=5.980
+graph=localG_11.txt mode=free alpha=walpha_hyp_11.txt seed=2 q=11 |V|=1100 |E|=45100 best|U|=594 recheck_kept=0 |U|/|V|=0.5400 |U|/(q-1)^2=5.940
+graph=localG_13.txt mode=free alpha=- seed=1 q=13 |V|=1872 |E|=114192 best|U|=858 recheck_kept=0 |U|/|V|=0.4583 |U|/(q-1)^2=5.958
+graph=localG_13.txt mode=free alpha=- seed=2 q=13 |V|=1872 |E|=114192 best|U|=859 recheck_kept=0 |U|/|V|=0.4589 |U|/(q-1)^2=5.965
+graph=localG_13.txt mode=free alpha=walpha_a2_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=862 recheck_kept=0 |U|/|V|=0.4605 |U|/(q-1)^2=5.986
+graph=localG_13.txt mode=free alpha=walpha_hyp_13.txt seed=2 q=13 |V|=1872 |E|=114192 best|U|=878 recheck_kept=0 |U|/|V|=0.4690 |U|/(q-1)^2=6.097
+graph=localG_13.txt mode=free alpha=walpha_hyp_13.txt seed=1 q=13 |V|=1872 |E|=114192 best|U|=862 recheck_kept=0 |U|/|V|=0.4605 |U|/(q-1)^2=5.986
+graph=localG_13.txt mode=free alpha=walpha_a2_13.txt seed=2 q=13 |V|=1872 |E|=114192 best|U|=864 recheck_kept=0 |U|/|V|=0.4615 |U|/(q-1)^2=6.000
+graph=localG_17.txt mode=free alpha=- seed=1 q=17 |V|=4352 |E|=491776 best|U|=1525 recheck_kept=0 |U|/|V|=0.3504 |U|/(q-1)^2=5.957
+graph=localG_17.txt mode=free alpha=walpha_a2_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=1523 recheck_kept=0 |U|/|V|=0.3500 |U|/(q-1)^2=5.949
+graph=localG_17.txt mode=free alpha=- seed=2 q=17 |V|=4352 |E|=491776 best|U|=1535 recheck_kept=0 |U|/|V|=0.3527 |U|/(q-1)^2=5.996
+graph=localG_17.txt mode=free alpha=walpha_hyp_17.txt seed=1 q=17 |V|=4352 |E|=491776 best|U|=1524 recheck_kept=0 |U|/|V|=0.3502 |U|/(q-1)^2=5.953
+graph=localG_17.txt mode=free alpha=walpha_a2_17.txt seed=2 q=17 |V|=4352 |E|=491776 best|U|=1529 recheck_kept=0 |U|/|V|=0.3513 |U|/(q-1)^2=5.973
+graph=localG_17.txt mode=free alpha=walpha_hyp_17.txt seed=2 q=17 |V|=4352 |E|=491776 best|U|=1534 recheck_kept=0 |U|/|V|=0.3525 |U|/(q-1)^2=5.992
+
+## round9b_local_check.py
+=== round9b_local_check.py ===
+   localdump_5_-_1.txt: q=5 |U|=80 |V|=80  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)
+   localdump_5_a2_1.txt: q=5 |U|=80 |V|=80  far-set collisions (max over lifts X0) = 0; U = V, max_X3 W_F(X0,X3) over the q lifts X0 = 1 (<= 1: no quadrilateral through X0)
+   localdump_7_-_1.txt: q=7 |U|=206 |V|=252  far-set collisions (max over lifts X0) = 0
+   localdump_9_hyp_2.txt: q=9 |U|=379 |V|=576  far-set collisions (max over lifts X0) = 0
+   localdump_11_-_2.txt: q=11 |U|=605 |V|=1100  far-set collisions (max over lifts X0) = 0
+   localdump_13_hyp_2.txt: q=13 |U|=878 |V|=1872  far-set collisions (max over lifts X0) = 0
+
+## round9b_search.cpp run logs (search.log + search_long.log)
+inc=inc_a2_5.txt seed=1 mode=22 iters=11551488 I_RB=1875 |R|=245 |B|=255 maxdeg=4 init=-
+inc=inc_a2_5.txt seed=2 mode=22 iters=11135232 I_RB=1875 |R|=255 |B|=245 maxdeg=4 init=-
+inc=inc_a2_5.txt seed=4 mode=pair iters=10937856 I_RB=2240 |R|=513 |B|=112 maxdeg=5 init=-
+inc=inc_a2_5.txt seed=3 mode=22 iters=9798912 I_RB=2500 |R|=125 |B|=500 maxdeg=5 init=init_slope0_a2_5.txt
+inc=inc_a3_5.txt seed=1 mode=22 iters=11578112 I_RB=2000 |R|=335 |B|=160 maxdeg=4 init=-
+inc=inc_a3_5.txt seed=2 mode=22 iters=11443456 I_RB=2050 |R|=355 |B|=150 maxdeg=5 init=-
+inc=inc_a3_5.txt seed=3 mode=22 iters=11431936 I_RB=2050 |R|=150 |B|=355 maxdeg=5 init=init_slope0_a3_5.txt
+inc=inc_a3_5.txt seed=4 mode=pair iters=11140608 I_RB=3750 |R|=303 |B|=322 maxdeg=5 init=-
+inc=inc_fa1_5.txt seed=1 mode=22 iters=11697408 I_RB=2000 |R|=335 |B|=160 maxdeg=4 init=-
+inc=inc_fa1_5.txt seed=2 mode=22 iters=11608320 I_RB=2000 |R|=160 |B|=335 maxdeg=4 init=-
+inc=inc_fa1_5.txt seed=3 mode=22 iters=11533312 I_RB=2050 |R|=150 |B|=355 maxdeg=5 init=init_slope0_fa1_5.txt
+inc=inc_rand1_5.txt seed=1 mode=22 iters=12791296 I_RB=1201 |R|=375 |B|=94 maxdeg=5 init=-
+inc=inc_rand1_5.txt seed=2 mode=22 iters=12189696 I_RB=1188 |R|=91 |B|=377 maxdeg=5 init=-
+inc=inc_rand1_5.txt seed=3 mode=22 iters=13902848 I_RB=1100 |R|=112 |B|=293 maxdeg=5 init=init_slope0_rand1_5.txt
+inc=inc_k2_5.txt seed=1 mode=22 iters=13071872 I_RB=1526 |R|=206 |B|=211 maxdeg=4 init=-
+inc=inc_rand1_5.txt seed=4 mode=pair iters=11184384 I_RB=1944 |R|=111 |B|=457 maxdeg=5 init=-
+inc=inc_k2_5.txt seed=2 mode=22 iters=9291520 I_RB=2500 |R|=500 |B|=125 maxdeg=5 init=-
+inc=inc_k2_5.txt seed=3 mode=22 iters=9991680 I_RB=2500 |R|=125 |B|=500 maxdeg=5 init=init_slope0_k2_5.txt
+inc=inc_k2_5.txt seed=3 mode=22 iters=10009856 I_RB=2500 |R|=500 |B|=125 maxdeg=5 init=init_k2_k2_5.txt
+inc=inc_a2p1_5.txt seed=1 mode=22 iters=10057984 I_RB=2290 |R|=476 |B|=120 maxdeg=5 init=-
+inc=inc_a2p1_5.txt seed=2 mode=22 iters=10095104 I_RB=2285 |R|=477 |B|=120 maxdeg=5 init=-
+inc=inc_b2_5.txt seed=1 mode=22 iters=14485760 I_RB=1232 |R|=273 |B|=116 maxdeg=5 init=-
+inc=inc_b2_5.txt seed=2 mode=22 iters=13194752 I_RB=1076 |R|=86 |B|=365 maxdeg=5 init=-
+inc=inc_b2_5.txt seed=3 mode=22 iters=15665920 I_RB=1238 |R|=119 |B|=266 maxdeg=5 init=init_slope0_b2_5.txt
+inc=inc_a2p1_5.txt seed=3 mode=22 iters=10478848 I_RB=2300 |R|=125 |B|=460 maxdeg=5 init=init_slope0_a2p1_5.txt
+inc=inc_e_5.txt seed=1 mode=22 iters=13570048 I_RB=818 |R|=356 |B|=76 maxdeg=5 init=-
+inc=inc_e_5.txt seed=2 mode=22 iters=13413888 I_RB=811 |R|=367 |B|=73 maxdeg=5 init=-
+inc=inc_e_5.txt seed=3 mode=22 iters=16267776 I_RB=1250 |R|=125 |B|=250 maxdeg=3 init=init_slope0_e_5.txt
+inc=inc_e_5.txt seed=4 mode=pair iters=11254528 I_RB=2220 |R|=514 |B|=111 maxdeg=5 init=-
+inc=inc_const_5.txt seed=1 mode=22 iters=13158912 I_RB=579 |R|=195 |B|=278 maxdeg=5 init=-
+inc=inc_const_5.txt seed=2 mode=22 iters=13708288 I_RB=594 |R|=203 |B|=223 maxdeg=5 init=-
+inc=inc_const_5.txt seed=3 mode=22 iters=14184960 I_RB=592 |R|=66 |B|=336 maxdeg=5 init=init_slope0_const_5.txt
+inc=inc_twoval1_5.txt seed=1 mode=22 iters=13793536 I_RB=1247 |R|=338 |B|=99 maxdeg=5 init=-
+inc=inc_const_5.txt seed=4 mode=pair iters=10724608 I_RB=2180 |R|=354 |B|=271 maxdeg=5 init=-
+inc=inc_twoval1_5.txt seed=2 mode=22 iters=13752832 I_RB=1246 |R|=102 |B|=324 maxdeg=5 init=-
+inc=inc_twoval1_5.txt seed=4 mode=pair iters=11565056 I_RB=1986 |R|=108 |B|=480 maxdeg=5 init=-
+inc=inc_rand2_5.txt seed=1 mode=22 iters=13204480 I_RB=1176 |R|=353 |B|=97 maxdeg=5 init=-
+inc=inc_twoval1_5.txt seed=3 mode=22 iters=14529280 I_RB=1145 |R|=119 |B|=261 maxdeg=5 init=init_slope0_twoval1_5.txt
+inc=inc_rand2_5.txt seed=3 mode=22 iters=13912064 I_RB=1114 |R|=124 |B|=270 maxdeg=5 init=init_slope0_rand2_5.txt
+inc=inc_rand2_5.txt seed=4 mode=pair iters=13447936 I_RB=2500 |R|=250 |B|=250 maxdeg=4 init=-
+inc=inc_a3_7.txt seed=1 mode=22 iters=2409984 I_RB=9520 |R|=686 |B|=686 maxdeg=4 init=-
+inc=inc_fa1_7.txt seed=1 mode=22 iters=2492672 I_RB=9604 |R|=686 |B|=686 maxdeg=4 init=-
+inc=inc_k2_7.txt seed=1 mode=22 iters=2682112 I_RB=9604 |R|=686 |B|=686 maxdeg=4 init=-
+inc=inc_fa1_7.txt seed=2 mode=22 iters=2480640 I_RB=9485 |R|=693 |B|=679 maxdeg=4 init=-
+inc=inc_a3_7.txt seed=2 mode=22 iters=2361600 I_RB=9604 |R|=686 |B|=686 maxdeg=4 init=-
+inc=inc_rand1_7.txt seed=2 mode=22 iters=2102272 I_RB=4144 |R|=179 |B|=1387 maxdeg=7 init=-
+inc=inc_rand1_7.txt seed=1 mode=22 iters=2516736 I_RB=4150 |R|=171 |B|=1448 maxdeg=7 init=-
+inc=inc_e_7.txt seed=1 mode=22 iters=3652608 I_RB=3242 |R|=1364 |B|=159 maxdeg=7 init=-
+inc=inc_a3_7.txt seed=4 mode=pair iters=2041088 I_RB=20237 |R|=1225 |B|=833 maxdeg=6 init=-
+inc=inc_b2_7.txt seed=2 mode=22 iters=2662144 I_RB=4199 |R|=181 |B|=1402 maxdeg=7 init=-
+inc=inc_a3_7.txt seed=3 mode=22 iters=2479616 I_RB=4190 |R|=223 |B|=1121 maxdeg=7 init=init_slope0_a3_7.txt
+inc=inc_b2_7.txt seed=1 mode=22 iters=2465536 I_RB=4300 |R|=180 |B|=1439 maxdeg=7 init=-
+inc=inc_rand1_7.txt seed=4 mode=pair iters=2758400 I_RB=8811 |R|=243 |B|=1863 maxdeg=7 init=-
+inc=inc_a2_7.txt seed=4 mode=pair iters=1842176 I_RB=9030 |R|=2186 |B|=215 maxdeg=7 init=-
+inc=inc_e_7.txt seed=2 mode=22 iters=2894592 I_RB=3230 |R|=161 |B|=1339 maxdeg=7 init=-
+inc=inc_rand1_7.txt seed=3 mode=22 iters=3204096 I_RB=4018 |R|=187 |B|=1319 maxdeg=7 init=init_slope0_rand1_7.txt
+inc=inc_a2_7.txt seed=2 mode=22 iters=2125824 I_RB=14406 |R|=2058 |B|=343 maxdeg=7 init=-
+inc=inc_fa1_7.txt seed=3 mode=22 iters=1960704 I_RB=9604 |R|=343 |B|=1372 maxdeg=5 init=init_slope0_fa1_7.txt
+inc=inc_e_7.txt seed=3 mode=22 iters=2310400 I_RB=3324 |R|=181 |B|=1196 maxdeg=7 init=init_slope0_e_7.txt
+inc=inc_b2_7.txt seed=3 mode=22 iters=2469376 I_RB=3954 |R|=197 |B|=1221 maxdeg=7 init=init_slope0_b2_7.txt
+inc=inc_const_7.txt seed=1 mode=22 iters=2721536 I_RB=1864 |R|=459 |B|=1098 maxdeg=7 init=-
+inc=inc_a2p1_7.txt seed=2 mode=22 iters=1451776 I_RB=12796 |R|=1954 |B|=322 maxdeg=7 init=-
+inc=inc_a2_7.txt seed=1 mode=22 iters=1592576 I_RB=14406 |R|=2058 |B|=343 maxdeg=7 init=-
+inc=inc_k2_7.txt seed=2 mode=22 iters=1665280 I_RB=14406 |R|=343 |B|=2058 maxdeg=7 init=-
+inc=inc_a2p1_7.txt seed=1 mode=22 iters=1645312 I_RB=12964 |R|=1937 |B|=329 maxdeg=7 init=-
+inc=inc_twoval1_7.txt seed=1 mode=22 iters=2153728 I_RB=3984 |R|=178 |B|=1354 maxdeg=7 init=-
+inc=inc_const_7.txt seed=2 mode=22 iters=2329856 I_RB=1851 |R|=300 |B|=1313 maxdeg=7 init=-
+inc=inc_a2_7.txt seed=3 mode=22 iters=1473024 I_RB=14406 |R|=343 |B|=2058 maxdeg=7 init=init_slope0_a2_7.txt
+inc=inc_const_7.txt seed=3 mode=22 iters=2281984 I_RB=1855 |R|=109 |B|=1320 maxdeg=7 init=init_slope0_const_7.txt
+inc=inc_a2p1_7.txt seed=3 mode=22 iters=1679872 I_RB=12740 |R|=322 |B|=1947 maxdeg=7 init=init_slope0_a2p1_7.txt
+inc=inc_k2_7.txt seed=3 mode=22 iters=1566720 I_RB=14406 |R|=2058 |B|=343 maxdeg=7 init=init_k2_k2_7.txt
+inc=inc_twoval1_7.txt seed=2 mode=22 iters=2078464 I_RB=3934 |R|=176 |B|=1365 maxdeg=7 init=-
+inc=inc_const_7.txt seed=4 mode=pair iters=1724672 I_RB=8904 |R|=1346 |B|=1055 maxdeg=7 init=-
+inc=inc_k2_7.txt seed=3 mode=22 iters=1484032 I_RB=14406 |R|=343 |B|=2058 maxdeg=7 init=init_slope0_k2_7.txt
+inc=inc_e_7.txt seed=4 mode=pair iters=1664768 I_RB=9744 |R|=2169 |B|=232 maxdeg=7 init=-
+inc=inc_twoval1_7.txt seed=4 mode=pair iters=2023168 I_RB=8466 |R|=1800 |B|=242 maxdeg=7 init=-
+inc=inc_rand2_7.txt seed=1 mode=22 iters=2156288 I_RB=4143 |R|=175 |B|=1417 maxdeg=7 init=-
+inc=inc_twoval1_7.txt seed=3 mode=22 iters=3106048 I_RB=4453 |R|=233 |B|=1088 maxdeg=7 init=init_slope0_twoval1_7.txt
+inc=inc_rand2_7.txt seed=4 mode=pair iters=1889792 I_RB=8509 |R|=249 |B|=1750 maxdeg=7 init=-
+inc=inc_rand2_7.txt seed=3 mode=22 iters=2266368 I_RB=4026 |R|=216 |B|=1107 maxdeg=7 init=init_slope0_rand2_7.txt
+inc=inc_a2_9.txt seed=2 mode=22 iters=898560 I_RB=36036 |R|=2372 |B|=1273 maxdeg=5 init=-
+inc=inc_a3_9.txt seed=2 mode=22 iters=926976 I_RB=8483 |R|=3777 |B|=250 maxdeg=9 init=-
+inc=inc_a3_9.txt seed=1 mode=22 iters=829696 I_RB=8495 |R|=258 |B|=3702 maxdeg=9 init=-
+inc=inc_fa1_9.txt seed=1 mode=22 iters=762368 I_RB=35575 |R|=3446 |B|=874 maxdeg=7 init=-
+inc=inc_fa1_9.txt seed=2 mode=22 iters=724736 I_RB=35806 |R|=842 |B|=3575 maxdeg=7 init=-
+inc=inc_a2_9.txt seed=1 mode=22 iters=831232 I_RB=10533 |R|=3799 |B|=289 maxdeg=9 init=-
+inc=inc_a3_9.txt seed=4 mode=pair iters=664064 I_RB=27432 |R|=381 |B|=6180 maxdeg=9 init=-
+inc=inc_a2_9.txt seed=4 mode=pair iters=622848 I_RB=27000 |R|=375 |B|=6186 maxdeg=9 init=-
+inc=inc_a3_9.txt seed=3 mode=22 iters=808960 I_RB=8751 |R|=273 |B|=3495 maxdeg=9 init=init_slope0_a3_9.txt
+inc=inc_a2_9.txt seed=3 mode=22 iters=483328 I_RB=52488 |R|=729 |B|=5832 maxdeg=9 init=init_slope0_a2_9.txt
+inc=inc_b2_9.txt seed=2 mode=22 iters=642304 I_RB=10398 |R|=289 |B|=3744 maxdeg=9 init=-
+inc=inc_twoval1_9.txt seed=1 mode=22 iters=809216 I_RB=9808 |R|=3800 |B|=272 maxdeg=9 init=-
+inc=inc_e_9.txt seed=2 mode=22 iters=770048 I_RB=8509 |R|=3759 |B|=251 maxdeg=9 init=-
+inc=inc_e_9.txt seed=1 mode=22 iters=772864 I_RB=8448 |R|=3779 |B|=248 maxdeg=9 init=-
+inc=inc_norm_9.txt seed=2 mode=22 iters=672768 I_RB=38240 |R|=4357 |B|=714 maxdeg=7 init=-
+inc=inc_const_9.txt seed=4 mode=pair iters=555264 I_RB=26784 |R|=3599 |B|=2962 maxdeg=9 init=-
+inc=inc_k2_9.txt seed=1 mode=22 iters=706560 I_RB=33546 |R|=1696 |B|=2589 maxdeg=6 init=-
+inc=inc_twoval1_9.txt seed=4 mode=pair iters=566272 I_RB=23322 |R|=4646 |B|=427 maxdeg=9 init=-
+inc=inc_b2_9.txt seed=1 mode=22 iters=734976 I_RB=10716 |R|=3778 |B|=293 maxdeg=9 init=-
+inc=inc_twoval1_9.txt seed=3 mode=22 iters=724992 I_RB=14935 |R|=428 |B|=3213 maxdeg=9 init=init_slope0_twoval1_9.txt
+inc=inc_b2_9.txt seed=3 mode=22 iters=709632 I_RB=10690 |R|=337 |B|=3302 maxdeg=9 init=init_slope0_b2_9.txt
+inc=inc_rand1_9.txt seed=1 mode=22 iters=805120 I_RB=10384 |R|=3823 |B|=282 maxdeg=9 init=-
+inc=inc_e_9.txt seed=3 mode=22 iters=692736 I_RB=8794 |R|=281 |B|=3431 maxdeg=9 init=init_slope0_e_9.txt
+inc=inc_const_9.txt seed=2 mode=22 iters=806400 I_RB=3937 |R|=2332 |B|=2046 maxdeg=9 init=-
+inc=inc_rand1_9.txt seed=2 mode=22 iters=624896 I_RB=10458 |R|=280 |B|=3831 maxdeg=9 init=-
+inc=inc_const_9.txt seed=1 mode=22 iters=711680 I_RB=3854 |R|=1982 |B|=2357 maxdeg=9 init=-
+inc=inc_k2_9.txt seed=3 mode=22 iters=479744 I_RB=56862 |R|=5751 |B|=810 maxdeg=9 init=init_k2_k2_9.txt
+inc=inc_norm_9.txt seed=1 mode=22 iters=633088 I_RB=27845 |R|=727 |B|=3346 maxdeg=7 init=-
+inc=inc_a2p1_9.txt seed=2 mode=22 iters=609536 I_RB=10335 |R|=288 |B|=3739 maxdeg=9 init=-
+inc=inc_a2p1_9.txt seed=1 mode=22 iters=800256 I_RB=10682 |R|=287 |B|=3816 maxdeg=9 init=-
+inc=inc_twoval1_9.txt seed=2 mode=22 iters=766208 I_RB=9726 |R|=3881 |B|=263 maxdeg=9 init=-
+inc=inc_rand2_9.txt seed=1 mode=22 iters=693504 I_RB=10424 |R|=284 |B|=3800 maxdeg=9 init=-
+inc=inc_rand1_9.txt seed=4 mode=pair iters=647168 I_RB=24075 |R|=4757 |B|=430 maxdeg=9 init=-
+inc=inc_k2_9.txt seed=2 mode=22 iters=578048 I_RB=33825 |R|=2002 |B|=2314 maxdeg=6 init=-
+inc=inc_const_9.txt seed=3 mode=22 iters=709376 I_RB=3754 |R|=110 |B|=4009 maxdeg=9 init=init_slope0_const_9.txt
+inc=inc_rand2_9.txt seed=3 mode=22 iters=643584 I_RB=10362 |R|=302 |B|=3570 maxdeg=9 init=init_slope0_rand2_9.txt
+inc=inc_rand1_9.txt seed=3 mode=22 iters=601856 I_RB=10479 |R|=317 |B|=3441 maxdeg=9 init=init_slope0_rand1_9.txt
+inc=inc_a2p1_9.txt seed=3 mode=22 iters=414208 I_RB=44848 |R|=676 |B|=5396 maxdeg=9 init=init_slope0_a2p1_9.txt
+inc=inc_e_9.txt seed=4 mode=pair iters=497664 I_RB=27648 |R|=6177 |B|=384 maxdeg=9 init=-
+inc=inc_k2_9.txt seed=3 mode=22 iters=368640 I_RB=56862 |R|=810 |B|=5751 maxdeg=9 init=init_slope0_k2_9.txt
+inc=inc_fa1_9.txt seed=3 mode=22 iters=475136 I_RB=37561 |R|=699 |B|=4383 maxdeg=8 init=init_slope0_fa1_9.txt
+inc=inc_rand2_9.txt seed=4 mode=pair iters=470528 I_RB=24713 |R|=422 |B|=4996 maxdeg=9 init=-
+inc=inc_norm_9.txt seed=3 mode=22 iters=329216 I_RB=52488 |R|=729 |B|=5832 maxdeg=9 init=init_slope0_norm_9.txt
+inc=inc_a3_11.txt seed=2 mode=22 iters=709120 I_RB=15110 |R|=971 |B|=2443 maxdeg=7 init=-
+inc=inc_a3_11.txt seed=1 mode=22 iters=441344 I_RB=20398 |R|=6351 |B|=517 maxdeg=11 init=-
+inc=inc_a2_11.txt seed=1 mode=22 iters=450560 I_RB=19624 |R|=8159 |B|=393 maxdeg=11 init=-
+inc=inc_a2_11.txt seed=2 mode=22 iters=425984 I_RB=19662 |R|=8499 |B|=377 maxdeg=11 init=-
+inc=inc_a3_11.txt seed=3 mode=22 iters=297216 I_RB=21962 |R|=399 |B|=8693 maxdeg=11 init=init_slope0_a3_11.txt
+inc=inc_a2_11.txt seed=3 mode=22 iters=187904 I_RB=146410 |R|=1331 |B|=13310 maxdeg=11 init=init_slope0_a2_11.txt
+inc=inc_a2_11.txt seed=4 mode=pair iters=341248 I_RB=62700 |R|=14071 |B|=570 maxdeg=11 init=-
+inc=inc_rand1_11.txt seed=1 mode=22 iters=477440 I_RB=14469 |R|=3181 |B|=746 maxdeg=8 init=-
+inc=inc_twoval1_11.txt seed=1 mode=22 iters=431360 I_RB=18454 |R|=7061 |B|=439 maxdeg=11 init=-
+inc=inc_a2p1_11.txt seed=2 mode=22 iters=550912 I_RB=18038 |R|=5991 |B|=498 maxdeg=11 init=-
+inc=inc_b2_11.txt seed=2 mode=22 iters=414976 I_RB=18346 |R|=516 |B|=5800 maxdeg=10 init=-
+inc=inc_rand2_11.txt seed=4 mode=pair iters=448512 I_RB=48265 |R|=633 |B|=9842 maxdeg=11 init=-
+inc=inc_e_11.txt seed=2 mode=22 iters=332800 I_RB=17464 |R|=8046 |B|=366 maxdeg=11 init=-
+inc=inc_const_11.txt seed=1 mode=22 iters=432384 I_RB=7163 |R|=3365 |B|=5821 maxdeg=11 init=-
+inc=inc_twoval1_11.txt seed=3 mode=22 iters=295936 I_RB=19698 |R|=314 |B|=9549 maxdeg=11 init=init_slope0_twoval1_11.txt
+inc=inc_b2_11.txt seed=1 mode=22 iters=406016 I_RB=20742 |R|=8370 |B|=399 maxdeg=11 init=-
+inc=inc_rand1_11.txt seed=2 mode=22 iters=433408 I_RB=19123 |R|=477 |B|=6531 maxdeg=11 init=-
+inc=inc_rand2_11.txt seed=1 mode=22 iters=398080 I_RB=20754 |R|=8000 |B|=416 maxdeg=11 init=-
+inc=inc_e_11.txt seed=1 mode=22 iters=371712 I_RB=17836 |R|=8229 |B|=363 maxdeg=11 init=-
+inc=inc_twoval1_11.txt seed=4 mode=pair iters=369408 I_RB=52678 |R|=969 |B|=6870 maxdeg=11 init=-
+inc=inc_twoval1_11.txt seed=2 mode=22 iters=401920 I_RB=18911 |R|=410 |B|=7635 maxdeg=11 init=-
+inc=inc_const_11.txt seed=2 mode=22 iters=348928 I_RB=7091 |R|=2607 |B|=6583 maxdeg=11 init=-
+inc=inc_a3_11.txt seed=4 mode=pair iters=325888 I_RB=59584 |R|=664 |B|=11535 maxdeg=11 init=-
+inc=inc_a2p1_11.txt seed=1 mode=22 iters=388096 I_RB=20145 |R|=402 |B|=8106 maxdeg=11 init=-
+inc=inc_k2_11.txt seed=3 mode=22 iters=182016 I_RB=146410 |R|=1331 |B|=13310 maxdeg=11 init=init_slope0_k2_11.txt
+inc=inc_k2_11.txt seed=3 mode=22 iters=129536 I_RB=146410 |R|=13310 |B|=1331 maxdeg=11 init=init_k2_k2_11.txt
+inc=inc_const_11.txt seed=3 mode=22 iters=351232 I_RB=6317 |R|=100 |B|=9214 maxdeg=11 init=init_slope0_const_11.txt
+inc=inc_const_11.txt seed=4 mode=pair iters=340480 I_RB=65560 |R|=5484 |B|=9157 maxdeg=11 init=-
+inc=inc_rand1_11.txt seed=3 mode=22 iters=298752 I_RB=20592 |R|=363 |B|=8939 maxdeg=11 init=init_slope0_rand1_11.txt
+inc=inc_k2_11.txt seed=1 mode=22 iters=330752 I_RB=67471 |R|=5359 |B|=2550 maxdeg=8 init=-
+inc=inc_b2_11.txt seed=3 mode=22 iters=293120 I_RB=20693 |R|=383 |B|=8694 maxdeg=11 init=init_slope0_b2_11.txt
+inc=inc_fa1_11.txt seed=3 mode=22 iters=281088 I_RB=28744 |R|=504 |B|=8424 maxdeg=11 init=init_slope0_fa1_11.txt
+inc=inc_e_11.txt seed=3 mode=22 iters=325120 I_RB=16729 |R|=310 |B|=8874 maxdeg=11 init=init_slope0_e_11.txt
+inc=inc_rand2_11.txt seed=3 mode=22 iters=272640 I_RB=20434 |R|=368 |B|=8779 maxdeg=11 init=init_slope0_rand2_11.txt
+inc=inc_e_11.txt seed=4 mode=pair iters=292352 I_RB=65230 |R|=14048 |B|=593 maxdeg=11 init=-
+inc=inc_rand1_11.txt seed=4 mode=pair iters=323840 I_RB=47533 |R|=9850 |B|=627 maxdeg=11 init=-
+inc=inc_a2_13.txt seed=1 mode=22 iters=516352 I_RB=18757 |R|=2039 |B|=2072 maxdeg=6 init=-
+inc=inc_k2_11.txt seed=2 mode=22 iters=347648 I_RB=73314 |R|=4172 |B|=3623 maxdeg=7 init=-
+inc=inc_a3_13.txt seed=1 mode=22 iters=448768 I_RB=22778 |R|=1458 |B|=3590 maxdeg=7 init=-
+inc=inc_a2_13.txt seed=4 mode=pair iters=416512 I_RB=35373 |R|=4823 |B|=1396 maxdeg=8 init=-
+inc=inc_a2_13.txt seed=2 mode=22 iters=493824 I_RB=23219 |R|=1079 |B|=5142 maxdeg=8 init=-
+inc=inc_a3_13.txt seed=2 mode=22 iters=456192 I_RB=26975 |R|=1127 |B|=5525 maxdeg=9 init=-
+inc=inc_fa1_11.txt seed=2 mode=22 iters=423168 I_RB=87344 |R|=3444 |B|=3212 maxdeg=6 init=-
+inc=inc_rand1_13.txt seed=4 mode=pair iters=595968 I_RB=32500 |R|=3016 |B|=1949 maxdeg=7 init=-
+inc=inc_a3_13.txt seed=4 mode=pair iters=556800 I_RB=37134 |R|=3596 |B|=1876 maxdeg=7 init=-
+inc=inc_rand1_13.txt seed=2 mode=22 iters=585472 I_RB=22297 |R|=1387 |B|=3692 maxdeg=8 init=-
+inc=inc_fa1_13.txt seed=1 mode=22 iters=383232 I_RB=30596 |R|=3201 |B|=2072 maxdeg=7 init=-
+inc=inc_fa1_11.txt seed=1 mode=22 iters=432640 I_RB=86367 |R|=3397 |B|=3244 maxdeg=6 init=-
+inc=inc_rand1_13.txt seed=1 mode=22 iters=404480 I_RB=19991 |R|=1986 |B|=2277 maxdeg=7 init=-
+inc=inc_fa1_13.txt seed=2 mode=22 iters=404736 I_RB=37767 |R|=2227 |B|=3614 maxdeg=7 init=-
+inc=inc_a2p1_11.txt seed=3 mode=22 iters=159232 I_RB=119549 |R|=1186 |B|=12262 maxdeg=11 init=init_slope0_a2p1_11.txt
+inc=inc_k2_13.txt seed=1 mode=22 iters=346624 I_RB=41586 |R|=2448 |B|=4400 maxdeg=8 init=-
+inc=inc_k2_13.txt seed=2 mode=22 iters=352512 I_RB=38594 |R|=2857 |B|=3345 maxdeg=9 init=-
+inc=inc_b2_13.txt seed=1 mode=22 iters=615168 I_RB=20361 |R|=1901 |B|=2404 maxdeg=7 init=-
+inc=inc_a2p1_13.txt seed=1 mode=22 iters=518400 I_RB=21601 |R|=4077 |B|=1259 maxdeg=9 init=-
+inc=inc_e_13.txt seed=4 mode=pair iters=617728 I_RB=27142 |R|=1938 |B|=2554 maxdeg=6 init=-
+inc=inc_e_13.txt seed=1 mode=22 iters=581376 I_RB=18133 |R|=3298 |B|=1333 maxdeg=7 init=-
+inc=inc_e_13.txt seed=2 mode=22 iters=546048 I_RB=20161 |R|=1087 |B|=4553 maxdeg=9 init=-
+inc=inc_b2_13.txt seed=2 mode=22 iters=487424 I_RB=23900 |R|=1177 |B|=4767 maxdeg=8 init=-
+inc=inc_a2p1_13.txt seed=2 mode=22 iters=524288 I_RB=24362 |R|=1093 |B|=5265 maxdeg=9 init=-
+inc=inc_twoval1_13.txt seed=2 mode=22 iters=545024 I_RB=24169 |R|=1076 |B|=5820 maxdeg=10 init=-
+inc=inc_twoval1_13.txt seed=1 mode=22 iters=510208 I_RB=19459 |R|=1658 |B|=3160 maxdeg=7 init=-
+inc=inc_rand2_13.txt seed=4 mode=pair iters=424704 I_RB=32908 |R|=1702 |B|=3584 maxdeg=8 init=-
+inc=inc_rand2_13.txt seed=1 mode=22 iters=444928 I_RB=22639 |R|=4245 |B|=1247 maxdeg=8 init=-
+inc=inc_const_13.txt seed=1 mode=22 iters=336128 I_RB=13686 |R|=9326 |B|=5184 maxdeg=13 init=-
+inc=inc_const_13.txt seed=2 mode=22 iters=334592 I_RB=12716 |R|=8163 |B|=5481 maxdeg=13 init=-
+inc=inc_k2_13.txt seed=3 mode=22 iters=111104 I_RB=342732 |R|=26364 |B|=2197 maxdeg=13 init=init_k2_k2_13.txt
+inc=inc_a3_13.txt seed=3 mode=22 iters=160768 I_RB=25765 |R|=244 |B|=20599 maxdeg=13 init=init_slope0_a3_13.txt
+inc=inc_const_13.txt seed=3 mode=22 iters=228608 I_RB=6806 |R|=54 |B|=17209 maxdeg=13 init=init_slope0_const_13.txt
+inc=inc_fa1_13.txt seed=3 mode=22 iters=143360 I_RB=26543 |R|=211 |B|=21849 maxdeg=13 init=init_slope0_fa1_13.txt
+inc=inc_rand1_13.txt seed=3 mode=22 iters=173056 I_RB=25524 |R|=234 |B|=20618 maxdeg=13 init=init_slope0_rand1_13.txt
+inc=inc_twoval1_13.txt seed=4 mode=pair iters=330752 I_RB=53912 |R|=1217 |B|=8593 maxdeg=12 init=-
+inc=inc_const_13.txt seed=4 mode=pair iters=249856 I_RB=133068 |R|=16568 |B|=11184 maxdeg=13 init=-
+inc=inc_twoval1_13.txt seed=3 mode=22 iters=188928 I_RB=18995 |R|=154 |B|=20296 maxdeg=13 init=init_slope0_twoval1_13.txt
+inc=inc_b2_13.txt seed=3 mode=22 iters=169216 I_RB=21377 |R|=189 |B|=20369 maxdeg=13 init=init_slope0_b2_13.txt
+inc=inc_e_13.txt seed=3 mode=22 iters=204544 I_RB=20227 |R|=191 |B|=19827 maxdeg=13 init=init_slope0_e_13.txt
+inc=inc_k2_13.txt seed=3 mode=22 iters=76800 I_RB=342732 |R|=2197 |B|=26364 maxdeg=13 init=init_slope0_k2_13.txt
+inc=inc_a2_13.txt seed=3 mode=22 iters=51712 I_RB=342732 |R|=2197 |B|=26364 maxdeg=13 init=init_slope0_a2_13.txt
+inc=inc_a2p1_13.txt seed=3 mode=22 iters=156928 I_RB=133087 |R|=972 |B|=23972 maxdeg=13 init=init_slope0_a2p1_13.txt
+inc=inc_rand2_13.txt seed=3 mode=22 iters=147200 I_RB=20171 |R|=167 |B|=20579 maxdeg=13 init=init_slope0_rand2_13.txt
+inc=inc_a3_11.txt seed=11 mode=22 iters=1903616 I_RB=25124 |R|=470 |B|=8208 maxdeg=11 init=-
+inc=inc_fa1_11.txt seed=11 mode=22 iters=1958144 I_RB=27654 |R|=8191 |B|=510 maxdeg=11 init=-
+inc=inc_rand1_11.txt seed=11 mode=22 iters=1864448 I_RB=23258 |R|=428 |B|=8508 maxdeg=11 init=-
+inc=inc_twoval1_11.txt seed=11 mode=22 iters=1867008 I_RB=20664 |R|=382 |B|=8599 maxdeg=11 init=-
+inc=inc_rand1_11.txt seed=14 mode=pair iters=1653504 I_RB=60180 |R|=648 |B|=11811 maxdeg=11 init=-
+inc=inc_a3_11.txt seed=14 mode=pair iters=1570304 I_RB=65671 |R|=694 |B|=12068 maxdeg=11 init=-
+inc=inc_const_11.txt seed=14 mode=pair iters=1471488 I_RB=64020 |R|=5484 |B|=9157 maxdeg=11 init=-
+inc=inc_a3_11.txt seed=13 mode=22 iters=1798912 I_RB=24270 |R|=478 |B|=7858 maxdeg=11 init=init_slope0_a3_11.txt
+inc=inc_twoval1_11.txt seed=13 mode=22 iters=1767936 I_RB=22938 |R|=429 |B|=8264 maxdeg=11 init=init_slope0_twoval1_11.txt
+inc=inc_rand1_11.txt seed=13 mode=22 iters=1817088 I_RB=23279 |R|=463 |B|=7938 maxdeg=11 init=init_slope0_rand1_11.txt
+inc=inc_fa1_11.txt seed=13 mode=22 iters=1764352 I_RB=56959 |R|=905 |B|=8030 maxdeg=8 init=init_slope0_fa1_11.txt
+inc=inc_k2_11.txt seed=15 mode=22 iters=1165824 I_RB=146410 |R|=13310 |B|=1331 maxdeg=11 init=init_k2_k2_11.txt
+inc=inc_a2_11.txt seed=15 mode=22 iters=1062656 I_RB=146410 |R|=1331 |B|=13310 maxdeg=11 init=init_slope0_a2_11.txt
+inc=inc_rand1_13.txt seed=11 mode=22 iters=1334016 I_RB=42036 |R|=16771 |B|=557 maxdeg=13 init=-
+inc=inc_fa1_13.txt seed=11 mode=22 iters=1178624 I_RB=248242 |R|=7376 |B|=5885 maxdeg=8 init=-
+inc=inc_twoval1_13.txt seed=11 mode=22 iters=1143040 I_RB=36089 |R|=16242 |B|=510 maxdeg=13 init=-
+inc=inc_const_13.txt seed=14 mode=pair iters=1042944 I_RB=137124 |R|=17363 |B|=11198 maxdeg=13 init=-
+inc=inc_a3_13.txt seed=14 mode=pair iters=1007872 I_RB=132206 |R|=865 |B|=27125 maxdeg=13 init=-
+inc=inc_a3_13.txt seed=11 mode=22 iters=1073152 I_RB=43581 |R|=16484 |B|=584 maxdeg=13 init=-
+inc=inc_rand1_13.txt seed=13 mode=22 iters=1140736 I_RB=41880 |R|=557 |B|=16727 maxdeg=13 init=init_slope0_rand1_13.txt
+inc=inc_fa1_13.txt seed=13 mode=22 iters=1036800 I_RB=171667 |R|=1737 |B|=17185 maxdeg=11 init=init_slope0_fa1_13.txt
+inc=inc_twoval1_13.txt seed=13 mode=22 iters=1058816 I_RB=37805 |R|=442 |B|=18231 maxdeg=13 init=init_slope0_twoval1_13.txt
+inc=inc_k2_13.txt seed=15 mode=22 iters=710912 I_RB=342732 |R|=26364 |B|=2197 maxdeg=13 init=init_k2_k2_13.txt
+inc=inc_a3_13.txt seed=13 mode=22 iters=836096 I_RB=39965 |R|=526 |B|=16909 maxdeg=13 init=init_slope0_a3_13.txt
+inc=inc_rand1_13.txt seed=14 mode=pair iters=1114880 I_RB=122194 |R|=24722 |B|=879 maxdeg=13 init=-
+inc=inc_a2_13.txt seed=15 mode=22 iters=498688 I_RB=342732 |R|=2197 |B|=26364 maxdeg=13 init=init_slope0_a2_13.txt
+
+## round9b_verify.py (best run per alpha,q,mode, independently re-verified)
+=== round9b_verify.py: best run per (alpha, q, mode), re-verified ===
+    alpha    q  mode  I_RB      I/q^5   I/q^6   maxdeg |R|   |B|    #2+2  #RRBB  #RBRB  maxmix  ThmA-viol  ThmA-bound/q^6  init
+    a2        5  22        2500   0.800  0.1600      5    125    500       0      0      0      1          0          0.4000  seed  [direct enumeration: #2+2=0, I=2500]
+    a2        5  pair      2240   0.717  0.1434      5    513    112    1139      0   1139      2          -               -  rnd  [direct enumeration: #2+2=1139, I=2240]
+    a2        7  22       14406   0.857  0.1224      7   2058    343       0      0      0      1          0          0.4286  rnd
+    a2        7  pair      9030   0.537  0.0768      7   2186    215    5598      0   5598      2          -               -  rnd
+    a2        9  22       52488   0.889  0.0988      9    729   5832       0      0      0      1          0          0.4444  seed
+    a2        9  pair     27000   0.457  0.0508      9    375   6186   19907      0  19907      2          -               -  rnd
+    a2       11  22      146410   0.909  0.0826     11   1331  13310       0      0      0      1          0          0.4545  seed
+    a2       11  pair     62700   0.389  0.0354     11  14071    570   51151      0  51151      2          -               -  rnd
+    a2       13  22      342732   0.923  0.0710     13   2197  26364       0      0      0      1          0          0.4615  seed
+    a2       13  pair     35373   0.095  0.0073      8   4823   1396    8094      0   8094      2          -               -  rnd
+    a2p1      5  22        2300   0.736  0.1472      5    125    460       0      0      0      1          0          0.3459  seed  [direct enumeration: #2+2=0, I=2300]
+    a2p1      7  22       12964   0.771  0.1102      7   1937    329       0      0      0      1          0          0.3797  rnd
+    a2p1      9  22       44848   0.760  0.0844      9    676   5396       0      0      0      1          0          0.3836  seed
+    a2p1     11  22      119549   0.742  0.0675     11   1186  12262       0      0      0      1          0          0.3914  seed
+    a2p1     13  22      133087   0.358  0.0276     13    972  23972       0      0      0      1          0          0.3954  seed
+    a3        5  22        2050   0.656  0.1312      5    355    150       0      0      0      1          0          0.2400  rnd  [direct enumeration: #2+2=0, I=2050]
+    a3        5  pair      3750   1.200  0.2400      5    303    322    2954      0   2954      2          -               -  rnd  [direct enumeration: #2+2=2954, I=3750]
+    a3        7  22        9604   0.571  0.0816      4    686    686       0      0      0      1          0          0.2449  rnd
+    a3        7  pair     20237   1.204  0.1720      6   1225    833   37044      0  37044      2          -               -  rnd
+    a3        9  22        8751   0.148  0.0165      9    273   3495       0      0      0      1          0          0.0494  seed
+    a3        9  pair     27432   0.465  0.0516      9    381   6180   27572      0  27572      2          -               -  rnd
+    a3       11  22       25124   0.156  0.0142     11    470   8208       0      0      0      1          0          0.2479  rnd
+    a3       11  pair     65671   0.408  0.0371     11    694  12068   52272      0  52272      2          -               -  rnd
+    a3       13  22       43581   0.117  0.0090     13  16484    584       0      0      0      1          0          0.2485  rnd
+    a3       13  pair    132206   0.356  0.0274     13    865  27125  105884      0 105884      2          -               -  rnd
+    b2        5  22        1238   0.396  0.0792      5    119    266       0      0      0      1          0          0.0800  seed  [direct enumeration: #2+2=0, I=1238]
+    b2        7  22        4300   0.256  0.0365      7    180   1439       0      0      0      1          0          0.0612  rnd
+    b2        9  22       10716   0.181  0.0202      9   3778    293       0      0      0      1          0          0.0494  rnd
+    b2       11  22       20742   0.129  0.0117     11   8370    399       0      0      0      1          0          0.0413  rnd
+    b2       13  22       23900   0.064  0.0050      8   1177   4767       0      0      0      1          0          0.0355  rnd
+    const     5  22         594   0.190  0.0380      5    203    223       0      0      0      1          0          0.0800  rnd  [direct enumeration: #2+2=0, I=594]
+    const     5  pair      2180   0.698  0.1395      5    354    271    4893      0   4893      2          -               -  rnd  [direct enumeration: #2+2=4893, I=2180]
+    const     7  22        1864   0.111  0.0158      7    459   1098       0      0      0      1          0          0.0612  rnd
+    const     7  pair      8904   0.530  0.0757      7   1346   1055   35775      0  35775      2          -               -  rnd
+    const     9  22        3937   0.067  0.0074      9   2332   2046       0      0      0      1          0          0.0494  rnd
+    const     9  pair     26784   0.454  0.0504      9   3599   2962  168833      0 168833      2          -               -  rnd
+    const    11  22        7163   0.044  0.0040     11   3365   5821       0      0      0      1          0          0.0413  rnd
+    const    11  pair     65560   0.407  0.0370     11   5484   9157  592473      0 592473      2          -               -  rnd
+    const    13  22       13686   0.037  0.0028     13   9326   5184       0      0      0      1          0          0.0355  rnd
+    const    13  pair    137124   0.369  0.0284     13  17363  11198  1651383      0 1651383      2          -               -  rnd
+    e         5  22        1250   0.400  0.0800      3    125    250       0      0      0      1          0          0.0800  seed  [direct enumeration: #2+2=0, I=1250]
+    e         5  pair      2220   0.710  0.1421      5    514    111    1959      0   1959      2          -               -  rnd  [direct enumeration: #2+2=1959, I=2220]
+    e         7  22        3324   0.198  0.0283      7    181   1196       0      0      0      1          0          0.0612  seed
+    e         7  pair      9744   0.580  0.0828      7   2169    232    9606      0   9606      2          -               -  rnd
+    e         9  22        8794   0.149  0.0165      9    281   3431       0      0      0      1          0          0.0494  seed
+    e         9  pair     27648   0.468  0.0520      9   6177    384   27958      0  27958      2          -               -  rnd
+    e        11  22       17836   0.111  0.0101     11   8229    363       0      0      0      1          0          0.0413  rnd
+    e        11  pair     65230   0.405  0.0368     11  14048    593   69896      0  69896      2          -               -  rnd
+    e        13  22       20227   0.054  0.0042     13    191  19827       0      0      0      1          0          0.0355  seed
+    e        13  pair     27142   0.073  0.0056      6   1938   2554    6139      0   6139      2          -               -  rnd
+    fa1       5  22        2050   0.656  0.1312      5    150    355       0      0      0      1          0          0.3200  seed  [direct enumeration: #2+2=0, I=2050]
+    fa1       7  22        9604   0.571  0.0816      4    686    686       0      0      0      1          0          0.3061  rnd
+    fa1       9  22       37561   0.636  0.0707      8    699   4383       0      0      0      1          0          0.2840  seed
+    fa1      11  22       87344   0.542  0.0493      6   3444   3212       0      0      0      1          0          0.2727  rnd
+    fa1      13  22      248242   0.669  0.0514      8   7376   5885       0      0      0      1          0          0.2899  rnd
+    k2        5  22        2500   0.800  0.1600      5    500    125       0      0      0      1          0          0.2400  rnd  [direct enumeration: #2+2=0, I=2500]
+    k2        7  22       14406   0.857  0.1224      7    343   2058       0      0      0      1          0          0.1837  rnd
+    k2        9  22       56862   0.963  0.1070      9    810   5751       0      0      0      1          0          0.1481  seed
+    k2       11  22      146410   0.909  0.0826     11  13310   1331       0      0      0      1          0          0.1240  seed
+    k2       13  22      342732   0.923  0.0710     13   2197  26364       0      0      0      1          0          0.1065  seed
+    norm      9  22       52488   0.889  0.0988      9    729   5832       0      0      0      1          0          0.1481  seed
+    rand1     5  22        1201   0.384  0.0769      5    375     94       0      0      0      1          0          0.2624  rnd  [direct enumeration: #2+2=0, I=1201]
+    rand1     5  pair      1944   0.622  0.1244      5    111    457     860      0    860      2          -               -  rnd  [direct enumeration: #2+2=860, I=1944]
+    rand1     7  22        4150   0.247  0.0353      7    171   1448       0      0      0      1          0          0.2803  rnd
+    rand1     7  pair      8811   0.524  0.0749      7    243   1863    5386      0   5386      2          -               -  rnd
+    rand1     9  22       10479   0.177  0.0197      9    317   3441       0      0      0      1          0          0.2867  seed
+    rand1     9  pair     24075   0.408  0.0453      9   4757    430   15670      0  15670      2          -               -  rnd
+    rand1    11  22       23279   0.145  0.0131     11    463   7938       0      0      0      1          0          0.2925  seed
+    rand1    11  pair     60180   0.374  0.0340     11    648  11811   46611      0  46611      2          -               -  rnd
+    rand1    13  22       42036   0.113  0.0087     13  16771    557       0      0      0      1          0          0.2958  rnd
+    rand1    13  pair    122194   0.329  0.0253     13  24722    879  101325      0 101325      2          -               -  rnd
+    rand2     5  22        1176   0.376  0.0753      5    353     97       0      0      0      1          0          0.2624  rnd  [direct enumeration: #2+2=0, I=1176]
+    rand2     5  pair      2500   0.800  0.1600      4    250    250    2110      0   2110      2          -               -  rnd  [direct enumeration: #2+2=2110, I=2500]
+    rand2     7  22        4143   0.247  0.0352      7    175   1417       0      0      0      1          0          0.2788  rnd
+    rand2     7  pair      8509   0.506  0.0723      7    249   1750    4955      0   4955      2          -               -  rnd
+    rand2     9  22       10424   0.177  0.0196      9    284   3800       0      0      0      1          0          0.2869  rnd
+    rand2     9  pair     24713   0.419  0.0465      9    422   4996   16772      0  16772      2          -               -  rnd
+    rand2    11  22       20754   0.129  0.0117     11   8000    416       0      0      0      1          0          0.2930  rnd
+    rand2    11  pair     48265   0.300  0.0272     11    633   9842   29707      0  29707      2          -               -  rnd
+    rand2    13  22       22639   0.061  0.0047      8   4245   1247       0      0      0      1          0          0.2960  rnd
+    rand2    13  pair     32908   0.089  0.0068      8   1702   3584    6852      0   6852      2          -               -  rnd
+    twoval1   5  22        1247   0.399  0.0798      5    338     99       0      0      0      1          0          0.1984  rnd  [direct enumeration: #2+2=0, I=1247]
+    twoval1   5  pair      1986   0.636  0.1271      5    108    480    1025      0   1025      2          -               -  rnd  [direct enumeration: #2+2=1025, I=1986]
+    twoval1   7  22        4453   0.265  0.0378      7    233   1088       0      0      0      1          0          0.1651  seed
+    twoval1   7  pair      8466   0.504  0.0720      7   1800    242    6669      0   6669      2          -               -  rnd
+    twoval1   9  22       14935   0.253  0.0281      9    428   3213       0      0      0      1          0          0.1389  seed
+    twoval1   9  pair     23322   0.395  0.0439      9   4646    427   22239      0  22239      2          -               -  rnd
+    twoval1  11  22       22938   0.142  0.0129     11    429   8264       0      0      0      1          0          0.1188  seed
+    twoval1  11  pair     52678   0.327  0.0297     11    969   6870  106918      0 106918      2          -               -  rnd
+    twoval1  13  22       37805   0.102  0.0078     13    442  18231       0      0      0      1          0          0.1043  seed
+    twoval1  13  pair     53912   0.145  0.0112     12   1217   8593   39789      0  39789      2          -               -  rnd
+
+## round9b_tables.py
+| $\alpha$ | $q=5$ | $q=7$ | $q=9$ | $q=11$ | $q=13$ | 定理 A 界 $/q^5$（$q=11$） |
+|---|---|---|---|---|---|---|
+| v5 $a^2$ | 0.800S | 0.857r | 0.889S | 0.909S | 0.923S | 5.00 |
+| $k_2$（K2） | 0.800r | 0.857r | 0.963S | 0.909S | 0.923S | 1.36 |
+| $N(a)$（$q=9$） | — | — | 0.889S | — | — | — |
+| $a^2$ 改 10% | 0.736S | 0.771r | 0.760S | 0.742S | 0.358S | 4.31 |
+| 随机 $f(a)$ | 0.656S | 0.571r | 0.636S | 0.542r | 0.669r | 3.00 |
+| $a^3$ | 0.656r | 0.571r | 0.148S | 0.156r | 0.117r | 2.73 |
+| 随机两值 | 0.399r | 0.265S | 0.253S | 0.142S | 0.102S | 1.31 |
+| 随机 1 | 0.384r | 0.247r | 0.177S | 0.145S | 0.113r | 3.22 |
+| 随机 2 | 0.376r | 0.247r | 0.177r | 0.129r | 0.061r | 3.22 |
+| $b^2$ | 0.396S | 0.256r | 0.181r | 0.129r | 0.064r | 0.45 |
+| $e$ | 0.400S | 0.198S | 0.149S | 0.111r | 0.054S | 0.45 |
+| 常数 | 0.190r | 0.111r | 0.067r | 0.044r | 0.037r | 0.45 |
+
+| $\alpha$ | $q=5$ | $q=7$ | $q=9$ | $q=11$ | $q=13$ |
+|---|---|---|---|---|---|
+| v5 $a^2$ | 0.717r | 0.537r | 0.457r | 0.389r | 0.095r |
+| $a^3$ | 1.200r | 1.204r | 0.465r | 0.408r | 0.356r |
+| 随机两值 | 0.636r | 0.504r | 0.395r | 0.327r | 0.145r |
+| 随机 1 | 0.622r | 0.524r | 0.408r | 0.374r | 0.329r |
+| 随机 2 | 0.800r | 0.506r | 0.419r | 0.300r | 0.089r |
+| $e$ | 0.710r | 0.580r | 0.468r | 0.405r | 0.073r |
+| 常数 | 0.698r | 0.530r | 0.454r | 0.407r | 0.369r |
+
+fit rand1: I ~ q^3.75 over q=[5, 7, 9, 11]
+fit rand2: I ~ q^3.65 over q=[5, 7, 9, 11]

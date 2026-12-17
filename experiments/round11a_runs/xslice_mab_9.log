@@ -1,0 +1,10 @@
+  q=9 mab x0=0: alpha(G)=576 (1.000|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [0, 0, 0] [1s]
+  q=9 mab x0=1: alpha(G)=248 (0.431|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [1584, 1584, 1584] [2s]
+  q=9 mab x0=2: alpha(G)=248 (0.431|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [1584, 1584, 1584] [2s]
+  q=9 mab x0=3: alpha(G)=248 (0.431|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [1584, 1584, 1584] [2s]
+  q=9 mab x0=4: alpha(G)=248 (0.431|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [1584, 1584, 1584] [2s]
+  q=9 mab x0=5: alpha(G)=248 (0.431|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [1584, 1584, 1584] [2s]
+  q=9 mab x0=6: alpha(G)=248 (0.431|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [1584, 1584, 1584] [2s]
+  q=9 mab x0=7: alpha(G)=248 (0.431|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [1584, 1584, 1584] [2s]
+  q=9 mab x0=8: alpha(G)=248 (0.431|V|, optimal=True, indep=True); e(G) at (x0,0,0) and 2 random same-time base points: [1584, 1584, 1584] [2s]
+  q=9 mab: CL = 284.44 = 4.444(q-1)^2 = 0.494|V|

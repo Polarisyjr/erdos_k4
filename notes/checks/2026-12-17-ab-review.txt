@@ -1,0 +1,4 @@
+Heights, legality test, leading and boundary coefficients OK
+Discriminant obstruction for D != 0 and for H/r OK
+Both small-edge branches, solution, reduced Jacobian OK
+Time-dependent coefficients OK

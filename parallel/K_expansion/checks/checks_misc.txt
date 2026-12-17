@@ -1,0 +1,28 @@
+identity p=31 |Y|=9: E=300 sum_rho Lambda_rho=300 equal=True
+identity p=31 |Y|=15: E=1700 sum_rho Lambda_rho=1700 equal=True
+identity p=31 |Y|=8: E=196 sum_rho Lambda_rho=196 equal=True
+identity p=61 |Y|=30: E=13616 sum_rho Lambda_rho=13616 equal=True
+identity p=61 |Y|=23: E=4912 sum_rho Lambda_rho=4912 equal=True
+identity p=61 |Y|=15: E=1120 sum_rho Lambda_rho=1120 equal=True
+identity p=101 |Y|=47: E=48920 sum_rho Lambda_rho=48920 equal=True
+identity p=101 |Y|=37: E=19472 sum_rho Lambda_rho=19472 equal=True
+identity p=101 |Y|=45: E=41412 sum_rho Lambda_rho=41412 equal=True
+identity p=211 |Y|=58: E=57340 sum_rho Lambda_rho=57340 equal=True
+identity p=211 |Y|=85: E=252088 sum_rho Lambda_rho=252088 equal=True
+identity p=211 |Y|=51: E=35376 sum_rho Lambda_rho=35376 equal=True
+subgroup p=61 k=2 |D|=30: |V(kappa/R)\0|=15 (=|D|/2? 15.0); annealed min from inv=15
+subgroup p=61 k=3 |D|=20: |V(kappa/R)\0|=10 (=|D|/2? 10.0); annealed min from inv=10
+subgroup p=61 k=4 |D|=15: |V(kappa/R)\0|=7 (=|D|/2? 7.5); annealed min from inv=7
+subgroup p=61 k=6 |D|=10: |V(kappa/R)\0|=5 (=|D|/2? 5.0); annealed min from inv=5
+subgroup p=101 k=2 |D|=50: |V(kappa/R)\0|=25 (=|D|/2? 25.0); annealed min from inv=25
+subgroup p=101 k=4 |D|=25: |V(kappa/R)\0|=12 (=|D|/2? 12.5); annealed min from inv=12
+subgroup p=151 k=2 |D|=75: |V(kappa/R)\0|=37 (=|D|/2? 37.5); annealed min from inv=37
+subgroup p=151 k=3 |D|=50: |V(kappa/R)\0|=25 (=|D|/2? 25.0); annealed min from inv=25
+subgroup p=151 k=6 |D|=25: |V(kappa/R)\0|=12 (=|D|/2? 12.5); annealed min from inv=12
+subgroup p=211 k=2 |D|=105: |V(kappa/R)\0|=52 (=|D|/2? 52.5); annealed min from inv=52
+subgroup p=211 k=3 |D|=70: |V(kappa/R)\0|=35 (=|D|/2? 35.0); annealed min from inv=35
+subgroup p=211 k=6 |D|=35: |V(kappa/R)\0|=17 (=|D|/2? 17.5); annealed min from inv=17
+subgroup p=421 k=2 |D|=210: |V(kappa/R)\0|=105 (=|D|/2? 105.0); annealed min from inv=105
+subgroup p=421 k=3 |D|=140: |V(kappa/R)\0|=70 (=|D|/2? 70.0); annealed min from inv=70
+subgroup p=421 k=4 |D|=105: |V(kappa/R)\0|=52 (=|D|/2? 52.5); annealed min from inv=52
+subgroup p=421 k=6 |D|=70: |V(kappa/R)\0|=35 (=|D|/2? 35.0); annealed min from inv=35

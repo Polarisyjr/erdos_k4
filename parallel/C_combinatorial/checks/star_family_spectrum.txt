@@ -1,0 +1,4 @@
+q=5: column sums {np.int64(5)}, row sums {np.int64(5)}
+   squared singular values (multiplicity): {0.0: 44, 5.0: 40, 10.0: 40, 25.0: 1}  q, 2q = 5 10
+q=7: column sums {np.int64(7)}, row sums {np.int64(7)}
+   squared singular values (multiplicity): {0.0: 132, 7.0: 84, 14.0: 126, 49.0: 1}  q, 2q = 7 14

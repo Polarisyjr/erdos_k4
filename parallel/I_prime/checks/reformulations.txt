@@ -1,0 +1,11 @@
+q=7 random trial 0: translation=81 moment-lines=81 K4=81 equal=True
+q=7 random trial 1: translation=81 moment-lines=81 K4=81 equal=True
+q=7 ProblemQ trial 0: clique-pairs via translation=17 via Q'=17 equal=True
+q=7 ProblemQ trial 1: clique-pairs via translation=15 via Q'=15 equal=True
+q=11 random trial 0: translation=654 moment-lines=654 K4=654 equal=True
+q=11 random trial 1: translation=655 moment-lines=655 K4=655 equal=True
+q=11 ProblemQ trial 0: clique-pairs via translation=81 via Q'=81 equal=True
+q=11 ProblemQ trial 1: clique-pairs via translation=57 via Q'=57 equal=True
+q=7 full t=kappa x^3/R: conflicts per kappa [(1, 108), (2, 0), (3, 0), (4, 72), (5, 0), (6, 72)]
+q=11 full t=kappa x^3/R: conflicts per kappa [(1, 0), (2, 300), (3, 300), (4, 300), (5, 200), (6, 200), (7, 600), (8, 300), (9, 200), (10, 400)]
+q=13 full t=kappa x^3/R: conflicts per kappa [(1, 288), (2, 432), (3, 288), (4, 864), (5, 864), (6, 864), (7, 288), (8, 288), (9, 432), (10, 864), (11, 432), (12, 720)]

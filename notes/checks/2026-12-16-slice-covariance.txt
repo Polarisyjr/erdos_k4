@@ -1,0 +1,8 @@
+GF(3) planted=False pairs={'degenerate': 38, 'open': 27, 'plane': 50, 'rank4': 299, 'same-start-line': 284} deficit=166 radial=54 OK
+GF(3) planted=True pairs={'closed': 16, 'degenerate': 88, 'open': 53, 'plane': 106, 'rank4': 652, 'same-start-line': 824} deficit=434 radial=106 OK
+GF(4) planted=False pairs={'degenerate': 13, 'open': 11, 'plane': 7, 'rank4': 111, 'same-start-line': 211} deficit=48 radial=22 OK
+GF(4) planted=True pairs={'closed': 20, 'degenerate': 39, 'open': 45, 'plane': 17, 'rank4': 448, 'same-start-line': 991} deficit=840 radial=90 OK
+GF(5) planted=False pairs={'degenerate': 3, 'open': 2, 'rank4': 86, 'same-start-line': 201} deficit=130 radial=4 OK
+GF(5) planted=True pairs={'closed': 4, 'degenerate': 10, 'open': 8, 'plane': 24, 'rank4': 253, 'same-start-line': 981} deficit=2524 radial=16 OK
+GF(7) planted=False pairs={'open': 3, 'rank4': 24, 'same-start-line': 186} deficit=6 radial=6 OK
+GF(7) planted=True pairs={'closed': 4, 'degenerate': 3, 'open': 8, 'rank4': 90, 'same-start-line': 1943} deficit=5266 radial=16 OK

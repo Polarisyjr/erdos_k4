@@ -1,0 +1,2 @@
+  q=11 c=0 seed=2: best f=[7, 2, 1, 1, 4, 2, 4, 8, 2, 3, 6] greedy=472; exact alpha(G_O)=488 (optimal=False, indep check=True) = 4.880(q-1)^2 = 0.444|V|; e(G) at O and 5 random base points: [2940, 2940, 2940, 2940, 2940, 2940] [1220s]
+  q=11 c=1 seed=2: best f=[1, 4, 5, 3, 6, 6, 2, 10, 3, 9, 0] greedy=390; exact alpha(G_O)=425 (optimal=False, indep check=True) = 4.250(q-1)^2 = 0.386|V|; e(G) at O and 5 random base points: [3676, 3676, 3676, 3676, 3676, 3676] [1232s]

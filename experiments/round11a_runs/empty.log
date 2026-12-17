@@ -1,0 +1,12 @@
+  (round11a_empty.py, 300 s each, 32 threads)
+  q=5 E1 P=None: OPTIMAL [0s]          (feasible: empty labelling with non-affine b0 exists at q=5)
+  q=5 E2 P=(0, 1): OPTIMAL [0s]
+  q=5 E2 P=(1, 1): OPTIMAL [0s]
+  q=5 E2 P=(2, 3): OPTIMAL [0s]
+  q=7 E1 P=None: UNKNOWN [300s]
+  q=7 E2 P=(0, 1): OPTIMAL [1s]        (feasible: empty labelling with b0=0 and non-flat star at P)
+  q=7 E2 P=(1, 1): OPTIMAL [1s]
+  q=7 E2 P=(2, 3): OPTIMAL [1s]
+  q=7 E3 P=None: UNKNOWN [1201s]       (1200 s)
+  q=5 E3 P=None: OPTIMAL [0s]
+  (round11a_empty_inspect.py q=7, 4 seeds: every empty labelling found has all 36 clique permutations translations s -> s+t; verified empty)

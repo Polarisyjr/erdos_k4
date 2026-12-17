@@ -1,0 +1,10 @@
+p=31 eta=0.25 |Y|=8: annealed max K(Y)=21 (runs [21, 21]); random-Y K=[10, 12, 11, 11, 11]; sqrt(p)=5.6
+p=31 eta=0.125 |Y|=4: annealed max K(Y)=27 (runs [27, 27]); random-Y K=[24, 24, 25, 24, 24]; sqrt(p)=5.6
+p=61 eta=0.25 |Y|=15: annealed max K(Y)=35 (runs [35, 35]); random-Y K=[9, 11, 8, 10, 11]; sqrt(p)=7.8
+p=61 eta=0.125 |Y|=8: annealed max K(Y)=51 (runs [50, 51]); random-Y K=[41, 36, 36, 39, 37]; sqrt(p)=7.8
+p=101 eta=0.25 |Y|=25: annealed max K(Y)=22 (runs [21, 22]); random-Y K=[6, 4, 1, 1, 6]; sqrt(p)=10.0
+p=101 eta=0.125 |Y|=12: annealed max K(Y)=69 (runs [69, 69]); random-Y K=[47, 52, 48, 53, 52]; sqrt(p)=10.0
+p=151 eta=0.25 |Y|=38: annealed max K(Y)=32 (runs [14, 32]); random-Y K=[0, 1, 1, 4, 1]; sqrt(p)=12.3
+p=151 eta=0.125 |Y|=19: annealed max K(Y)=102 (runs [102, 101]); random-Y K=[48, 50, 48, 57, 42]; sqrt(p)=12.3
+p=211 eta=0.25 |Y|=52: annealed max K(Y)=11 (runs [11, 11]); random-Y K=[0, 0, 0, 0, 0]; sqrt(p)=14.5
+p=211 eta=0.125 |Y|=26: annealed max K(Y)=126 (runs [122, 126]); random-Y K=[51, 41, 39, 40, 41]; sqrt(p)=14.5

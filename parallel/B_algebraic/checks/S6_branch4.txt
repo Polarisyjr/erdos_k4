@@ -1,0 +1,4 @@
+== P1 (c=3): b2-ae+3a2
+coef=(3, 0, 1, -1, 0, 0, 0) seed=1: kappa_x=-6023/2208, kappa_y=-434795/42432, h0=-2533/14579, g0=-6743266478/145794155015; order0 closed form ok=True; det J0=124511011770443833385427287830475/1121794885812869009273372672; first nonzero order of r_b-r_c: None; leading legality=True
+coef=(3, 0, 1, -1, 0, 0, 0) seed=2: kappa_x=-75707/528, kappa_y=-13727/300, h0=96079/55335, g0=36369264265/6684335196; order0 closed form ok=True; det J0=156412270891977098176568433015/256356913075742400773028032; first nonzero order of r_b-r_c: None; leading legality=True
+== a2+e

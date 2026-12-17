@@ -1,0 +1,90 @@
+./round9b_local_v2 round9b_runs/localG_5.txt fixed 1 60 round9b_runs/walpha_a2_5.txt
+./round9b_local_v2 round9b_runs/localG_5.txt fixed 1 60 round9b_runs/walpha_const_5.txt
+./round9b_local_v2 round9b_runs/localG_5.txt fixed 1 60 round9b_runs/walpha_rand_5.txt
+./round9b_local_v2 round9b_runs/localG_5.txt fixed 1 60 round9b_runs/walpha_e_5.txt
+./round9b_local_v2 round9b_runs/localG_5.txt fixed 1 60 round9b_runs/walpha_k2_5.txt
+./round9b_local_v2 round9b_runs/localG_5.txt fixed 1 60 round9b_runs/walpha_b2_5.txt
+./round9b_local_v2 round9b_runs/localG_5.txt fixed 1 60 round9b_runs/walpha_a3_5.txt
+./round9b_local_v2 round9b_runs/localG_5.txt fixed 1 60 round9b_runs/walpha_fa_5.txt
+./round9b_local_v2 round9b_runs/localG_5.txt fixed 1 60 round9b_runs/walpha_hyp_5.txt
+./round9b_local_v2 round9b_runs/localG_7.txt fixed 1 72 round9b_runs/walpha_a2_7.txt
+./round9b_local_v2 round9b_runs/localG_7.txt fixed 1 72 round9b_runs/walpha_const_7.txt
+./round9b_local_v2 round9b_runs/localG_7.txt fixed 1 72 round9b_runs/walpha_rand_7.txt
+./round9b_local_v2 round9b_runs/localG_7.txt fixed 1 72 round9b_runs/walpha_e_7.txt
+./round9b_local_v2 round9b_runs/localG_7.txt fixed 1 72 round9b_runs/walpha_k2_7.txt
+./round9b_local_v2 round9b_runs/localG_7.txt fixed 1 72 round9b_runs/walpha_b2_7.txt
+./round9b_local_v2 round9b_runs/localG_7.txt fixed 1 72 round9b_runs/walpha_a3_7.txt
+./round9b_local_v2 round9b_runs/localG_7.txt fixed 1 72 round9b_runs/walpha_fa_7.txt
+./round9b_local_v2 round9b_runs/localG_7.txt fixed 1 72 round9b_runs/walpha_hyp_7.txt
+./round9b_local_v2 round9b_runs/localG_9.txt fixed 1 84 round9b_runs/walpha_a2_9.txt
+./round9b_local_v2 round9b_runs/localG_9.txt fixed 1 84 round9b_runs/walpha_const_9.txt
+./round9b_local_v2 round9b_runs/localG_9.txt fixed 1 84 round9b_runs/walpha_rand_9.txt
+./round9b_local_v2 round9b_runs/localG_9.txt fixed 1 84 round9b_runs/walpha_e_9.txt
+./round9b_local_v2 round9b_runs/localG_9.txt fixed 1 84 round9b_runs/walpha_k2_9.txt
+./round9b_local_v2 round9b_runs/localG_9.txt fixed 1 84 round9b_runs/walpha_b2_9.txt
+./round9b_local_v2 round9b_runs/localG_9.txt fixed 1 84 round9b_runs/walpha_a3_9.txt
+./round9b_local_v2 round9b_runs/localG_9.txt fixed 1 84 round9b_runs/walpha_fa_9.txt
+./round9b_local_v2 round9b_runs/localG_9.txt fixed 1 84 round9b_runs/walpha_hyp_9.txt
+./round9b_local_v2 round9b_runs/localG_11.txt fixed 1 96 round9b_runs/walpha_a2_11.txt
+./round9b_local_v2 round9b_runs/localG_11.txt fixed 1 96 round9b_runs/walpha_const_11.txt
+./round9b_local_v2 round9b_runs/localG_11.txt fixed 1 96 round9b_runs/walpha_rand_11.txt
+./round9b_local_v2 round9b_runs/localG_11.txt fixed 1 96 round9b_runs/walpha_e_11.txt
+./round9b_local_v2 round9b_runs/localG_11.txt fixed 1 96 round9b_runs/walpha_k2_11.txt
+./round9b_local_v2 round9b_runs/localG_11.txt fixed 1 96 round9b_runs/walpha_b2_11.txt
+./round9b_local_v2 round9b_runs/localG_11.txt fixed 1 96 round9b_runs/walpha_a3_11.txt
+./round9b_local_v2 round9b_runs/localG_11.txt fixed 1 96 round9b_runs/walpha_fa_11.txt
+./round9b_local_v2 round9b_runs/localG_11.txt fixed 1 96 round9b_runs/walpha_hyp_11.txt
+./round9b_local_v2 round9b_runs/localG_13.txt fixed 1 108 round9b_runs/walpha_a2_13.txt
+./round9b_local_v2 round9b_runs/localG_13.txt fixed 1 108 round9b_runs/walpha_const_13.txt
+./round9b_local_v2 round9b_runs/localG_13.txt fixed 1 108 round9b_runs/walpha_rand_13.txt
+./round9b_local_v2 round9b_runs/localG_13.txt fixed 1 108 round9b_runs/walpha_e_13.txt
+./round9b_local_v2 round9b_runs/localG_13.txt fixed 1 108 round9b_runs/walpha_k2_13.txt
+./round9b_local_v2 round9b_runs/localG_13.txt fixed 1 108 round9b_runs/walpha_b2_13.txt
+./round9b_local_v2 round9b_runs/localG_13.txt fixed 1 108 round9b_runs/walpha_a3_13.txt
+./round9b_local_v2 round9b_runs/localG_13.txt fixed 1 108 round9b_runs/walpha_fa_13.txt
+./round9b_local_v2 round9b_runs/localG_13.txt fixed 1 108 round9b_runs/walpha_hyp_13.txt
+./round9b_local_v2 round9b_runs/localG_17.txt fixed 1 132 round9b_runs/walpha_a2_17.txt
+./round9b_local_v2 round9b_runs/localG_17.txt fixed 1 132 round9b_runs/walpha_const_17.txt
+./round9b_local_v2 round9b_runs/localG_17.txt fixed 1 132 round9b_runs/walpha_rand_17.txt
+./round9b_local_v2 round9b_runs/localG_17.txt fixed 1 132 round9b_runs/walpha_e_17.txt
+./round9b_local_v2 round9b_runs/localG_17.txt fixed 1 132 round9b_runs/walpha_k2_17.txt
+./round9b_local_v2 round9b_runs/localG_17.txt fixed 1 132 round9b_runs/walpha_b2_17.txt
+./round9b_local_v2 round9b_runs/localG_17.txt fixed 1 132 round9b_runs/walpha_a3_17.txt
+./round9b_local_v2 round9b_runs/localG_17.txt fixed 1 132 round9b_runs/walpha_fa_17.txt
+./round9b_local_v2 round9b_runs/localG_17.txt fixed 1 132 round9b_runs/walpha_hyp_17.txt
+./round9b_local_v2 round9b_runs/localG_5.txt free 1 150 - round9b_runs/localdump_5_-_1.txt
+./round9b_local_v2 round9b_runs/localG_5.txt free 2 150 - round9b_runs/localdump_5_-_2.txt
+./round9b_local_v2 round9b_runs/localG_5.txt free 1 150 round9b_runs/walpha_a2_5.txt round9b_runs/localdump_5_a2_1.txt
+./round9b_local_v2 round9b_runs/localG_5.txt free 2 150 round9b_runs/walpha_a2_5.txt round9b_runs/localdump_5_a2_2.txt
+./round9b_local_v2 round9b_runs/localG_5.txt free 1 150 round9b_runs/walpha_hyp_5.txt round9b_runs/localdump_5_hyp_1.txt
+./round9b_local_v2 round9b_runs/localG_5.txt free 2 150 round9b_runs/walpha_hyp_5.txt round9b_runs/localdump_5_hyp_2.txt
+./round9b_local_v2 round9b_runs/localG_7.txt free 1 150 - round9b_runs/localdump_7_-_1.txt
+./round9b_local_v2 round9b_runs/localG_7.txt free 2 150 - round9b_runs/localdump_7_-_2.txt
+./round9b_local_v2 round9b_runs/localG_7.txt free 1 150 round9b_runs/walpha_a2_7.txt round9b_runs/localdump_7_a2_1.txt
+./round9b_local_v2 round9b_runs/localG_7.txt free 2 150 round9b_runs/walpha_a2_7.txt round9b_runs/localdump_7_a2_2.txt
+./round9b_local_v2 round9b_runs/localG_7.txt free 1 150 round9b_runs/walpha_hyp_7.txt round9b_runs/localdump_7_hyp_1.txt
+./round9b_local_v2 round9b_runs/localG_7.txt free 2 150 round9b_runs/walpha_hyp_7.txt round9b_runs/localdump_7_hyp_2.txt
+./round9b_local_v2 round9b_runs/localG_9.txt free 1 150 - round9b_runs/localdump_9_-_1.txt
+./round9b_local_v2 round9b_runs/localG_9.txt free 2 150 - round9b_runs/localdump_9_-_2.txt
+./round9b_local_v2 round9b_runs/localG_9.txt free 1 150 round9b_runs/walpha_a2_9.txt round9b_runs/localdump_9_a2_1.txt
+./round9b_local_v2 round9b_runs/localG_9.txt free 2 150 round9b_runs/walpha_a2_9.txt round9b_runs/localdump_9_a2_2.txt
+./round9b_local_v2 round9b_runs/localG_9.txt free 1 150 round9b_runs/walpha_hyp_9.txt round9b_runs/localdump_9_hyp_1.txt
+./round9b_local_v2 round9b_runs/localG_9.txt free 2 150 round9b_runs/walpha_hyp_9.txt round9b_runs/localdump_9_hyp_2.txt
+./round9b_local_v2 round9b_runs/localG_11.txt free 1 400 - round9b_runs/localdump_11_-_1.txt
+./round9b_local_v2 round9b_runs/localG_11.txt free 2 400 - round9b_runs/localdump_11_-_2.txt
+./round9b_local_v2 round9b_runs/localG_11.txt free 1 400 round9b_runs/walpha_a2_11.txt round9b_runs/localdump_11_a2_1.txt
+./round9b_local_v2 round9b_runs/localG_11.txt free 2 400 round9b_runs/walpha_a2_11.txt round9b_runs/localdump_11_a2_2.txt
+./round9b_local_v2 round9b_runs/localG_11.txt free 1 400 round9b_runs/walpha_hyp_11.txt round9b_runs/localdump_11_hyp_1.txt
+./round9b_local_v2 round9b_runs/localG_11.txt free 2 400 round9b_runs/walpha_hyp_11.txt round9b_runs/localdump_11_hyp_2.txt
+./round9b_local_v2 round9b_runs/localG_13.txt free 1 400 - round9b_runs/localdump_13_-_1.txt
+./round9b_local_v2 round9b_runs/localG_13.txt free 2 400 - round9b_runs/localdump_13_-_2.txt
+./round9b_local_v2 round9b_runs/localG_13.txt free 1 400 round9b_runs/walpha_a2_13.txt round9b_runs/localdump_13_a2_1.txt
+./round9b_local_v2 round9b_runs/localG_13.txt free 2 400 round9b_runs/walpha_a2_13.txt round9b_runs/localdump_13_a2_2.txt
+./round9b_local_v2 round9b_runs/localG_13.txt free 1 400 round9b_runs/walpha_hyp_13.txt round9b_runs/localdump_13_hyp_1.txt
+./round9b_local_v2 round9b_runs/localG_13.txt free 2 400 round9b_runs/walpha_hyp_13.txt round9b_runs/localdump_13_hyp_2.txt
+./round9b_local_v2 round9b_runs/localG_17.txt free 1 600 - round9b_runs/localdump_17_-_1.txt
+./round9b_local_v2 round9b_runs/localG_17.txt free 2 600 - round9b_runs/localdump_17_-_2.txt
+./round9b_local_v2 round9b_runs/localG_17.txt free 1 600 round9b_runs/walpha_a2_17.txt round9b_runs/localdump_17_a2_1.txt
+./round9b_local_v2 round9b_runs/localG_17.txt free 2 600 round9b_runs/walpha_a2_17.txt round9b_runs/localdump_17_a2_2.txt
+./round9b_local_v2 round9b_runs/localG_17.txt free 1 600 round9b_runs/walpha_hyp_17.txt round9b_runs/localdump_17_hyp_1.txt
+./round9b_local_v2 round9b_runs/localG_17.txt free 2 600 round9b_runs/walpha_hyp_17.txt round9b_runs/localdump_17_hyp_2.txt

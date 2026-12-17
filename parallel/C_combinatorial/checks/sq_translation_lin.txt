@@ -1,0 +1,3 @@
+q=7 form=lin: OPTIMAL, retained edges after verification = 0, A(u)={1: 4, 2: 5, 3: 4, 4: 4, 5: 5, 6: 4}, C(u)={1: 3, 2: 3, 3: 3, 4: 3, 5: 3, 6: 3} (1s)
+q=11 form=lin: OPTIMAL, retained edges after verification = 0, A(u)={1: 1, 2: 3, 3: 5, 4: 9, 5: 4, 6: 4, 7: 9, 8: 5, 9: 3, 10: 1}, C(u)={1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10, 10: 10} (7s)
+q=13 form=lin: UNKNOWN (121s)

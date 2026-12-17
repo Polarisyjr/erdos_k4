@@ -1,0 +1,26 @@
+MODE=22 ./round9b_search round9b_runs/inc_rand1_11.txt 11 900 round9b_runs/col_rand1_11_22_rnd_11.txt
+MODE=22 T0=1.65 ./round9b_search round9b_runs/inc_rand1_11.txt 13 900 round9b_runs/col_rand1_11_22_seed_13.txt round9b_runs/init_slope0_rand1_11.txt
+MODE=22 ./round9b_search round9b_runs/inc_fa1_11.txt 11 900 round9b_runs/col_fa1_11_22_rnd_11.txt
+MODE=22 T0=1.65 ./round9b_search round9b_runs/inc_fa1_11.txt 13 900 round9b_runs/col_fa1_11_22_seed_13.txt round9b_runs/init_slope0_fa1_11.txt
+MODE=22 ./round9b_search round9b_runs/inc_a3_11.txt 11 900 round9b_runs/col_a3_11_22_rnd_11.txt
+MODE=22 T0=1.65 ./round9b_search round9b_runs/inc_a3_11.txt 13 900 round9b_runs/col_a3_11_22_seed_13.txt round9b_runs/init_slope0_a3_11.txt
+MODE=22 ./round9b_search round9b_runs/inc_twoval1_11.txt 11 900 round9b_runs/col_twoval1_11_22_rnd_11.txt
+MODE=22 T0=1.65 ./round9b_search round9b_runs/inc_twoval1_11.txt 13 900 round9b_runs/col_twoval1_11_22_seed_13.txt round9b_runs/init_slope0_twoval1_11.txt
+MODE=pair ./round9b_search round9b_runs/inc_rand1_11.txt 14 900 round9b_runs/col_rand1_11_pair_rnd_14.txt
+MODE=pair ./round9b_search round9b_runs/inc_const_11.txt 14 900 round9b_runs/col_const_11_pair_rnd_14.txt
+MODE=pair ./round9b_search round9b_runs/inc_a3_11.txt 14 900 round9b_runs/col_a3_11_pair_rnd_14.txt
+MODE=22 T0=1.65 ./round9b_search round9b_runs/inc_k2_11.txt 15 900 round9b_runs/col_k2_11_22_seed_15.txt round9b_runs/init_k2_k2_11.txt
+MODE=22 T0=1.65 ./round9b_search round9b_runs/inc_a2_11.txt 15 900 round9b_runs/col_a2_11_22_seed_15.txt round9b_runs/init_slope0_a2_11.txt
+MODE=22 ./round9b_search round9b_runs/inc_rand1_13.txt 11 1200 round9b_runs/col_rand1_13_22_rnd_11.txt
+MODE=22 T0=1.95 ./round9b_search round9b_runs/inc_rand1_13.txt 13 1200 round9b_runs/col_rand1_13_22_seed_13.txt round9b_runs/init_slope0_rand1_13.txt
+MODE=22 ./round9b_search round9b_runs/inc_fa1_13.txt 11 1200 round9b_runs/col_fa1_13_22_rnd_11.txt
+MODE=22 T0=1.95 ./round9b_search round9b_runs/inc_fa1_13.txt 13 1200 round9b_runs/col_fa1_13_22_seed_13.txt round9b_runs/init_slope0_fa1_13.txt
+MODE=22 ./round9b_search round9b_runs/inc_a3_13.txt 11 1200 round9b_runs/col_a3_13_22_rnd_11.txt
+MODE=22 T0=1.95 ./round9b_search round9b_runs/inc_a3_13.txt 13 1200 round9b_runs/col_a3_13_22_seed_13.txt round9b_runs/init_slope0_a3_13.txt
+MODE=22 ./round9b_search round9b_runs/inc_twoval1_13.txt 11 1200 round9b_runs/col_twoval1_13_22_rnd_11.txt
+MODE=22 T0=1.95 ./round9b_search round9b_runs/inc_twoval1_13.txt 13 1200 round9b_runs/col_twoval1_13_22_seed_13.txt round9b_runs/init_slope0_twoval1_13.txt
+MODE=pair ./round9b_search round9b_runs/inc_rand1_13.txt 14 1200 round9b_runs/col_rand1_13_pair_rnd_14.txt
+MODE=pair ./round9b_search round9b_runs/inc_const_13.txt 14 1200 round9b_runs/col_const_13_pair_rnd_14.txt
+MODE=pair ./round9b_search round9b_runs/inc_a3_13.txt 14 1200 round9b_runs/col_a3_13_pair_rnd_14.txt
+MODE=22 T0=1.95 ./round9b_search round9b_runs/inc_k2_13.txt 15 1200 round9b_runs/col_k2_13_22_seed_15.txt round9b_runs/init_k2_k2_13.txt
+MODE=22 T0=1.95 ./round9b_search round9b_runs/inc_a2_13.txt 15 1200 round9b_runs/col_a2_13_22_seed_15.txt round9b_runs/init_slope0_a2_13.txt

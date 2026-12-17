@@ -1,0 +1,6 @@
+gamma=0.25 p=101 eta=0.25: random Y K_gamma=3; annealed max K_gamma=[24, 21] (K_0 at end [24, 21]) sqrt(p)=10.0
+gamma=0.25 p=101 eta=0.5: random Y K_gamma=0; annealed max K_gamma=[2, 3] (K_0 at end [0, 0]) sqrt(p)=10.0
+gamma=0.25 p=211 eta=0.25: random Y K_gamma=0; annealed max K_gamma=[36, 31] (K_0 at end [6, 4]) sqrt(p)=14.5
+gamma=0.25 p=211 eta=0.5: random Y K_gamma=0; annealed max K_gamma=[1, 0] (K_0 at end [0, 0]) sqrt(p)=14.5
+gamma=0.25 p=401 eta=0.25: random Y K_gamma=0; annealed max K_gamma=[11, 15] (K_0 at end [0, 0]) sqrt(p)=20.0
+gamma=0.25 p=401 eta=0.5: random Y K_gamma=0; annealed max K_gamma=[0, 0] (K_0 at end [0, 0]) sqrt(p)=20.0

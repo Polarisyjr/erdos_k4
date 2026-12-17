@@ -1,0 +1,5 @@
+G factored = -u*v*(c*r**2*v - c*r*t*u - c*r*t*v + c*t**2*u + r*s*u**3*v - r*s*u**2*v**2 - r*t*u**2*v + 2*r*t*u*v**2 - r*t*v**3 - s*t*u**2*v**2 + s*t*u*v**3)
+G1 = -u*(c*r**2*v - c*r*t*u - c*r*t*v + c*t**2*u + r*s*u**3*v - r*s*u**2*v**2 - r*t*u**2*v + 2*r*t*u*v**2 - r*t*v**3 - s*t*u**2*v**2 + s*t*u*v**3)
+deg in t: 2  leading coeff: -c*u**2
+disc_t = u**2*(u - v)**2*(c**2*r**2 + 2*c*r**2*u*v + 2*c*r**2*v**2 - 4*c*r*s*u**2*v - 2*c*r*s*u*v**2 + r**2*u**2*v**2 - 2*r**2*u*v**3 + r**2*v**4 + 2*r*s*u**2*v**3 - 2*r*s*u*v**4 + s**2*u**2*v**4)
+constant term: 0  v-coeff: -r*u*(c*r + s*u**3)  t-coeff: c*r*u**2

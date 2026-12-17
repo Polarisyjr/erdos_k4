@@ -1,0 +1,6 @@
+  q=7 Q          base pts=343: CL=108.00 = 3.000(q-1)^2 = 0.429|V|; min/max alpha(G) = 108/108 (0.429/0.429|V|); #alpha(G)>=|V|/2: 0; mean e/|V| = 1.429 (clique 0.000, match 1.429); exact=True indep-check=True [4s]
+  q=7 alpha0     base pts=343: CL=119.44 = 3.318(q-1)^2 = 0.474|V|; min/max alpha(G) = 48/252 (0.190/1.000|V|); #alpha(G)>=|V|/2: 73; mean e/|V| = 1.808 (clique 0.350, match 1.458); exact=True indep-check=True [1s]
+  q=7 const      base pts=343: CL=36.00 = 1.000(q-1)^2 = 0.143|V|; min/max alpha(G) = 36/36 (0.143/0.143|V|); #alpha(G)>=|V|/2: 0; mean e/|V| = 13.000 (clique 3.000, match 10.000); exact=True indep-check=True [2s]
+  q=7 rand#1     base pts=343: CL=116.83 = 3.245(q-1)^2 = 0.464|V|; min/max alpha(G) = 109/124 (0.433/0.492|V|); #alpha(G)>=|V|/2: 0; mean e/|V| = 1.861 (clique 0.433, match 1.428); exact=True indep-check=True [1s]
+  q=7 rand#2     base pts=343: CL=116.97 = 3.249(q-1)^2 = 0.464|V|; min/max alpha(G) = 110/125 (0.437/0.496|V|); #alpha(G)>=|V|/2: 0; mean e/|V| = 1.859 (clique 0.428, match 1.430); exact=True indep-check=True [2s]
+  q=7 rand#3     base pts=343: CL=117.03 = 3.251(q-1)^2 = 0.464|V|; min/max alpha(G) = 109/126 (0.433/0.500|V|); #alpha(G)>=|V|/2: 1; mean e/|V| = 1.864 (clique 0.431, match 1.433); exact=True indep-check=True [1s]

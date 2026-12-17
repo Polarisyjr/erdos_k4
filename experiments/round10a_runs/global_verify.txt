@@ -1,0 +1,25 @@
+=== round10a_global.py verify (2+2 searches on F_alpha0, F_alphaQ) ===
+   col_Q_11_22_rnd_1.txt: q=11 I_RB=148921 = 0.925 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 219615
+   col_Q_11_22_rnd_2.txt: q=11 I_RB=148981 = 0.925 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 219615
+   col_Q_11_22_rnd_3.txt: q=11 I_RB=148859 = 0.924 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 219615
+   col_Q_5_22_rnd_1.txt: q=5 I_RB=2788 = 0.892 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 3750
+   col_Q_5_22_rnd_2.txt: q=5 I_RB=2776 = 0.888 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 3750
+   col_Q_5_22_rnd_3.txt: q=5 I_RB=2791 = 0.893 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 3750
+   col_Q_7_22_rnd_1.txt: q=7 I_RB=15192 = 0.904 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 21609
+   col_Q_7_22_rnd_2.txt: q=7 I_RB=15283 = 0.909 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 21609
+   col_Q_7_22_rnd_3.txt: q=7 I_RB=15263 = 0.908 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 21609
+   col_Q_9_22_rnd_1.txt: q=9 I_RB=54110 = 0.916 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 78732
+   col_Q_9_22_rnd_2.txt: q=9 I_RB=54230 = 0.918 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 78732
+   col_Q_9_22_rnd_3.txt: q=9 I_RB=54072 = 0.916 q^5, 2+2 quadrilaterals=0; Prop. 4.2 bound (3/2)q^4(q-1) = 78732
+   col_alpha0_11_22_rnd_1.txt: q=11 I_RB=26422 = 0.164 q^5, 2+2 quadrilaterals=0
+   col_alpha0_11_22_rnd_2.txt: q=11 I_RB=26691 = 0.166 q^5, 2+2 quadrilaterals=0
+   col_alpha0_11_22_rnd_3.txt: q=11 I_RB=24813 = 0.154 q^5, 2+2 quadrilaterals=0
+   col_alpha0_5_22_rnd_1.txt: q=5 I_RB=1313 = 0.420 q^5, 2+2 quadrilaterals=0
+   col_alpha0_5_22_rnd_2.txt: q=5 I_RB=1317 = 0.421 q^5, 2+2 quadrilaterals=0
+   col_alpha0_5_22_rnd_3.txt: q=5 I_RB=1320 = 0.422 q^5, 2+2 quadrilaterals=0
+   col_alpha0_7_22_rnd_1.txt: q=7 I_RB=4970 = 0.296 q^5, 2+2 quadrilaterals=0
+   col_alpha0_7_22_rnd_2.txt: q=7 I_RB=5029 = 0.299 q^5, 2+2 quadrilaterals=0
+   col_alpha0_7_22_rnd_3.txt: q=7 I_RB=4919 = 0.293 q^5, 2+2 quadrilaterals=0
+   col_alpha0_9_22_rnd_1.txt: q=9 I_RB=12932 = 0.219 q^5, 2+2 quadrilaterals=0
+   col_alpha0_9_22_rnd_2.txt: q=9 I_RB=11974 = 0.203 q^5, 2+2 quadrilaterals=0
+   col_alpha0_9_22_rnd_3.txt: q=9 I_RB=12493 = 0.212 q^5, 2+2 quadrilaterals=0

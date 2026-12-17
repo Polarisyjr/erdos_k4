@@ -1,0 +1,2 @@
+p=23 keep=0.9 seed=0: start=247 final=276 (codex=276) dens=0.522 frac t=0: 1.00 sumA/|W|=1.00
+p=23 keep=0.9 seed=1: start=245 final=276 (codex=276) dens=0.522 frac t=0: 1.00 sumA/|W|=1.00

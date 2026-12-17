@@ -1,0 +1,105 @@
+Q leading coeff (v^4) factor: D**2*r**2 - 2*D**2*r*s*u + D**2*s**2*u**2 - 2*D*F*r**2*u**2 - 2*D*F*r*s*u**3 - 2*D*H*r*u + 2*D*H*s*u**2 + F**2*r**2*u**4 - 2*F*H*r*u**3 + H**2*u**2
+q0 = A**2*r**2
+number of coefficient equations: 123
+solutions (A != 0 assumed):
+   {D: 0, E: 0, F: 0, H: 0}
+check T1 (D=E=F=H=0): True
+   eq: 8*D**3
+   eq: 8*H**3
+   eq: -8*F**3
+   eq: 8*B*D**2
+   eq: -16*H**4
+   eq: -16*F**4
+   eq: 48*D*E*H
+   eq: 8*B*H**2
+   eq: 16*B*D*H
+   eq: -16*D**4
+   eq: -8*A*D*H
+   eq: -4*A*H**2
+Groebner basis (lex H>F>E>D>C>B>A):
+    H**3
+    F*H**2
+    E*H**2
+    D*H**2
+    C*H**2
+    B*H**2
+    A*H**2
+    F**2*H
+    E*F*H
+    D*F*H
+    H*(C*F + E**2)
+    H*(2*B*F + 3*C*E)
+    H*(4*A*F + 4*B*E + C**2)
+    E**3*H
+    C*E**2*H
+    B*E**2*H
+    D*E*H
+    C**2*E*H
+    B*C*E*H
+    B**2*E*H
+    H*(3*A*E + B*C)
+    D**2*H
+    C*D*H
+    B*D*H
+    A*D*H
+    C**3*H
+    B*C**2*H
+    B**2*C*H
+    A*C*H
+    F**3
+    E*F**2
+    D*F**2
+    F*(C*F + 2*E**2)
+    B*F**2 + 3*C*E*F + E**3
+    3*A*F**2 + 4*B*E*F + C**2*F + 3*C*E**2
+    E**3*F
+    C*E**2*F
+    B*E**2*F
+    D*E*F
+    C**2*E*F
+    C*E*(B*F - 2*C*E)
+    E*(10*B**2*F - C**3)
+    5*A*E*F + B*C*F + 2*B*E**2 + C**2*E
+    D**2*F
+    D*(C*F + E**2)
+    D*(2*B*F + 3*C*E)
+    D*(4*A*F + 4*B*E + C**2)
+    C**2*(C*F + 5*E**2)
+    C**2*(10*B*F + C*E)
+    B*C*(4*B*F + 3*C*E)
+    8*A*C*F + 8*A*E**2 + 4*B*C*E - 4*B*D*E - C**2*D
+    3*A*B*F + 3*A*C*E - B*C*D
+    A**2*F
+    E**4
+    D*E**3
+    C*E**3
+    E**2*(B*E + 4*C**2)
+    E*(5*A*E**2 - C**3)
+    C*D*E**2
+    B*D*E**2
+    C**3*E**2
+    C*E*(5*B*E + C**2)
+    C*E*(4*A*E + B*C)
+    B*E*(4*B*E + 3*C**2)
+    A*B*E**2
+    A**2*E**2
+    D**2*E
+    C**2*D*E
+    B*C*D*E
+    B**2*D*E
+    D*(3*A*E + B*C)
+    C**4*E
+    B*C**3*E
+    B**2*C**2*E
+    C*E*(2*A*C - B**2)
+    B**3*C*E
+    A*B*C*E
+    A**2*C*E
+    D**3
+    C*D**2
+    B*D**2
+    A*D**2
+    C**3*D
+    B*C**2*D
+    B**2*C*D
+    A*C*D

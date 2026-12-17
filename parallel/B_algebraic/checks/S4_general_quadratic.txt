@@ -1,0 +1,8 @@
+cleared retention G(v,t) = -u*v*(A*r**2*v - A*r*t*u - A*r*t*v + A*t**2*u - B*r**2*u*v + 2*B*r*t*u*v - B*t**2*u*v + C*r**2*u**2*v - C*r*t*u**2*v - C*r*t*u*v**2 + C*t**2*u*v**2 + D*r**2*u**2*v - D*r*s*u**3*v + D*r*s*u**2*v**2 - 3*D*r*t*u*v**2 + D*r*t*v**3 + D*s*t*u**2*v**2 - D*s*t*u*v**3 + D*t**2*u*v**2 - E*r**2*u**3*v + 2*E*r*t*u**2*v**2 - E*t**2*u*v**3 + F*r**2*u**4*v - F*r*t*u**3*v**2 - F*r*t*u**2*v**3 + F*t**2*u*v**4 - H*r*u**3*v + H*r*u**2*v**2 + H*t*u**2*v**2 - H*t*u*v**3)
+removed v^1; constant term at (0,0) = 0
+linear coeff v: -r*u*(A*r - B*r*u + C*r*u**2 + D*r*u**2 - D*s*u**3 - E*r*u**3 + F*r*u**4 - H*u**3)
+linear coeff t: A*r*u**2
+boundary slope kappa(x) = t/v at (0,0): (A*r - B*r*u + C*r*u**2 + D*r*u**2 - D*s*u**3 - E*r*u**3 + F*r*u**4 - H*u**3)/(A*u)
+deg_t = 2 ; leading coeff in t = -u**2*(A - B*v + C*v**2 + D*v**2 - E*v**3 + F*v**4)
+retention at t=r: -(u - v)*(D*r - D*s*u - E*r*u + F*r*u**2 + F*r*u*v - H*u)/u
+g = -u*(A*r**2*v - A*r*t*u - A*r*t*v + A*t**2*u - B*r**2*u*v + 2*B*r*t*u*v - B*t**2*u*v + C*r**2*u**2*v - C*r*t*u**2*v - C*r*t*u*v**2 + C*t**2*u*v**2 + D*r**2*u**2*v - D*r*s*u**3*v + D*r*s*u**2*v**2 - 3*D*r*t*u*v**2 + D*r*t*v**3 + D*s*t*u**2*v**2 - D*s*t*u*v**3 + D*t**2*u*v**2 - E*r**2*u**3*v + 2*E*r*t*u**2*v**2 - E*t**2*u*v**3 + F*r**2*u**4*v - F*r*t*u**3*v**2 - F*r*t*u**2*v**3 + F*t**2*u*v**4 - H*r*u**3*v + H*r*u**2*v**2 + H*t*u**2*v**2 - H*t*u*v**3)

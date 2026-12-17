@@ -1,0 +1,15 @@
+p=31 #E=42 |A|=21: no N with A∪{N} an arc
+p=31 #E=34 |A|=17: no N with A∪{N} an arc
+p=31 #E=42 |A|=21: no N with A∪{N} an arc
+p=43 #E=40 |A|=20: no N with A∪{N} an arc
+p=43 #E=46 |A|=23 quads=8855 N-candidates(off all secants)=1 min bad=635 (fraction 0.0717, 3/p=0.0698) median=635
+p=43 #E=40 |A|=20 quads=4845 N-candidates(off all secants)=1 min bad=429 (fraction 0.0885, 3/p=0.0698) median=429
+p=61 #E=54 |A|=27 quads=17550 N-candidates(off all secants)=3 min bad=1086 (fraction 0.0619, 3/p=0.0492) median=1086
+p=61 #E=68 |A|=34: no N with A∪{N} an arc
+p=61 #E=60 |A|=30: no N with A∪{N} an arc
+p=79 #E=80 |A|=40: no N with A∪{N} an arc
+p=79 #E=66 |A|=33 quads=40920 N-candidates(off all secants)=4 min bad=1712 (fraction 0.0418, 3/p=0.0380) median=1712
+p=79 #E=64 |A|=32: no N with A∪{N} an arc
+p=103 #E=90 |A|=45: no N with A∪{N} an arc
+p=103 #E=116 |A|=58: no N with A∪{N} an arc
+p=103 #E=112 |A|=56: no N with A∪{N} an arc

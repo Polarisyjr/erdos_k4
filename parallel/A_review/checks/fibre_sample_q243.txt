@@ -1,0 +1,2 @@
+irreducible: (1, 0, 0, 0, 2)
+q=3^5=243 pairs=40: N/q mean=0.9378 std=0.1060 min=0.733 max=1.193 E[N^2]/q^2=0.8906 maxabs (N-q)/sqrt q=4.170 collisions C/(N+N^2/q) mean=1.003

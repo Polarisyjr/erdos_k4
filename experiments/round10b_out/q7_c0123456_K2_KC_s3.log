@@ -1,0 +1,2 @@
+init KC: obj=43218 pen=0
+q=7 classes=0,1,2,3,4,5,6 K0=2.00 init=KC seed=3 it=4661600 best_cross=44287  best/q^5=2.6350 best/q^6=0.3764 final(obj=44287 pen=0)

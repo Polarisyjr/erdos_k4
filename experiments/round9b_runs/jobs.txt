@@ -1,0 +1,203 @@
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_5.txt 1 90 round9b_runs/col_a2_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_5.txt 2 90 round9b_runs/col_a2_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_5.txt 3 90 round9b_runs/col_a2_5_22_seed_3.txt round9b_runs/init_slope0_a2_5.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_5.txt 4 90 round9b_runs/col_a2_5_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_5.txt 1 90 round9b_runs/col_a3_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_5.txt 2 90 round9b_runs/col_a3_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_5.txt 3 90 round9b_runs/col_a3_5_22_seed_3.txt round9b_runs/init_slope0_a3_5.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_5.txt 4 90 round9b_runs/col_a3_5_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_5.txt 1 90 round9b_runs/col_fa1_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_5.txt 2 90 round9b_runs/col_fa1_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_5.txt 3 90 round9b_runs/col_fa1_5_22_seed_3.txt round9b_runs/init_slope0_fa1_5.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_5.txt 1 90 round9b_runs/col_rand1_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_5.txt 2 90 round9b_runs/col_rand1_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_5.txt 3 90 round9b_runs/col_rand1_5_22_seed_3.txt round9b_runs/init_slope0_rand1_5.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_5.txt 4 90 round9b_runs/col_rand1_5_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_5.txt 1 90 round9b_runs/col_k2_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_5.txt 2 90 round9b_runs/col_k2_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_5.txt 3 90 round9b_runs/col_k2_5_22_seed_3.txt round9b_runs/init_slope0_k2_5.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_5.txt 3 90 round9b_runs/col_k2_5_22_seed_3.txt round9b_runs/init_k2_k2_5.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_5.txt 1 90 round9b_runs/col_a2p1_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_5.txt 2 90 round9b_runs/col_a2p1_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_5.txt 3 90 round9b_runs/col_a2p1_5_22_seed_3.txt round9b_runs/init_slope0_a2p1_5.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_5.txt 1 90 round9b_runs/col_b2_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_5.txt 2 90 round9b_runs/col_b2_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_5.txt 3 90 round9b_runs/col_b2_5_22_seed_3.txt round9b_runs/init_slope0_b2_5.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_5.txt 1 90 round9b_runs/col_e_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_5.txt 2 90 round9b_runs/col_e_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_5.txt 3 90 round9b_runs/col_e_5_22_seed_3.txt round9b_runs/init_slope0_e_5.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_5.txt 4 90 round9b_runs/col_e_5_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_5.txt 1 90 round9b_runs/col_const_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_5.txt 2 90 round9b_runs/col_const_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_5.txt 3 90 round9b_runs/col_const_5_22_seed_3.txt round9b_runs/init_slope0_const_5.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_5.txt 4 90 round9b_runs/col_const_5_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_5.txt 1 90 round9b_runs/col_twoval1_5_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_5.txt 2 90 round9b_runs/col_twoval1_5_22_rnd_2.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_5.txt 3 90 round9b_runs/col_twoval1_5_22_seed_3.txt round9b_runs/init_slope0_twoval1_5.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_5.txt 4 90 round9b_runs/col_twoval1_5_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_5.txt 1 90 round9b_runs/col_rand2_5_22_rnd_1.txt
+MODE=22 T0=0.75 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_5.txt 3 90 round9b_runs/col_rand2_5_22_seed_3.txt round9b_runs/init_slope0_rand2_5.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_5.txt 4 90 round9b_runs/col_rand2_5_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_7.txt 1 150 round9b_runs/col_a2_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_7.txt 2 150 round9b_runs/col_a2_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_7.txt 3 150 round9b_runs/col_a2_7_22_seed_3.txt round9b_runs/init_slope0_a2_7.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_7.txt 4 150 round9b_runs/col_a2_7_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_7.txt 1 150 round9b_runs/col_a3_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_7.txt 2 150 round9b_runs/col_a3_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_7.txt 3 150 round9b_runs/col_a3_7_22_seed_3.txt round9b_runs/init_slope0_a3_7.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_7.txt 4 150 round9b_runs/col_a3_7_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_7.txt 1 150 round9b_runs/col_fa1_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_7.txt 2 150 round9b_runs/col_fa1_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_7.txt 3 150 round9b_runs/col_fa1_7_22_seed_3.txt round9b_runs/init_slope0_fa1_7.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_7.txt 1 150 round9b_runs/col_rand1_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_7.txt 2 150 round9b_runs/col_rand1_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_7.txt 3 150 round9b_runs/col_rand1_7_22_seed_3.txt round9b_runs/init_slope0_rand1_7.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_7.txt 4 150 round9b_runs/col_rand1_7_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_7.txt 1 150 round9b_runs/col_k2_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_7.txt 2 150 round9b_runs/col_k2_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_7.txt 3 150 round9b_runs/col_k2_7_22_seed_3.txt round9b_runs/init_slope0_k2_7.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_7.txt 3 150 round9b_runs/col_k2_7_22_seed_3.txt round9b_runs/init_k2_k2_7.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_7.txt 1 150 round9b_runs/col_a2p1_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_7.txt 2 150 round9b_runs/col_a2p1_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_7.txt 3 150 round9b_runs/col_a2p1_7_22_seed_3.txt round9b_runs/init_slope0_a2p1_7.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_7.txt 1 150 round9b_runs/col_b2_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_7.txt 2 150 round9b_runs/col_b2_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_7.txt 3 150 round9b_runs/col_b2_7_22_seed_3.txt round9b_runs/init_slope0_b2_7.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_7.txt 1 150 round9b_runs/col_e_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_7.txt 2 150 round9b_runs/col_e_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_7.txt 3 150 round9b_runs/col_e_7_22_seed_3.txt round9b_runs/init_slope0_e_7.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_7.txt 4 150 round9b_runs/col_e_7_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_7.txt 1 150 round9b_runs/col_const_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_7.txt 2 150 round9b_runs/col_const_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_7.txt 3 150 round9b_runs/col_const_7_22_seed_3.txt round9b_runs/init_slope0_const_7.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_7.txt 4 150 round9b_runs/col_const_7_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_7.txt 1 150 round9b_runs/col_twoval1_7_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_7.txt 2 150 round9b_runs/col_twoval1_7_22_rnd_2.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_7.txt 3 150 round9b_runs/col_twoval1_7_22_seed_3.txt round9b_runs/init_slope0_twoval1_7.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_7.txt 4 150 round9b_runs/col_twoval1_7_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_7.txt 1 150 round9b_runs/col_rand2_7_22_rnd_1.txt
+MODE=22 T0=1.05 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_7.txt 3 150 round9b_runs/col_rand2_7_22_seed_3.txt round9b_runs/init_slope0_rand2_7.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_7.txt 4 150 round9b_runs/col_rand2_7_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_9.txt 1 200 round9b_runs/col_a2_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_9.txt 2 200 round9b_runs/col_a2_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_9.txt 3 200 round9b_runs/col_a2_9_22_seed_3.txt round9b_runs/init_slope0_a2_9.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_9.txt 4 200 round9b_runs/col_a2_9_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_9.txt 1 200 round9b_runs/col_a3_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_9.txt 2 200 round9b_runs/col_a3_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_9.txt 3 200 round9b_runs/col_a3_9_22_seed_3.txt round9b_runs/init_slope0_a3_9.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_9.txt 4 200 round9b_runs/col_a3_9_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_9.txt 1 200 round9b_runs/col_fa1_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_9.txt 2 200 round9b_runs/col_fa1_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_9.txt 3 200 round9b_runs/col_fa1_9_22_seed_3.txt round9b_runs/init_slope0_fa1_9.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_9.txt 1 200 round9b_runs/col_rand1_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_9.txt 2 200 round9b_runs/col_rand1_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_9.txt 3 200 round9b_runs/col_rand1_9_22_seed_3.txt round9b_runs/init_slope0_rand1_9.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_9.txt 4 200 round9b_runs/col_rand1_9_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_9.txt 1 200 round9b_runs/col_k2_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_9.txt 2 200 round9b_runs/col_k2_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_9.txt 3 200 round9b_runs/col_k2_9_22_seed_3.txt round9b_runs/init_slope0_k2_9.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_9.txt 3 200 round9b_runs/col_k2_9_22_seed_3.txt round9b_runs/init_k2_k2_9.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_9.txt 1 200 round9b_runs/col_a2p1_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_9.txt 2 200 round9b_runs/col_a2p1_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_9.txt 3 200 round9b_runs/col_a2p1_9_22_seed_3.txt round9b_runs/init_slope0_a2p1_9.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_9.txt 1 200 round9b_runs/col_b2_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_9.txt 2 200 round9b_runs/col_b2_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_9.txt 3 200 round9b_runs/col_b2_9_22_seed_3.txt round9b_runs/init_slope0_b2_9.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_9.txt 1 200 round9b_runs/col_e_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_9.txt 2 200 round9b_runs/col_e_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_9.txt 3 200 round9b_runs/col_e_9_22_seed_3.txt round9b_runs/init_slope0_e_9.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_9.txt 4 200 round9b_runs/col_e_9_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_9.txt 1 200 round9b_runs/col_const_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_9.txt 2 200 round9b_runs/col_const_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_9.txt 3 200 round9b_runs/col_const_9_22_seed_3.txt round9b_runs/init_slope0_const_9.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_9.txt 4 200 round9b_runs/col_const_9_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_9.txt 1 200 round9b_runs/col_twoval1_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_9.txt 2 200 round9b_runs/col_twoval1_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_9.txt 3 200 round9b_runs/col_twoval1_9_22_seed_3.txt round9b_runs/init_slope0_twoval1_9.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_9.txt 4 200 round9b_runs/col_twoval1_9_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_norm_9.txt 1 200 round9b_runs/col_norm_9_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_norm_9.txt 2 200 round9b_runs/col_norm_9_22_rnd_2.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_norm_9.txt 3 200 round9b_runs/col_norm_9_22_seed_3.txt round9b_runs/init_slope0_norm_9.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_9.txt 1 200 round9b_runs/col_rand2_9_22_rnd_1.txt
+MODE=22 T0=1.3499999999999999 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_9.txt 3 200 round9b_runs/col_rand2_9_22_seed_3.txt round9b_runs/init_slope0_rand2_9.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_9.txt 4 200 round9b_runs/col_rand2_9_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_11.txt 1 260 round9b_runs/col_a2_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_11.txt 2 260 round9b_runs/col_a2_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_11.txt 3 260 round9b_runs/col_a2_11_22_seed_3.txt round9b_runs/init_slope0_a2_11.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_11.txt 4 260 round9b_runs/col_a2_11_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_11.txt 1 260 round9b_runs/col_a3_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_11.txt 2 260 round9b_runs/col_a3_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_11.txt 3 260 round9b_runs/col_a3_11_22_seed_3.txt round9b_runs/init_slope0_a3_11.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_11.txt 4 260 round9b_runs/col_a3_11_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_11.txt 1 260 round9b_runs/col_fa1_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_11.txt 2 260 round9b_runs/col_fa1_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_11.txt 3 260 round9b_runs/col_fa1_11_22_seed_3.txt round9b_runs/init_slope0_fa1_11.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_11.txt 1 260 round9b_runs/col_rand1_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_11.txt 2 260 round9b_runs/col_rand1_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_11.txt 3 260 round9b_runs/col_rand1_11_22_seed_3.txt round9b_runs/init_slope0_rand1_11.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_11.txt 4 260 round9b_runs/col_rand1_11_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_11.txt 1 260 round9b_runs/col_k2_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_11.txt 2 260 round9b_runs/col_k2_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_11.txt 3 260 round9b_runs/col_k2_11_22_seed_3.txt round9b_runs/init_slope0_k2_11.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_11.txt 3 260 round9b_runs/col_k2_11_22_seed_3.txt round9b_runs/init_k2_k2_11.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_11.txt 1 260 round9b_runs/col_a2p1_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_11.txt 2 260 round9b_runs/col_a2p1_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_11.txt 3 260 round9b_runs/col_a2p1_11_22_seed_3.txt round9b_runs/init_slope0_a2p1_11.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_11.txt 1 260 round9b_runs/col_b2_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_11.txt 2 260 round9b_runs/col_b2_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_11.txt 3 260 round9b_runs/col_b2_11_22_seed_3.txt round9b_runs/init_slope0_b2_11.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_11.txt 1 260 round9b_runs/col_e_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_11.txt 2 260 round9b_runs/col_e_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_11.txt 3 260 round9b_runs/col_e_11_22_seed_3.txt round9b_runs/init_slope0_e_11.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_11.txt 4 260 round9b_runs/col_e_11_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_11.txt 1 260 round9b_runs/col_const_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_11.txt 2 260 round9b_runs/col_const_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_11.txt 3 260 round9b_runs/col_const_11_22_seed_3.txt round9b_runs/init_slope0_const_11.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_11.txt 4 260 round9b_runs/col_const_11_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_11.txt 1 260 round9b_runs/col_twoval1_11_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_11.txt 2 260 round9b_runs/col_twoval1_11_22_rnd_2.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_11.txt 3 260 round9b_runs/col_twoval1_11_22_seed_3.txt round9b_runs/init_slope0_twoval1_11.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_11.txt 4 260 round9b_runs/col_twoval1_11_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_11.txt 1 260 round9b_runs/col_rand2_11_22_rnd_1.txt
+MODE=22 T0=1.65 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_11.txt 3 260 round9b_runs/col_rand2_11_22_seed_3.txt round9b_runs/init_slope0_rand2_11.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_11.txt 4 260 round9b_runs/col_rand2_11_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_13.txt 1 300 round9b_runs/col_a2_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_13.txt 2 300 round9b_runs/col_a2_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_13.txt 3 300 round9b_runs/col_a2_13_22_seed_3.txt round9b_runs/init_slope0_a2_13.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2_13.txt 4 300 round9b_runs/col_a2_13_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_13.txt 1 300 round9b_runs/col_a3_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_13.txt 2 300 round9b_runs/col_a3_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_13.txt 3 300 round9b_runs/col_a3_13_22_seed_3.txt round9b_runs/init_slope0_a3_13.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a3_13.txt 4 300 round9b_runs/col_a3_13_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_13.txt 1 300 round9b_runs/col_fa1_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_13.txt 2 300 round9b_runs/col_fa1_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_fa1_13.txt 3 300 round9b_runs/col_fa1_13_22_seed_3.txt round9b_runs/init_slope0_fa1_13.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_13.txt 1 300 round9b_runs/col_rand1_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_13.txt 2 300 round9b_runs/col_rand1_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_13.txt 3 300 round9b_runs/col_rand1_13_22_seed_3.txt round9b_runs/init_slope0_rand1_13.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand1_13.txt 4 300 round9b_runs/col_rand1_13_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_13.txt 1 300 round9b_runs/col_k2_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_13.txt 2 300 round9b_runs/col_k2_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_13.txt 3 300 round9b_runs/col_k2_13_22_seed_3.txt round9b_runs/init_slope0_k2_13.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_k2_13.txt 3 300 round9b_runs/col_k2_13_22_seed_3.txt round9b_runs/init_k2_k2_13.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_13.txt 1 300 round9b_runs/col_a2p1_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_13.txt 2 300 round9b_runs/col_a2p1_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_a2p1_13.txt 3 300 round9b_runs/col_a2p1_13_22_seed_3.txt round9b_runs/init_slope0_a2p1_13.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_13.txt 1 300 round9b_runs/col_b2_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_13.txt 2 300 round9b_runs/col_b2_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_b2_13.txt 3 300 round9b_runs/col_b2_13_22_seed_3.txt round9b_runs/init_slope0_b2_13.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_13.txt 1 300 round9b_runs/col_e_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_13.txt 2 300 round9b_runs/col_e_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_13.txt 3 300 round9b_runs/col_e_13_22_seed_3.txt round9b_runs/init_slope0_e_13.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_e_13.txt 4 300 round9b_runs/col_e_13_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_13.txt 1 300 round9b_runs/col_const_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_13.txt 2 300 round9b_runs/col_const_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_13.txt 3 300 round9b_runs/col_const_13_22_seed_3.txt round9b_runs/init_slope0_const_13.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_const_13.txt 4 300 round9b_runs/col_const_13_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_13.txt 1 300 round9b_runs/col_twoval1_13_22_rnd_1.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_13.txt 2 300 round9b_runs/col_twoval1_13_22_rnd_2.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_13.txt 3 300 round9b_runs/col_twoval1_13_22_seed_3.txt round9b_runs/init_slope0_twoval1_13.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_twoval1_13.txt 4 300 round9b_runs/col_twoval1_13_pair_rnd_4.txt
+MODE=22 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_13.txt 1 300 round9b_runs/col_rand2_13_22_rnd_1.txt
+MODE=22 T0=1.95 /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_13.txt 3 300 round9b_runs/col_rand2_13_22_seed_3.txt round9b_runs/init_slope0_rand2_13.txt
+MODE=pair /mnt/raid0/Jirong/icml/erdos-girth-k4/experiments/round9b_search round9b_runs/inc_rand2_13.txt 4 300 round9b_runs/col_rand2_13_pair_rnd_4.txt

@@ -1,0 +1,23 @@
+SELFCHECK [quadric hyp q=3 k=random] lines=144 crossings=1080 quads C-core=1728 reference=1728 adjacency entries=6912 identical=True: PASS
+SELFCHECK [quadric hyp q=3 k=zero] lines=144 crossings=1080 quads C-core=4320 reference=4320 adjacency entries=17280 identical=True: PASS
+SELFCHECK [quadric ell q=3 k=random] lines=90 crossings=405 quads C-core=216 reference=216 adjacency entries=864 identical=True: PASS
+SELFCHECK [quadric hyp q=5 k=random] lines=900 crossings=15750 quads C-core=102480 reference=102480 adjacency entries=406320 identical=True: PASS
+SELFCHECK [quadric hyp q=5 k=zero] lines=900 crossings=15750 quads C-core=558000 reference=558000 adjacency entries=2016000 identical=True: PASS
+SELFCHECK [quadric ell q=5 k=random] lines=650 crossings=8125 quads C-core=25500 reference=25500 adjacency entries=102000 identical=True: PASS
+SELFCHECK [typeA random q=3 origin_lines=kept] lines=81 crossings=324 quads C-core=162 reference=162 adjacency entries=648 identical=True: PASS
+SELFCHECK [typeA random q=3 origin_lines=dropped] lines=72 crossings=248 quads C-core=66 reference=66 adjacency entries=264 identical=True: PASS
+SELFCHECK [typeA g_random q=3 origin_lines=kept] lines=81 crossings=324 quads C-core=225 reference=225 adjacency entries=900 identical=True: PASS
+SELFCHECK [typeA g_random q=3 origin_lines=dropped] lines=72 crossings=236 quads C-core=63 reference=63 adjacency entries=252 identical=True: PASS
+SELFCHECK [typeA random q=5 origin_lines=kept] lines=625 crossings=7500 quads C-core=28120 reference=28120 adjacency entries=111280 identical=True: PASS
+SELFCHECK [typeA random q=5 origin_lines=dropped] lines=600 crossings=6696 quads C-core=17828 reference=17828 adjacency entries=70784 identical=True: PASS
+SELFCHECK [typeA g_random q=5 origin_lines=kept] lines=625 crossings=7500 quads C-core=27150 reference=27150 adjacency entries=107400 identical=True: PASS
+SELFCHECK [typeA g_random q=5 origin_lines=dropped] lines=600 crossings=6768 quads C-core=18276 reference=18276 adjacency entries=72576 identical=True: PASS
+SELFCHECK [typeA a^2+b^2 q=5 origin_lines=kept] lines=625 crossings=7500 quads C-core=18600 reference=18600 adjacency entries=74400 identical=True: PASS
+SELFCHECK [typeA a^2+b^2 q=5 origin_lines=dropped] lines=600 crossings=6880 quads C-core=14408 reference=14408 adjacency entries=57632 identical=True: PASS
+SELFCHECK [typeA zero q=5 origin_lines=kept] lines=625 crossings=7500 quads C-core=132500 reference=132500 adjacency entries=500000 identical=True: PASS
+SELFCHECK [typeA zero q=5 origin_lines=dropped] lines=600 crossings=6800 quads C-core=91400 reference=91400 adjacency entries=352400 identical=True: PASS
+ALL SELFCHECKS PASSED
+
+real	0m26.042s
+user	0m28.688s
+sys	0m0.651s

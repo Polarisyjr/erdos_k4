@@ -1,0 +1,12 @@
+q=3 nlines=101 max_in_complex=56 frac=0.5545 n_maximizers=1
+q=3 nlines=101 max_in_complex=57 frac=0.5644 n_maximizers=1
+q=3 nlines=85 max_in_complex=48 frac=0.5647 n_maximizers=1
+q=3 nlines=85 max_in_complex=52 frac=0.6118 n_maximizers=1
+q=5 nlines=320 max_in_complex=104 frac=0.3250 n_maximizers=1
+q=5 nlines=320 max_in_complex=105 frac=0.3281 n_maximizers=1
+q=5 nlines=433 max_in_complex=139 frac=0.3210 n_maximizers=1
+q=5 nlines=433 max_in_complex=134 frac=0.3095 n_maximizers=2
+q=7 nlines=780 max_in_complex=172 frac=0.2205 n_maximizers=1
+q=7 nlines=780 max_in_complex=167 frac=0.2141 n_maximizers=3
+q=7 nlines=1480 max_in_complex=295 frac=0.1993 n_maximizers=1
+q=7 nlines=1480 max_in_complex=307 frac=0.2074 n_maximizers=1

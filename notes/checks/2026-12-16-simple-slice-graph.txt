@@ -1,0 +1,4 @@
+GF(3) H=120 paths={'repeated': 54, 'edges': 1386, 'adjacent': 36} radial=12 sum(-S)=16 triangles=4 fixed-edges=160 internal=640 q^2*deficit=164 OK
+GF(4) H=340 paths={'edges': 6624} radial=10 sum(-S)=20 triangles=0 fixed-edges=414 internal=2070 q^2*deficit=270 OK
+GF(5) H=780 paths={'edges': 15200} radial=4 sum(-S)=4 triangles=0 fixed-edges=608 internal=3648 q^2*deficit=128 OK
+GF(7) H=2800 paths={'edges': 51744} radial=4 sum(-S)=4 triangles=0 fixed-edges=1056 internal=8448 q^2*deficit=60 OK

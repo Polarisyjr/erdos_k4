@@ -1,0 +1,9 @@
+  q=9 rand bp=(np.int64(8), np.int64(4), np.int64(5)): alpha(G) <= 237 (found 234, indep=True), e/|V|=2.701 [240s]
+  q=9 rand bp=(np.int64(4), np.int64(1), np.int64(8)): alpha(G) <= 232 (found 228, indep=True), e/|V|=2.767 [240s]
+  q=9 rand bp=(np.int64(0), np.int64(2), np.int64(7)): alpha(G) <= 232 (found 230, indep=True), e/|V|=2.757 [240s]
+  q=9 rand bp=(np.int64(8), np.int64(4), np.int64(7)): alpha(G) <= 233 (found 232, indep=True), e/|V|=2.712 [240s]
+  q=9 rand bp=(np.int64(7), np.int64(3), np.int64(5)): alpha(G) <= 224 (found 220, indep=True), e/|V|=2.931 [241s]
+  q=9 rand bp=(np.int64(1), np.int64(2), np.int64(5)): alpha(G) <= 229 (found 226, indep=True), e/|V|=2.849 [240s]
+  q=9 rand bp=(np.int64(6), np.int64(6), np.int64(6)): alpha(G) <= 231 (found 228, indep=True), e/|V|=2.802 [240s]
+  q=9 rand bp=(np.int64(4), np.int64(5), np.int64(1)): alpha(G) = 229 (found 229, indep=True), e/|V|=2.786 [33s]
+  q=9 rand: sample mean alpha(G) in [228.4, 230.9] = [3.568, 3.607](q-1)^2 = [0.396, 0.401]|V| over 8 base points

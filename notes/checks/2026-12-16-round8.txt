@@ -1,0 +1,402 @@
+Round 8 checks (2026-12-16). Scripts in experiments/round8_*.py, round8_*_search.cpp. Small fields only; not asymptotic evidence.
+====================================================================================================
+PART G: geometry of the Wenger copies and of the contact family (round8_wenger3d_geometry.py 3 5 7 9)
+--- G1-G5  3D Wenger, q=3
+G1 q=3: |P|=|L|=27, point degree q, line size q, two lines meet <=1 point; criterion [a!=a', (e-e')(a-a')=(b-b')^2] mismatches=0; meeting pairs=81 (predicted q^3*q*(q-1)/2=81)
+G2 q=3: lines through X lie in pi_X: OK on sampled X; extra family lines inside pi_X: 0
+G3 q=3: number of 2-paths X-Y-Z with X,Z collinear = 0  (0 <=> triangle-free); total 2-paths (X<Z) = 324 (pred q^3*q(q-1)*(q-1)^2/2 = 324)
+G4 q=3: unordered pairs 351; collinear 81; pairs with W>=1: 216; W distribution {1: 162, 3: 54}
+G4 q=3: W by class {class: {W: #pairs}} = {'x_X=x_Z': {3: 54}, 'x_X!=x_Z': {1: 162}}
+G4 q=3: sampled 216 pairs: closing partners not collinear: 0; pencil map not cross-ratio preserving: 0
+G5 q=3: #quadrilaterals = 81  (q^8 = 6561; ratio 0.0123)
+G5 q=3: quadrilateral x-types {'parallelogram(x1=x3,x2=x4)': 81}
+G7 q=3: per-copy bound I_RB <= #(pairs with W>=1)/(q-1)^2 = 54.0  = 0.6667 q^4   (trivial max q^3*floor(q/2)*ceil(q/2) = 54)
+--- G1-G5  3D Wenger, q=5
+G1 q=5: |P|=|L|=125, point degree q, line size q, two lines meet <=1 point; criterion [a!=a', (e-e')(a-a')=(b-b')^2] mismatches=0; meeting pairs=1250 (predicted q^3*q*(q-1)/2=1250)
+G2 q=5: lines through X lie in pi_X: OK on sampled X; extra family lines inside pi_X: 0
+G3 q=5: number of 2-paths X-Y-Z with X,Z collinear = 0  (0 <=> triangle-free); total 2-paths (X<Z) = 20000 (pred q^3*q(q-1)*(q-1)^2/2 = 20000)
+G4 q=5: unordered pairs 7750; collinear 1250; pairs with W>=1: 6000; W distribution {3: 5000, 5: 1000}
+G4 q=5: W by class {class: {W: #pairs}} = {'x_X=x_Z': {5: 1000}, 'x_X!=x_Z': {3: 5000}}
+G4 q=5: sampled 400 pairs: closing partners not collinear: 0; pencil map not cross-ratio preserving: 0
+G5 q=5: #quadrilaterals = 12500  (q^8 = 390625; ratio 0.0320)
+G5 q=5: quadrilateral x-types {'parallelogram(x1=x3,x2=x4)': 5000, 'generic(4 distinct x)': 7500}
+G7 q=5: per-copy bound I_RB <= #(pairs with W>=1)/(q-1)^2 = 375.0  = 0.6000 q^4   (trivial max q^3*floor(q/2)*ceil(q/2) = 750)
+--- G1-G5  3D Wenger, q=7
+G1 q=7: |P|=|L|=343, point degree q, line size q, two lines meet <=1 point; criterion [a!=a', (e-e')(a-a')=(b-b')^2] mismatches=0; meeting pairs=7203 (predicted q^3*q*(q-1)/2=7203)
+G2 q=7: lines through X lie in pi_X: OK on sampled X; extra family lines inside pi_X: 0
+G3 q=7: number of 2-paths X-Y-Z with X,Z collinear = 0  (0 <=> triangle-free); total 2-paths (X<Z) = 259308 (pred q^3*q(q-1)*(q-1)^2/2 = 259308)
+G4 q=7: unordered pairs 58653; collinear 7203; pairs with W>=1: 49392; W distribution {5: 43218, 7: 6174}
+G4 q=7: W by class {class: {W: #pairs}} = {'x_X=x_Z': {7: 6174}, 'x_X!=x_Z': {5: 43218}}
+G4 q=7: sampled 400 pairs: closing partners not collinear: 0; pencil map not cross-ratio preserving: 0
+G5 q=7: #quadrilaterals = 280917  (q^8 = 5764801; ratio 0.0487)
+G5 q=7: quadrilateral x-types {'parallelogram(x1=x3,x2=x4)': 64827, 'generic(4 distinct x)': 216090}
+G7 q=7: per-copy bound I_RB <= #(pairs with W>=1)/(q-1)^2 = 1372.0  = 0.5714 q^4   (trivial max q^3*floor(q/2)*ceil(q/2) = 4116)
+--- G1-G5  3D Wenger, q=9
+G1 q=9: |P|=|L|=729, point degree q, line size q, two lines meet <=1 point; criterion [a!=a', (e-e')(a-a')=(b-b')^2] mismatches=0; meeting pairs=26244 (predicted q^3*q*(q-1)/2=26244)
+G2 q=9: lines through X lie in pi_X: OK on sampled X; extra family lines inside pi_X: 0
+G3 q=9: number of 2-paths X-Y-Z with X,Z collinear = 0  (0 <=> triangle-free); total 2-paths (X<Z) = 1679616 (pred q^3*q(q-1)*(q-1)^2/2 = 1679616)
+G4 q=9: unordered pairs 265356; collinear 26244; pairs with W>=1: 233280; W distribution {7: 209952, 9: 23328}
+G4 q=9: W by class {class: {W: #pairs}} = {'x_X=x_Z': {9: 23328}, 'x_X!=x_Z': {7: 209952}}
+G4 q=9: sampled 400 pairs: closing partners not collinear: 0; pencil map not cross-ratio preserving: 0
+G5 q=9: #quadrilaterals = 2624400  (q^8 = 43046721; ratio 0.0610)
+G5 q=9: quadrilateral x-types {'parallelogram(x1=x3,x2=x4)': 419904, 'generic(4 distinct x)': 2204496}
+G7 q=9: per-copy bound I_RB <= #(pairs with W>=1)/(q-1)^2 = 3645.0  = 0.5556 q^4   (trivial max q^3*floor(q/2)*ceil(q/2) = 14580)
+--- G6  4D contact family, q=3, c in [0]
+G6 q=3: |lines|=81, point degrees {3: 81} (pred |C|*q=3)
+G6 q=3: #quadrilaterals = 243; by (cyclic c-pattern, #distinct copies, #distinct projected Wenger lines):
+      ('0000', 'copies=1', 'proj-lines=4'): 243
+--- G6  4D contact family, q=3, c in [0, 1]
+G6 q=3: |lines|=162, point degrees {6: 81} (pred |C|*q=6)
+G6 q=3: #quadrilaterals = 2673; by (cyclic c-pattern, #distinct copies, #distinct projected Wenger lines):
+      ('0000', 'copies=1', 'proj-lines=4'): 243
+      ('0011', 'copies=2', 'proj-lines=2'): 486
+      ('0011', 'copies=2', 'proj-lines=4'): 972
+      ('0101', 'copies=4', 'proj-lines=1'): 243
+      ('0101', 'copies=4', 'proj-lines=2'): 486
+      ('1111', 'copies=1', 'proj-lines=4'): 243
+--- G6  4D contact family, q=5, c in [0, 1]
+G6 q=5: |lines|=1250, point degrees {10: 625} (pred |C|*q=10)
+G6 q=5: #quadrilaterals = 312500; by (cyclic c-pattern, #distinct copies, #distinct projected Wenger lines):
+      ('0000', 'copies=1', 'proj-lines=4'): 62500
+      ('0011', 'copies=2', 'proj-lines=2'): 25000
+      ('0011', 'copies=2', 'proj-lines=4'): 100000
+      ('0101', 'copies=4', 'proj-lines=1'): 12500
+      ('0101', 'copies=4', 'proj-lines=2'): 25000
+      ('0101', 'copies=4', 'proj-lines=4'): 25000
+      ('1111', 'copies=1', 'proj-lines=4'): 62500
+====================================================================================================
+PART X0: triangle checks for incidence files (round8_contact_cross.py)
+X0 contact q=3 C=[0, 1]: lines 162, points 81, 2-paths with collinear endpoints (triangles) = 0
+X0 contact q=5 C=[0, 1]: lines 1250, points 625, 2-paths with collinear endpoints (triangles) = 0
+X0 contact q=5 C=[0, 1, 2]: lines 1875, points 625, 2-paths with collinear endpoints (triangles) = 37500
+X0 Wenger q=5: triangles = 0
+X0 Wenger q=7: triangles = 0
+====================================================================================================
+PART C/V/F: constructions, perspectivity, zero-area, verification of Wenger search outputs, fits (round8_wenger_constructions.py)
+--- C1  algebraic constructions in one Wenger copy (exact 2+2 check)
+   q= 3 two-slope            I_RB=    27  I/q^3=1.000  |R|=9 |B|=9  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=2 brute22=0
+   q= 3 line-of-stars        I_RB=     3  I/q^3=0.111  |R|=3 |B|=3  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=2 brute22=0
+   q= 3 fibre-stars          I_RB=     6  I/q^3=0.222  |R|=6 |B|=3  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=3 brute22=0
+   q= 3 disjoint-red k=1     I_RB=     6  I/q^3=0.222  |R|=1 |B|=6  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=3 brute22=0
+   q= 3 disjoint-red k=3     I_RB=    14  I/q^3=0.519  |R|=3 |B|=12  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=3 brute22=0
+   q= 3 disjoint-red k=6     I_RB=    18  I/q^3=0.667  |R|=6 |B|=9  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=3 brute22=0
+   q= 5 two-slope            I_RB=   125  I/q^3=1.000  |R|=25 |B|=25  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=2 brute22=0
+   q= 5 line-of-stars        I_RB=    20  I/q^3=0.160  |R|=10 |B|=10  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=4 brute22=0
+   q= 5 fibre-stars          I_RB=    30  I/q^3=0.240  |R|=15 |B|=10  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=5 brute22=0
+   q= 5 disjoint-red k=2     I_RB=    34  I/q^3=0.272  |R|=2 |B|=33  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=5 brute22=0
+   q= 5 disjoint-red k=5     I_RB=    58  I/q^3=0.464  |R|=5 |B|=51  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=5 brute22=0
+   q= 5 disjoint-red k=10    I_RB=    74  I/q^3=0.592  |R|=10 |B|=46  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=4 brute22=0
+   q= 7 two-slope            I_RB=   343  I/q^3=1.000  |R|=49 |B|=49  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=2
+   q= 7 line-of-stars        I_RB=    63  I/q^3=0.184  |R|=21 |B|=21  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=6
+   q= 7 fibre-stars          I_RB=    84  I/q^3=0.245  |R|=28 |B|=21  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=7
+   q= 7 disjoint-red k=3     I_RB=    99  I/q^3=0.289  |R|=3 |B|=96  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=7
+   q= 7 disjoint-red k=7     I_RB=   152  I/q^3=0.443  |R|=7 |B|=134  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=6
+   q= 7 disjoint-red k=14    I_RB=   197  I/q^3=0.574  |R|=14 |B|=134  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=6
+   q= 9 two-slope            I_RB=   729  I/q^3=1.000  |R|=81 |B|=81  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=2
+   q= 9 line-of-stars        I_RB=   144  I/q^3=0.198  |R|=36 |B|=36  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=8
+   q= 9 fibre-stars          I_RB=   180  I/q^3=0.247  |R|=45 |B|=36  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=9
+   q= 9 disjoint-red k=4     I_RB=   216  I/q^3=0.296  |R|=4 |B|=210  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=9
+   q= 9 disjoint-red k=9     I_RB=   326  I/q^3=0.447  |R|=9 |B|=298  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=8
+   q= 9 disjoint-red k=18    I_RB=   364  I/q^3=0.499  |R|=18 |B|=256  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=7
+   q=11 two-slope            I_RB=  1331  I/q^3=1.000  |R|=121 |B|=121  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=2
+   q=11 line-of-stars        I_RB=   275  I/q^3=0.207  |R|=55 |B|=55  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=10
+   q=11 fibre-stars          I_RB=   330  I/q^3=0.248  |R|=66 |B|=55  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=11
+   q=11 disjoint-red k=5     I_RB=   397  I/q^3=0.298  |R|=5 |B|=387  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=10
+   q=11 disjoint-red k=11    I_RB=   586  I/q^3=0.440  |R|=11 |B|=541  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=9
+   q=11 disjoint-red k=22    I_RB=   667  I/q^3=0.501  |R|=22 |B|=487  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=9
+   q=13 two-slope            I_RB=  2197  I/q^3=1.000  |R|=169 |B|=169  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=2
+   q=13 line-of-stars        I_RB=   468  I/q^3=0.213  |R|=78 |B|=78  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=12
+   q=13 fibre-stars          I_RB=   546  I/q^3=0.249  |R|=91 |B|=78  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=13
+   q=13 disjoint-red k=6     I_RB=   667  I/q^3=0.304  |R|=6 |B|=654  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=11
+   q=13 disjoint-red k=13    I_RB=   948  I/q^3=0.431  |R|=13 |B|=879  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=10
+   q=13 disjoint-red k=26    I_RB=  1004  I/q^3=0.457  |R|=26 |B|=758  2+2 quads=0 (mix>=2 pairs 0, RR&BB pairs 0) maxdeg=10
+--- C2  perspectivity X=0 -> Z=(x1,y1,w1): translation u -> u - x1^2/w1 in u = 1/(a - y1/x1)
+   q=5: 2-paths tested 900, violations 0
+   q=7: 2-paths tested 1500, violations 0
+   q=9: 2-paths tested 2100, violations 0
+   q=11: 2-paths tested 2700, violations 0
+   q=13: 2-paths tested 3300, violations 0
+--- C3  Wenger quadrilaterals = lifts of zero-signed-area planar quadrilaterals
+   q=3: planar quadrilaterals 54, with zero signed area 27; q*27 = 81
+   q=5: planar quadrilaterals 8500, with zero signed area 2500; q*2500 = 12500
+--- V1  exact re-verification of search outputs (independent numpy 2-path count; brute-force quadrilateral enumeration for q<=7)
+   q= 5 einv   best verified I_RB=   100 I/q^3=0.800 |R|=110 |B|=5 maxdeg=5  (einv_5_1.col)
+   q= 5 einv2  best verified I_RB=   100 I/q^3=0.800 |R|=120 |B|=5 maxdeg=5  (einv2_5_1.col)
+   q= 5 free   best verified I_RB=   130 I/q^3=1.040 |R|=68 |B|=14 maxdeg=5  (free_5_2_0.5_3_1.5.col)
+   q= 5 s2s    best verified I_RB=   125 I/q^3=1.000 |R|=14 |B|=64 maxdeg=5  (s2s_5_3.col)
+   q= 5 s2s6   best verified I_RB=   130 I/q^3=1.040 |R|=14 |B|=67 maxdeg=5  (s2s6_5_1.col)
+   q= 7 einv   best verified I_RB=   210 I/q^3=0.612 |R|=21 |B|=91 maxdeg=7  (einv_7_2.col)
+   q= 7 einv2  best verified I_RB=   210 I/q^3=0.612 |R|=84 |B|=21 maxdeg=7  (einv2_7_1.col)
+   q= 7 free   best verified I_RB=   312 I/q^3=0.910 |R|=20 |B|=177 maxdeg=7  (free_7_3_0.5_3_1.5.col)
+   q= 7 s2s    best verified I_RB=   343 I/q^3=1.000 |R|=49 |B|=49 maxdeg=2  (s2s_7_2.col)
+   q= 7 s2s6   best verified I_RB=   336 I/q^3=0.980 |R|=48 |B|=49 maxdeg=2  (s2s6_7_1.col)
+   q= 9 einv   best verified I_RB=   342 I/q^3=0.469 |R|=216 |B|=18 maxdeg=9  (einv_9_1.col)
+   q= 9 einv2  best verified I_RB=   648 I/q^3=0.889 |R|=657 |B|=9 maxdeg=9  (einv2_9_1.col)
+   q= 9 free   best verified I_RB=   535 I/q^3=0.734 |R|=20 |B|=396 maxdeg=9  (free_9_1_0.5_3_1.5.col)
+   q= 9 s2s    best verified I_RB=   720 I/q^3=0.988 |R|=82 |B|=80 maxdeg=2  (s2s_9_1.col)
+   q= 9 s2s6   best verified I_RB=   720 I/q^3=0.988 |R|=80 |B|=82 maxdeg=2  (s2s6_9_1.col)
+   q=11 einv   best verified I_RB=  1210 I/q^3=0.909 |R|=11 |B|=1276 maxdeg=11  (einv_11_1.col)
+   q=11 einv2  best verified I_RB=   539 I/q^3=0.405 |R|=22 |B|=330 maxdeg=11  (einv2_11_3.col)
+   q=11 free   best verified I_RB=   841 I/q^3=0.632 |R|=23 |B|=693 maxdeg=10  (free_11_4_0.5_3_1.5.col)
+   q=11 s2s    best verified I_RB=  1331 I/q^3=1.000 |R|=121 |B|=121 maxdeg=2  (s2s_11_1.col)
+   q=11 s2s6   best verified I_RB=  1320 I/q^3=0.992 |R|=120 |B|=122 maxdeg=2  (s2s6_11_1.col)
+   q=13 einv   best verified I_RB=   806 I/q^3=0.367 |R|=26 |B|=507 maxdeg=13  (einv_13_2.col)
+   q=13 einv2  best verified I_RB=   754 I/q^3=0.343 |R|=26 |B|=455 maxdeg=13  (einv2_13_1.col)
+   q=13 free   best verified I_RB=  1250 I/q^3=0.569 |R|=19 |B|=1286 maxdeg=13  (free_13_3_0.3_21_3.5.col)
+   q=13 s2s    best verified I_RB=  2197 I/q^3=1.000 |R|=169 |B|=169 maxdeg=2  (s2s_13_1.col)
+   q=13 s2s6   best verified I_RB=  2197 I/q^3=1.000 |R|=169 |B|=169 maxdeg=2  (s2s6_13_1.col)
+--- F   exponent fits  log I = alpha log q + c  (least squares, +- standard error)
+   search[free] q=[5, 7, 9, 11, 13]: alpha = 2.343 +- 0.050
+   search[einv] q=[5, 7, 9, 11, 13]: alpha = 2.522 +- 0.500
+   search[s2s] q=[5, 7, 9, 11, 13]: alpha = 2.999 +- 0.008
+   best known per q {5: 130, 7: 343, 9: 729, 11: 1331, 13: 2197}: alpha = 2.963 +- 0.016
+   proved upper bound q^3(q+1)/2: [375, 1372, 3645, 7986, 15379]
+====================================================================================================
+PART X1/X2: contact family c in {0,1} (round8_contact_cross.py verify)
+--- X1  contact family c in {0,1}: explicit construction K2 (exact check)
+   q=3: K2 2+2 quads=0, I_RB=243 (q^5=243), maxdeg=4, |R|=81, |B|=27
+   q=5: K2 2+2 quads=0, I_RB=3125 (q^5=3125), maxdeg=6, |R|=625, |B|=125
+   q=7: K2 2+2 quads=0, I_RB=16807 (q^5=16807), maxdeg=8, |R|=2401, |B|=343
+--- X2  contact family c in {0,1}: re-verification of search outputs
+   q=5: best verified I_RB=3250  I/q^5=1.040  I/q^6=0.2080  maxdeg=7 |R|=650 |B|=125 (cx_5_2.col)
+   q=7: best verified I_RB=6027  I/q^5=0.359  I/q^6=0.0512  maxdeg=14 |R|=141 |B|=2766 (cx_7_2.col)
+[exited with code 0]
+====================================================================================================
+PART R/S0/S1: review of route_round8_contact_k5_and_wf_2plus2.md and slope-field families (round8_slopefield.py)
+--- R1  Thm 2 review: two-slice graph of the Wenger copy = q disjoint K_{q,q}
+   q=3: violations over all ordered (t,u): 0
+   q=5: violations over all ordered (t,u): 0
+   q=7: violations over all ordered (t,u): 0
+   q=9: violations over all ordered (t,u): 0
+--- R2  lines with c=c0 and different d never meet (parallel copies are disjoint)
+   q=3: points on lines of >=2 different copies: 0
+   q=5: points on lines of >=2 different copies: 0
+--- R3  Lemma 1.1 review: triangles of the full contact family K_q
+   q=3: triangles=486, not inside one Pi_(a,b,e): 0, claimed formula q^3 C(q,3)(q^3-q^2)=486
+--- R4  Thm 1 Case II review: C4-free pairwise non-parallel planar line sets are a pencil + <=1 line
+   q=5: max over 200 random maximal sets of (|S| - max point multiplicity) = 1
+   q=7: max over 200 random maximal sets of (|S| - max point multiplicity) = 1
+--- S0  slope-field families F_alpha: triangles, quadrilaterals, 2-path multiplicity
+   q=5 alpha=const : triangles=0, quadrilaterals=62500 (q^8=390625), W distribution {3: 25000, 5: 5000}
+   q=5 alpha=a2    : triangles=0, quadrilaterals=12500 (q^8=390625), W distribution {1: 50000, 2: 25000}
+   q=5 alpha=a3    : triangles=0, quadrilaterals=10000 (q^8=390625), W distribution {1: 60000, 2: 20000}
+   q=5 alpha=ab    : triangles=0, quadrilaterals=10000 (q^8=390625), W distribution {1: 75000, 2: 10000, 5: 1000}
+   q=5 alpha=b2e   : triangles=0, quadrilaterals=18750 (q^8=390625), W distribution {1: 62500, 2: 10000, 3: 2500, 5: 2000}
+   q=5 alpha=random: triangles=0, quadrilaterals=12170 (q^8=390625), W distribution {1: 58665, 2: 17285, 3: 2095, 4: 95, 5: 20}
+--- S1  simple constructions in F_alpha (exact 2+2 check)
+   q=5 alpha=const : red{a=0},blue rest: 2+2=7500 I=2500 (I/q^5=0.80) | red{a=b=0},blue rest: 2+2=0 I=500 (I/q^5=0.16)
+   q=5 alpha=a2    : red{a=0},blue rest: 2+2=0 I=2500 (I/q^5=0.80) | red{a=b=0},blue rest: 2+2=0 I=500 (I/q^5=0.16)
+   q=5 alpha=a3    : red{a=0},blue rest: 2+2=2500 I=2500 (I/q^5=0.80) | red{a=b=0},blue rest: 2+2=0 I=500 (I/q^5=0.16)
+   q=5 alpha=ab    : red{a=0},blue rest: 2+2=1500 I=2500 (I/q^5=0.80) | red{a=b=0},blue rest: 2+2=0 I=500 (I/q^5=0.16)
+   q=5 alpha=b2e   : red{a=0},blue rest: 2+2=2250 I=2500 (I/q^5=0.80) | red{a=b=0},blue rest: 2+2=0 I=500 (I/q^5=0.16)
+   q=5 alpha=random: red{a=0},blue rest: 2+2=1600 I=2500 (I/q^5=0.80) | red{a=b=0},blue rest: 2+2=0 I=500 (I/q^5=0.16)
+   q=7 alpha=const : red{a=0},blue rest: 2+2=108045 I=14406 (I/q^5=0.86) | red{a=b=0},blue rest: 2+2=0 I=2058 (I/q^5=0.12)
+   q=7 alpha=a2    : red{a=0},blue rest: 2+2=0 I=14406 (I/q^5=0.86) | red{a=b=0},blue rest: 2+2=0 I=2058 (I/q^5=0.12)
+   q=7 alpha=a3    : red{a=0},blue rest: 2+2=21609 I=14406 (I/q^5=0.86) | red{a=b=0},blue rest: 2+2=0 I=2058 (I/q^5=0.12)
+   q=7 alpha=ab    : red{a=0},blue rest: 2+2=15435 I=14406 (I/q^5=0.86) | red{a=b=0},blue rest: 2+2=0 I=2058 (I/q^5=0.12)
+   q=7 alpha=b2e   : red{a=0},blue rest: 2+2=18522 I=14406 (I/q^5=0.86) | red{a=b=0},blue rest: 2+2=0 I=2058 (I/q^5=0.12)
+   q=7 alpha=random: red{a=0},blue rest: 2+2=15302 I=14406 (I/q^5=0.86) | red{a=b=0},blue rest: 2+2=0 I=2058 (I/q^5=0.12)
+
+====================================================================================================
+PART S2: slope-field search outputs re-verified (round8_verify_falpha.py)
+--- S2  slope-field searches: best run per (alpha, q), re-verified exactly
+   q=5 alpha=a2    : I_RB=2500 (log 2500)  I/q^5=0.800  I/q^6=0.1600  maxdeg=5 |R|=125 |B|=500  2+2 quads=0
+   q=5 alpha=a3    : I_RB=2000 (log 2000)  I/q^5=0.640  I/q^6=0.1280  maxdeg=4 |R|=160 |B|=335  2+2 quads=0
+   q=5 alpha=ab    : I_RB=1291 (log 1291)  I/q^5=0.413  I/q^6=0.0826  maxdeg=5 |R|=237 |B|=236  2+2 quads=0
+   q=5 alpha=b2e   : I_RB=938 (log 938)  I/q^5=0.300  I/q^6=0.0600  maxdeg=5 |R|=353 |B|=82  2+2 quads=0
+   q=5 alpha=const : I_RB=604 (log 604)  I/q^5=0.193  I/q^6=0.0387  maxdeg=5 |R|=189 |B|=268  2+2 quads=0
+   q=5 alpha=random: I_RB=1243 (log 1243)  I/q^5=0.398  I/q^6=0.0796  maxdeg=5 |R|=308 |B|=114  2+2 quads=0
+   q=7 alpha=a2    : I_RB=14406 (log 14406)  I/q^5=0.857  I/q^6=0.1224  maxdeg=7 |R|=2058 |B|=343  2+2 quads=0
+   q=7 alpha=a3    : I_RB=9604 (log 9604)  I/q^5=0.571  I/q^6=0.0816  maxdeg=4 |R|=686 |B|=686  2+2 quads=0
+   q=7 alpha=ab    : I_RB=4882 (log 4882)  I/q^5=0.290  I/q^6=0.0415  maxdeg=7 |R|=206 |B|=1380  2+2 quads=0
+   q=7 alpha=b2e   : I_RB=4017 (log 4017)  I/q^5=0.239  I/q^6=0.0341  maxdeg=7 |R|=177 |B|=1382  2+2 quads=0
+   q=7 alpha=const : I_RB=1932 (log 1932)  I/q^5=0.115  I/q^6=0.0164  maxdeg=7 |R|=1152 |B|=499  2+2 quads=0
+   q=7 alpha=random: I_RB=4322 (log 4322)  I/q^5=0.257  I/q^6=0.0367  maxdeg=7 |R|=178 |B|=1443  2+2 quads=0
+   q=9 alpha=a2    : I_RB=52488 (log 52488)  I/q^5=0.889  I/q^6=0.0988  maxdeg=9 |R|=5832 |B|=729  2+2 quads (numpy pair count)=0
+   q=9 alpha=random: I_RB=11018 (log 11018)  I/q^5=0.187  I/q^6=0.0207  maxdeg=9 |R|=3819 |B|=295  2+2 quads (numpy pair count)=0
+====================================================================================================
+RAW SEARCH LOGS (round8_wenger_search.cpp: [LAM0 LAM1 T0] or mode; round8_generic_search.cpp)
+--- batch1: Wenger copy, random start, 240 s
+DONE
+[0.3 21 3.5] q=5 seed=1 mode=free I_RB=120 |R|=93 |B|=9 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.960 I/q^4=0.1920
+[0.3 21 3.5] q=5 seed=2 mode=free I_RB=115 |R|=83 |B|=10 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.920 I/q^4=0.1840
+[0.3 21 3.5] q=5 seed=3 mode=free I_RB=117 |R|=15 |B|=58 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.936 I/q^4=0.1872
+[0.3 21 3.5] q=5 seed=4 mode=free I_RB=130 |R|=68 |B|=14 maxdeg=5 rich(min>=q/4)=0 I/q^3=1.040 I/q^4=0.2080
+[0.3 21 3.5] q=7 seed=1 mode=free I_RB=277 |R|=222 |B|=13 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.808 I/q^4=0.1154
+[0.3 21 3.5] q=7 seed=2 mode=free I_RB=288 |R|=13 |B|=224 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.840 I/q^4=0.1200
+[0.3 21 3.5] q=7 seed=3 mode=free I_RB=288 |R|=224 |B|=13 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.840 I/q^4=0.1200
+[0.3 21 3.5] q=7 seed=4 mode=free I_RB=288 |R|=223 |B|=13 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.840 I/q^4=0.1200
+[0.3 21 3.5] q=9 seed=1 mode=free I_RB=525 |R|=16 |B|=457 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.720 I/q^4=0.0800
+[0.3 21 3.5] q=9 seed=2 mode=free I_RB=512 |R|=14 |B|=483 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.702 I/q^4=0.0780
+[0.3 21 3.5] q=9 seed=3 mode=free I_RB=517 |R|=15 |B|=467 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.709 I/q^4=0.0788
+[0.3 21 3.5] q=9 seed=4 mode=free I_RB=524 |R|=15 |B|=469 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.719 I/q^4=0.0799
+[0.3 21 3.5] q=11 seed=1 mode=free I_RB=780 |R|=17 |B|=781 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.586 I/q^4=0.0533
+[0.3 21 3.5] q=11 seed=2 mode=free I_RB=771 |R|=813 |B|=15 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.579 I/q^4=0.0527
+[0.3 21 3.5] q=11 seed=3 mode=free I_RB=808 |R|=15 |B|=845 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.607 I/q^4=0.0552
+[0.3 21 3.5] q=11 seed=4 mode=free I_RB=820 |R|=807 |B|=17 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.616 I/q^4=0.0560
+[0.3 21 3.5] q=13 seed=1 mode=free I_RB=1183 |R|=17 |B|=1332 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.538 I/q^4=0.0414
+[0.3 21 3.5] q=13 seed=2 mode=free I_RB=1205 |R|=19 |B|=1267 maxdeg=12 rich(min>=q/4)=0 I/q^3=0.548 I/q^4=0.0422
+[0.3 21 3.5] q=13 seed=3 mode=free I_RB=1250 |R|=19 |B|=1286 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.569 I/q^4=0.0438
+[0.3 21 3.5] q=13 seed=4 mode=free I_RB=1170 |R|=17 |B|=1340 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.533 I/q^4=0.0410
+[0.5 3 1.5] q=5 seed=1 mode=free I_RB=115 |R|=10 |B|=80 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.920 I/q^4=0.1840
+[0.5 3 1.5] q=5 seed=2 mode=free I_RB=130 |R|=68 |B|=14 maxdeg=5 rich(min>=q/4)=0 I/q^3=1.040 I/q^4=0.2080
+[0.5 3 1.5] q=5 seed=3 mode=free I_RB=130 |R|=14 |B|=67 maxdeg=5 rich(min>=q/4)=0 I/q^3=1.040 I/q^4=0.2080
+[0.5 3 1.5] q=5 seed=4 mode=free I_RB=128 |R|=57 |B|=16 maxdeg=5 rich(min>=q/4)=0 I/q^3=1.024 I/q^4=0.2048
+[0.5 3 1.5] q=7 seed=1 mode=free I_RB=288 |R|=13 |B|=221 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.840 I/q^4=0.1200
+[0.5 3 1.5] q=7 seed=2 mode=free I_RB=277 |R|=209 |B|=14 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.808 I/q^4=0.1154
+[0.5 3 1.5] q=7 seed=3 mode=free I_RB=312 |R|=20 |B|=177 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.910 I/q^4=0.1299
+[0.5 3 1.5] q=7 seed=4 mode=free I_RB=294 |R|=194 |B|=17 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.857 I/q^4=0.1224
+[0.5 3 1.5] q=9 seed=1 mode=free I_RB=535 |R|=20 |B|=396 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.734 I/q^4=0.0815
+[0.5 3 1.5] q=9 seed=2 mode=free I_RB=523 |R|=382 |B|=20 maxdeg=8 rich(min>=q/4)=0 I/q^3=0.717 I/q^4=0.0797
+[0.5 3 1.5] q=9 seed=3 mode=free I_RB=530 |R|=19 |B|=408 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.727 I/q^4=0.0808
+[0.5 3 1.5] q=9 seed=4 mode=free I_RB=515 |R|=395 |B|=19 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.706 I/q^4=0.0785
+[0.5 3 1.5] q=11 seed=1 mode=free I_RB=831 |R|=22 |B|=696 maxdeg=10 rich(min>=q/4)=0 I/q^3=0.624 I/q^4=0.0568
+[0.5 3 1.5] q=11 seed=2 mode=free I_RB=800 |R|=740 |B|=20 maxdeg=10 rich(min>=q/4)=0 I/q^3=0.601 I/q^4=0.0546
+[0.5 3 1.5] q=11 seed=3 mode=free I_RB=816 |R|=729 |B|=20 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.613 I/q^4=0.0557
+[0.5 3 1.5] q=11 seed=4 mode=free I_RB=841 |R|=23 |B|=693 maxdeg=10 rich(min>=q/4)=0 I/q^3=0.632 I/q^4=0.0574
+[0.5 3 1.5] q=13 seed=1 mode=free I_RB=1237 |R|=1032 |B|=28 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.563 I/q^4=0.0433
+[0.5 3 1.5] q=13 seed=2 mode=free I_RB=1240 |R|=25 |B|=1119 maxdeg=12 rich(min>=q/4)=0 I/q^3=0.564 I/q^4=0.0434
+[0.5 3 1.5] q=13 seed=3 mode=free I_RB=1222 |R|=27 |B|=1046 maxdeg=12 rich(min>=q/4)=0 I/q^3=0.556 I/q^4=0.0428
+[0.5 3 1.5] q=13 seed=4 mode=free I_RB=1239 |R|=27 |B|=1052 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.564 I/q^4=0.0434
+[1 1 3] q=5 seed=1 mode=free I_RB=128 |R|=14 |B|=66 maxdeg=5 rich(min>=q/4)=0 I/q^3=1.024 I/q^4=0.2048
+[1 1 3] q=5 seed=2 mode=free I_RB=128 |R|=16 |B|=57 maxdeg=5 rich(min>=q/4)=0 I/q^3=1.024 I/q^4=0.2048
+[1 1 3] q=5 seed=3 mode=free I_RB=121 |R|=64 |B|=14 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.968 I/q^4=0.1936
+[1 1 3] q=5 seed=4 mode=free I_RB=130 |R|=14 |B|=66 maxdeg=5 rich(min>=q/4)=0 I/q^3=1.040 I/q^4=0.2080
+[1 1 3] q=7 seed=1 mode=free I_RB=288 |R|=221 |B|=13 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.840 I/q^4=0.1200
+[1 1 3] q=7 seed=2 mode=free I_RB=288 |R|=13 |B|=224 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.840 I/q^4=0.1200
+[1 1 3] q=7 seed=3 mode=free I_RB=288 |R|=13 |B|=224 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.840 I/q^4=0.1200
+[1 1 3] q=7 seed=4 mode=free I_RB=288 |R|=223 |B|=13 maxdeg=7 rich(min>=q/4)=0 I/q^3=0.840 I/q^4=0.1200
+[1 1 3] q=9 seed=1 mode=free I_RB=518 |R|=14 |B|=470 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.711 I/q^4=0.0790
+[1 1 3] q=9 seed=2 mode=free I_RB=515 |R|=15 |B|=459 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.706 I/q^4=0.0785
+[1 1 3] q=9 seed=3 mode=free I_RB=500 |R|=457 |B|=15 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.686 I/q^4=0.0762
+[1 1 3] q=9 seed=4 mode=free I_RB=501 |R|=484 |B|=13 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.687 I/q^4=0.0764
+[1 1 3] q=11 seed=1 mode=free I_RB=799 |R|=14 |B|=861 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.600 I/q^4=0.0546
+[1 1 3] q=11 seed=2 mode=free I_RB=795 |R|=882 |B|=13 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.597 I/q^4=0.0543
+[1 1 3] q=11 seed=3 mode=free I_RB=769 |R|=844 |B|=14 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.578 I/q^4=0.0525
+[1 1 3] q=11 seed=4 mode=free I_RB=800 |R|=16 |B|=845 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.601 I/q^4=0.0546
+[1 1 3] q=13 seed=1 mode=free I_RB=1028 |R|=1370 |B|=13 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.468 I/q^4=0.0360
+[1 1 3] q=13 seed=2 mode=free I_RB=1051 |R|=13 |B|=1365 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.478 I/q^4=0.0368
+[1 1 3] q=13 seed=3 mode=free I_RB=1042 |R|=12 |B|=1382 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.474 I/q^4=0.0365
+[1 1 3] q=13 seed=4 mode=free I_RB=1043 |R|=13 |B|=1401 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.475 I/q^4=0.0365
+--- batch2: Wenger copy, two-slope start / w-invariant, 200 s
+DONE
+[einv 0.5 3 1.5] q=5 seed=1 mode=einv I_RB=100 |R|=110 |B|=5 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.800 I/q^4=0.1600
+[einv 0.5 3 1.5] q=5 seed=2 mode=einv I_RB=100 |R|=5 |B|=110 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.800 I/q^4=0.1600
+[einv 0.5 3 1.5] q=5 seed=3 mode=einv I_RB=80 |R|=10 |B|=50 maxdeg=5 rich(min>=q/4)=5 I/q^3=0.640 I/q^4=0.1280
+[einv 0.5 3 1.5] q=7 seed=1 mode=einv I_RB=175 |R|=14 |B|=98 maxdeg=7 rich(min>=q/4)=7 I/q^3=0.510 I/q^4=0.0729
+[einv 0.5 3 1.5] q=7 seed=2 mode=einv I_RB=210 |R|=21 |B|=91 maxdeg=7 rich(min>=q/4)=7 I/q^3=0.612 I/q^4=0.0875
+[einv 0.5 3 1.5] q=7 seed=3 mode=einv I_RB=210 |R|=84 |B|=21 maxdeg=7 rich(min>=q/4)=7 I/q^3=0.612 I/q^4=0.0875
+[einv 0.5 3 1.5] q=9 seed=1 mode=einv I_RB=342 |R|=216 |B|=18 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.469 I/q^4=0.0521
+[einv 0.5 3 1.5] q=9 seed=2 mode=einv I_RB=342 |R|=18 |B|=216 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.469 I/q^4=0.0521
+[einv 0.5 3 1.5] q=9 seed=3 mode=einv I_RB=333 |R|=135 |B|=27 maxdeg=9 rich(min>=q/4)=9 I/q^3=0.457 I/q^4=0.0508
+[einv 0.5 3 1.5] q=11 seed=1 mode=einv I_RB=1210 |R|=11 |B|=1276 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.909 I/q^4=0.0826
+[einv 0.5 3 1.5] q=11 seed=2 mode=einv I_RB=506 |R|=308 |B|=22 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.380 I/q^4=0.0346
+[einv 0.5 3 1.5] q=11 seed=3 mode=einv I_RB=550 |R|=132 |B|=55 maxdeg=10 rich(min>=q/4)=11 I/q^3=0.413 I/q^4=0.0376
+[einv 0.5 3 1.5] q=13 seed=1 mode=einv I_RB=754 |R|=26 |B|=455 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.343 I/q^4=0.0264
+[einv 0.5 3 1.5] q=13 seed=2 mode=einv I_RB=806 |R|=26 |B|=507 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.367 I/q^4=0.0282
+[einv 0.5 3 1.5] q=13 seed=3 mode=einv I_RB=728 |R|=273 |B|=39 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.331 I/q^4=0.0255
+[einv 1 3q 3] q=5 seed=21 mode=einv I_RB=100 |R|=120 |B|=5 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.800 I/q^4=0.1600
+[einv 1 3q 3] q=5 seed=22 mode=einv I_RB=100 |R|=5 |B|=110 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.800 I/q^4=0.1600
+[einv 1 3q 3] q=5 seed=23 mode=einv I_RB=100 |R|=105 |B|=5 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.800 I/q^4=0.1600
+[einv 1 3q 3] q=7 seed=21 mode=einv I_RB=210 |R|=84 |B|=21 maxdeg=7 rich(min>=q/4)=7 I/q^3=0.612 I/q^4=0.0875
+[einv 1 3q 3] q=7 seed=22 mode=einv I_RB=210 |R|=21 |B|=84 maxdeg=7 rich(min>=q/4)=7 I/q^3=0.612 I/q^4=0.0875
+[einv 1 3q 3] q=7 seed=23 mode=einv I_RB=175 |R|=35 |B|=35 maxdeg=3 rich(min>=q/4)=0 I/q^3=0.510 I/q^4=0.0729
+[einv 1 3q 3] q=9 seed=21 mode=einv I_RB=648 |R|=657 |B|=9 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.889 I/q^4=0.0988
+[einv 1 3q 3] q=9 seed=22 mode=einv I_RB=288 |R|=135 |B|=27 maxdeg=6 rich(min>=q/4)=0 I/q^3=0.395 I/q^4=0.0439
+[einv 1 3q 3] q=9 seed=23 mode=einv I_RB=333 |R|=198 |B|=18 maxdeg=9 rich(min>=q/4)=0 I/q^3=0.457 I/q^4=0.0508
+[einv 1 3q 3] q=11 seed=21 mode=einv I_RB=385 |R|=165 |B|=33 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.289 I/q^4=0.0263
+[einv 1 3q 3] q=11 seed=22 mode=einv I_RB=319 |R|=88 |B|=55 maxdeg=4 rich(min>=q/4)=0 I/q^3=0.240 I/q^4=0.0218
+[einv 1 3q 3] q=11 seed=23 mode=einv I_RB=539 |R|=22 |B|=330 maxdeg=11 rich(min>=q/4)=0 I/q^3=0.405 I/q^4=0.0368
+[einv 1 3q 3] q=13 seed=21 mode=einv I_RB=754 |R|=26 |B|=455 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.343 I/q^4=0.0264
+[einv 1 3q 3] q=13 seed=22 mode=einv I_RB=481 |R|=39 |B|=195 maxdeg=5 rich(min>=q/4)=0 I/q^3=0.219 I/q^4=0.0168
+[einv 1 3q 3] q=13 seed=23 mode=einv I_RB=741 |R|=442 |B|=26 maxdeg=13 rich(min>=q/4)=0 I/q^3=0.337 I/q^4=0.0259
+[seed2slope T0=3] q=5 seed=1 mode=free I_RB=120 |R|=25 |B|=24 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.960 I/q^4=0.1920
+[seed2slope T0=3] q=5 seed=2 mode=free I_RB=120 |R|=24 |B|=25 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.960 I/q^4=0.1920
+[seed2slope T0=3] q=5 seed=3 mode=free I_RB=125 |R|=14 |B|=64 maxdeg=5 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.2000
+[seed2slope T0=3] q=7 seed=1 mode=free I_RB=336 |R|=48 |B|=50 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.980 I/q^4=0.1399
+[seed2slope T0=3] q=7 seed=2 mode=free I_RB=343 |R|=49 |B|=49 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.1429
+[seed2slope T0=3] q=7 seed=3 mode=free I_RB=336 |R|=49 |B|=48 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.980 I/q^4=0.1399
+[seed2slope T0=3] q=9 seed=1 mode=free I_RB=720 |R|=82 |B|=80 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.988 I/q^4=0.1097
+[seed2slope T0=3] q=9 seed=2 mode=free I_RB=720 |R|=82 |B|=80 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.988 I/q^4=0.1097
+[seed2slope T0=3] q=9 seed=3 mode=free I_RB=720 |R|=80 |B|=81 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.988 I/q^4=0.1097
+[seed2slope T0=3] q=11 seed=1 mode=free I_RB=1331 |R|=121 |B|=121 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.0909
+[seed2slope T0=3] q=11 seed=2 mode=free I_RB=1331 |R|=121 |B|=121 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.0909
+[seed2slope T0=3] q=11 seed=3 mode=free I_RB=1331 |R|=121 |B|=121 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.0909
+[seed2slope T0=3] q=13 seed=1 mode=free I_RB=2197 |R|=169 |B|=169 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.0769
+[seed2slope T0=3] q=13 seed=2 mode=free I_RB=2197 |R|=169 |B|=169 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.0769
+[seed2slope T0=3] q=13 seed=3 mode=free I_RB=2197 |R|=169 |B|=169 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.0769
+[seed2slope T0=6] q=5 seed=11 mode=free I_RB=130 |R|=14 |B|=67 maxdeg=5 rich(min>=q/4)=0 I/q^3=1.040 I/q^4=0.2080
+[seed2slope T0=6] q=5 seed=12 mode=free I_RB=120 |R|=24 |B|=25 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.960 I/q^4=0.1920
+[seed2slope T0=6] q=5 seed=13 mode=free I_RB=120 |R|=24 |B|=25 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.960 I/q^4=0.1920
+[seed2slope T0=6] q=7 seed=11 mode=free I_RB=336 |R|=48 |B|=49 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.980 I/q^4=0.1399
+[seed2slope T0=6] q=7 seed=12 mode=free I_RB=336 |R|=48 |B|=49 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.980 I/q^4=0.1399
+[seed2slope T0=6] q=7 seed=13 mode=free I_RB=336 |R|=48 |B|=49 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.980 I/q^4=0.1399
+[seed2slope T0=6] q=9 seed=11 mode=free I_RB=720 |R|=80 |B|=82 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.988 I/q^4=0.1097
+[seed2slope T0=6] q=9 seed=12 mode=free I_RB=720 |R|=80 |B|=82 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.988 I/q^4=0.1097
+[seed2slope T0=6] q=9 seed=13 mode=free I_RB=720 |R|=80 |B|=81 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.988 I/q^4=0.1097
+[seed2slope T0=6] q=11 seed=11 mode=free I_RB=1320 |R|=120 |B|=122 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.992 I/q^4=0.0902
+[seed2slope T0=6] q=11 seed=12 mode=free I_RB=1320 |R|=121 |B|=120 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.992 I/q^4=0.0902
+[seed2slope T0=6] q=11 seed=13 mode=free I_RB=1320 |R|=122 |B|=120 maxdeg=2 rich(min>=q/4)=0 I/q^3=0.992 I/q^4=0.0902
+[seed2slope T0=6] q=13 seed=11 mode=free I_RB=2197 |R|=169 |B|=169 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.0769
+[seed2slope T0=6] q=13 seed=12 mode=free I_RB=2197 |R|=169 |B|=169 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.0769
+[seed2slope T0=6] q=13 seed=13 mode=free I_RB=2197 |R|=169 |B|=169 maxdeg=2 rich(min>=q/4)=0 I/q^3=1.000 I/q^4=0.0769
+--- batch3: contact c in {0,1}, 300 s
+DONE
+[contact01 q=5 random] inc_contact_5_01.txt seed=1 I_RB=1680 |R|=710 |B|=74 maxdeg=10
+[contact01 q=5 random] inc_contact_5_01.txt seed=2 I_RB=3250 |R|=650 |B|=125 maxdeg=7
+[contact01 q=5 random] inc_contact_5_01.txt seed=3 I_RB=3250 |R|=650 |B|=125 maxdeg=7
+[contact01 q=5 random] inc_contact_5_01.txt seed=4 I_RB=1712 |R|=676 |B|=78 maxdeg=10
+[contact01 q=5 seed-by-c] inc_contact_5_01.txt seed=11 I_RB=1642 |R|=72 |B|=708 maxdeg=10
+[contact01 q=5 seed-by-c] inc_contact_5_01.txt seed=12 I_RB=1647 |R|=742 |B|=69 maxdeg=10
+[contact01 q=5 seed-by-c] inc_contact_5_01.txt seed=13 I_RB=2682 |R|=686 |B|=105 maxdeg=9
+[contact01 q=5 seed-by-c] inc_contact_5_01.txt seed=14 I_RB=1645 |R|=69 |B|=750 maxdeg=10
+[contact01 q=7 random] inc_contact_7_01.txt seed=1 I_RB=5903 |R|=2753 |B|=138 maxdeg=13
+[contact01 q=7 random] inc_contact_7_01.txt seed=2 I_RB=6027 |R|=141 |B|=2766 maxdeg=14
+[contact01 q=7 random] inc_contact_7_01.txt seed=3 I_RB=5972 |R|=136 |B|=2829 maxdeg=14
+[contact01 q=7 random] inc_contact_7_01.txt seed=4 I_RB=5937 |R|=138 |B|=2758 maxdeg=14
+[contact01 q=7 seed-by-c] inc_contact_7_01.txt seed=11 I_RB=5804 |R|=129 |B|=2887 maxdeg=14
+[contact01 q=7 seed-by-c] inc_contact_7_01.txt seed=12 I_RB=5699 |R|=125 |B|=2940 maxdeg=14
+[contact01 q=7 seed-by-c] inc_contact_7_01.txt seed=13 I_RB=5762 |R|=127 |B|=2899 maxdeg=14
+[contact01 q=7 seed-by-c] inc_contact_7_01.txt seed=14 I_RB=5694 |R|=125 |B|=2907 maxdeg=14
+--- batch4: slope fields F_alpha, 300 s (q=9: 400 s)
+DONE
+[F_alpha a2 q=5] inc_falpha_a2_5.txt seed=1 I_RB=1875 |R|=255 |B|=245 maxdeg=4
+[F_alpha a2 q=5] inc_falpha_a2_5.txt seed=2 I_RB=2500 |R|=125 |B|=500 maxdeg=5
+[F_alpha a2 q=5] inc_falpha_a2_5.txt seed=3 I_RB=2500 |R|=125 |B|=500 maxdeg=5
+[F_alpha a2 q=7] inc_falpha_a2_7.txt seed=1 I_RB=14406 |R|=2058 |B|=343 maxdeg=7
+[F_alpha a2 q=7] inc_falpha_a2_7.txt seed=2 I_RB=14406 |R|=2058 |B|=343 maxdeg=7
+[F_alpha a2 q=7] inc_falpha_a2_7.txt seed=3 I_RB=14406 |R|=2058 |B|=343 maxdeg=7
+[F_alpha a2 q=9] inc_falpha_a2_9.txt seed=1 I_RB=52488 |R|=5832 |B|=729 maxdeg=9
+[F_alpha a2 q=9] inc_falpha_a2_9.txt seed=2 I_RB=52488 |R|=729 |B|=5832 maxdeg=9
+[F_alpha a3 q=5] inc_falpha_a3_5.txt seed=1 I_RB=2000 |R|=160 |B|=335 maxdeg=4
+[F_alpha a3 q=5] inc_falpha_a3_5.txt seed=2 I_RB=2000 |R|=335 |B|=160 maxdeg=4
+[F_alpha a3 q=5] inc_falpha_a3_5.txt seed=3 I_RB=2000 |R|=160 |B|=335 maxdeg=4
+[F_alpha a3 q=7] inc_falpha_a3_7.txt seed=1 I_RB=9604 |R|=686 |B|=686 maxdeg=4
+[F_alpha a3 q=7] inc_falpha_a3_7.txt seed=2 I_RB=9604 |R|=686 |B|=686 maxdeg=4
+[F_alpha a3 q=7] inc_falpha_a3_7.txt seed=3 I_RB=9604 |R|=686 |B|=686 maxdeg=4
+[F_alpha ab q=5] inc_falpha_ab_5.txt seed=1 I_RB=1275 |R|=221 |B|=246 maxdeg=5
+[F_alpha ab q=5] inc_falpha_ab_5.txt seed=2 I_RB=1282 |R|=234 |B|=240 maxdeg=5
+[F_alpha ab q=5] inc_falpha_ab_5.txt seed=3 I_RB=1291 |R|=237 |B|=236 maxdeg=5
+[F_alpha ab q=7] inc_falpha_ab_7.txt seed=1 I_RB=4778 |R|=1373 |B|=201 maxdeg=7
+[F_alpha ab q=7] inc_falpha_ab_7.txt seed=2 I_RB=4822 |R|=205 |B|=1373 maxdeg=7
+[F_alpha ab q=7] inc_falpha_ab_7.txt seed=3 I_RB=4882 |R|=206 |B|=1380 maxdeg=7
+[F_alpha b2e q=5] inc_falpha_b2e_5.txt seed=1 I_RB=933 |R|=76 |B|=382 maxdeg=5
+[F_alpha b2e q=5] inc_falpha_b2e_5.txt seed=2 I_RB=931 |R|=77 |B|=377 maxdeg=5
+[F_alpha b2e q=5] inc_falpha_b2e_5.txt seed=3 I_RB=938 |R|=353 |B|=82 maxdeg=5
+[F_alpha b2e q=7] inc_falpha_b2e_7.txt seed=1 I_RB=3943 |R|=170 |B|=1433 maxdeg=7
+[F_alpha b2e q=7] inc_falpha_b2e_7.txt seed=2 I_RB=4017 |R|=177 |B|=1382 maxdeg=7
+[F_alpha b2e q=7] inc_falpha_b2e_7.txt seed=3 I_RB=3946 |R|=1397 |B|=174 maxdeg=7
+[F_alpha const q=5] inc_falpha_const_5.txt seed=1 I_RB=580 |R|=178 |B|=267 maxdeg=5
+[F_alpha const q=5] inc_falpha_const_5.txt seed=2 I_RB=604 |R|=189 |B|=268 maxdeg=5
+[F_alpha const q=5] inc_falpha_const_5.txt seed=3 I_RB=579 |R|=345 |B|=131 maxdeg=5
+[F_alpha const q=7] inc_falpha_const_7.txt seed=1 I_RB=1913 |R|=533 |B|=1153 maxdeg=7
+[F_alpha const q=7] inc_falpha_const_7.txt seed=2 I_RB=1887 |R|=272 |B|=1344 maxdeg=7
+[F_alpha const q=7] inc_falpha_const_7.txt seed=3 I_RB=1932 |R|=1152 |B|=499 maxdeg=7
+[F_alpha random q=5] inc_falpha_random_5.txt seed=1 I_RB=1184 |R|=343 |B|=100 maxdeg=5
+[F_alpha random q=5] inc_falpha_random_5.txt seed=2 I_RB=1243 |R|=308 |B|=114 maxdeg=5
+[F_alpha random q=5] inc_falpha_random_5.txt seed=3 I_RB=1188 |R|=111 |B|=310 maxdeg=5
+[F_alpha random q=7] inc_falpha_random_7.txt seed=1 I_RB=4283 |R|=1452 |B|=176 maxdeg=7
+[F_alpha random q=7] inc_falpha_random_7.txt seed=2 I_RB=4322 |R|=178 |B|=1443 maxdeg=7
+[F_alpha random q=7] inc_falpha_random_7.txt seed=3 I_RB=4305 |R|=182 |B|=1419 maxdeg=7
+[F_alpha random q=9] inc_falpha_random_9.txt seed=1 I_RB=10944 |R|=286 |B|=3899 maxdeg=9
+[F_alpha random q=9] inc_falpha_random_9.txt seed=2 I_RB=11018 |R|=3819 |B|=295 maxdeg=9

@@ -1,0 +1,6 @@
+base 46 final 772 q=7 nlines=772 max_in_complex=188 frac=0.2435 n_maximizers=1
+base 46 final 777 q=7 nlines=777 max_in_complex=190 frac=0.2445 n_maximizers=1
+base 763 final 812 q=7 nlines=812 max_in_complex=717 frac=0.8830 n_maximizers=1
+base 763 final 814 q=7 nlines=814 max_in_complex=717 frac=0.8808 n_maximizers=1
+base 1193 final 1193 q=7 nlines=1193 max_in_complex=1147 frac=0.9614 n_maximizers=1
+base 1193 final 1193 q=7 nlines=1193 max_in_complex=1147 frac=0.9614 n_maximizers=1

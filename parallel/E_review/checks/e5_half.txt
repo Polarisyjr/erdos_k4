@@ -1,0 +1,5 @@
+q=5: |V|=80 |U|=40 (ratio 0.500); edges of G_X total=80 (two-time 0); edges inside U = 0; degenerate quads=0
+q=7: |V|=252 |U|=126 (ratio 0.500); edges of G_X total=504 (two-time 0); edges inside U = 0; degenerate quads=0
+q=9: |V|=576 |U|=288 (ratio 0.500); edges of G_X total=1728 (two-time 0); edges inside U = 0; degenerate quads=0
+q=11: |V|=1100 |U|=550 (ratio 0.500); edges of G_X total=4400 (two-time 0); edges inside U = 0; degenerate quads=0
+q=13: |V|=1872 |U|=936 (ratio 0.500); edges of G_X total=9360 (two-time 0); edges inside U = 0; degenerate quads=0

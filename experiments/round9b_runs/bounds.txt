@@ -1,0 +1,113 @@
+=== round9b_bounds.py ===
+--- K1  two-slice block formula (every 7th line, three time pairs)
+   q=5 alpha=rand : mismatches = 0
+   q=5 alpha=a2   : mismatches = 0
+   q=5 alpha=b2   : mismatches = 0
+   q=7 alpha=rand : mismatches = 0
+   q=7 alpha=a2   : mismatches = 0
+   q=7 alpha=b2   : mismatches = 0
+   q=9 alpha=rand : mismatches = 0
+   q=9 alpha=a2   : mismatches = 0
+   q=9 alpha=b2   : mismatches = 0
+--- K2  Theorem A bound  sum_t min_u q*S[t,u]  (S = sum_g sum_{y1<y2} |D|), and |D| histogram
+        columns: alpha, q, bound/q^6, bound/(q^4(q-1)/2), mean|D|/q, |D|-histogram {size: count}
+   const  q= 5: bound/q^6=0.0800  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.200  {1: 1000}
+   e      q= 5: bound/q^6=0.0800  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.200  {1: 1000}
+   k2     q= 5: bound/q^6=0.2400  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.600  {3: 1000}
+   twoval q= 5: bound/q^6=0.1984  bound/(q^4(q-1)/2)=  2.480  mean|D|/q=0.513  {1: 26, 2: 384, 3: 590}
+   a2     q= 5: bound/q^6=0.4000  bound/(q^4(q-1)/2)=  5.000  mean|D|/q=1.000  {5: 1000}
+   a3     q= 5: bound/q^6=0.2400  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.600  {3: 1000}
+   fa     q= 5: bound/q^6=0.3200  bound/(q^4(q-1)/2)=  4.000  mean|D|/q=0.800  {3: 500, 5: 500}
+   b2     q= 5: bound/q^6=0.0800  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.680  {1: 400, 5: 600}
+   a2e    q= 5: bound/q^6=0.4000  bound/(q^4(q-1)/2)=  5.000  mean|D|/q=1.000  {5: 1000}
+   a2p    q= 5: bound/q^6=0.3459  bound/(q^4(q-1)/2)=  4.324  mean|D|/q=0.872  {3: 88, 4: 463, 5: 449}
+   rand   q= 5: bound/q^6=0.2624  bound/(q^4(q-1)/2)=  3.280  mean|D|/q=0.676  {1: 1, 2: 101, 3: 452, 4: 408, 5: 38}
+   const  q= 7: bound/q^6=0.0612  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.143  {1: 6174}
+   e      q= 7: bound/q^6=0.0612  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.143  {1: 6174}
+   k2     q= 7: bound/q^6=0.1837  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.429  {3: 6174}
+   twoval q= 7: bound/q^6=0.1651  bound/(q^4(q-1)/2)=  2.697  mean|D|/q=0.390  {1: 49, 2: 1560, 3: 4565}
+   a2     q= 7: bound/q^6=0.4286  bound/(q^4(q-1)/2)=  7.000  mean|D|/q=1.000  {7: 6174}
+   a3     q= 7: bound/q^6=0.2449  bound/(q^4(q-1)/2)=  4.000  mean|D|/q=0.571  {4: 6174}
+   fa     q= 7: bound/q^6=0.3061  bound/(q^4(q-1)/2)=  5.000  mean|D|/q=0.714  {5: 6174}
+   b2     q= 7: bound/q^6=0.0612  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.755  {1: 1764, 7: 4410}
+   a2e    q= 7: bound/q^6=0.4286  bound/(q^4(q-1)/2)=  7.000  mean|D|/q=1.000  {7: 6174}
+   a2p    q= 7: bound/q^6=0.3797  bound/(q^4(q-1)/2)=  6.201  mean|D|/q=0.891  {3: 1, 4: 73, 5: 839, 6: 2831, 7: 2430}
+   rand   q= 7: bound/q^6=0.2803  bound/(q^4(q-1)/2)=  4.578  mean|D|/q=0.663  {2: 18, 3: 438, 4: 2171, 5: 2698, 6: 814, 7: 35}
+   const  q= 9: bound/q^6=0.0494  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.111  {1: 23328}
+   e      q= 9: bound/q^6=0.0494  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.111  {1: 23328}
+   k2     q= 9: bound/q^6=0.1481  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.333  {3: 23328}
+   twoval q= 9: bound/q^6=0.1389  bound/(q^4(q-1)/2)=  2.812  mean|D|/q=0.318  {1: 40, 2: 3203, 3: 20085}
+   a2     q= 9: bound/q^6=0.4444  bound/(q^4(q-1)/2)=  9.000  mean|D|/q=1.000  {9: 23328}
+   a3     q= 9: bound/q^6=0.0494  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.111  {1: 23328}
+   fa     q= 9: bound/q^6=0.2840  bound/(q^4(q-1)/2)=  5.750  mean|D|/q=0.639  {5: 11664, 6: 5832, 7: 5832}
+   b2     q= 9: bound/q^6=0.0494  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.802  {1: 5184, 9: 18144}
+   a2e    q= 9: bound/q^6=0.4444  bound/(q^4(q-1)/2)=  9.000  mean|D|/q=1.000  {9: 23328}
+   a2p    q= 9: bound/q^6=0.3836  bound/(q^4(q-1)/2)=  7.768  mean|D|/q=0.867  {4: 6, 5: 172, 6: 1675, 7: 6328, 8: 9451, 9: 5696}
+   rand   q= 9: bound/q^6=0.2867  bound/(q^4(q-1)/2)=  5.806  mean|D|/q=0.653  min=2 max=9 (#|D|=1: 0/23328)
+   norm   q= 9: bound/q^6=0.1481  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.333  {3: 23328}
+   const  q=11: bound/q^6=0.0413  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.091  {1: 66550}
+   e      q=11: bound/q^6=0.0413  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.091  {1: 66550}
+   k2     q=11: bound/q^6=0.1240  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.273  {3: 66550}
+   twoval q=11: bound/q^6=0.1188  bound/(q^4(q-1)/2)=  2.875  mean|D|/q=0.265  {1: 37, 2: 5894, 3: 60619}
+   a2     q=11: bound/q^6=0.4545  bound/(q^4(q-1)/2)= 11.000  mean|D|/q=1.000  {11: 66550}
+   a3     q=11: bound/q^6=0.2479  bound/(q^4(q-1)/2)=  6.000  mean|D|/q=0.545  {6: 66550}
+   fa     q=11: bound/q^6=0.2727  bound/(q^4(q-1)/2)=  6.600  mean|D|/q=0.600  {5: 13310, 6: 13310, 7: 26620, 8: 13310}
+   b2     q=11: bound/q^6=0.0413  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.835  {1: 12100, 11: 54450}
+   a2e    q=11: bound/q^6=0.4545  bound/(q^4(q-1)/2)= 11.000  mean|D|/q=1.000  {11: 66550}
+   a2p    q=11: bound/q^6=0.3914  bound/(q^4(q-1)/2)=  9.471  mean|D|/q=0.864  min=5 max=11 (#|D|=1: 0/66550)
+   rand   q=11: bound/q^6=0.2925  bound/(q^4(q-1)/2)=  7.079  mean|D|/q=0.650  min=3 max=11 (#|D|=1: 0/66550)
+   const  q=13: bound/q^6=0.0355  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.077  {1: 158184}
+   e      q=13: bound/q^6=0.0355  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.077  {1: 158184}
+   k2     q=13: bound/q^6=0.1065  bound/(q^4(q-1)/2)=  3.000  mean|D|/q=0.231  {3: 158184}
+   twoval q=13: bound/q^6=0.1043  bound/(q^4(q-1)/2)=  2.937  mean|D|/q=0.227  {1: 22, 2: 7349, 3: 150813}
+   a2     q=13: bound/q^6=0.4615  bound/(q^4(q-1)/2)= 13.000  mean|D|/q=1.000  {13: 158184}
+   a3     q=13: bound/q^6=0.2485  bound/(q^4(q-1)/2)=  7.000  mean|D|/q=0.538  {7: 158184}
+   fa     q=13: bound/q^6=0.2899  bound/(q^4(q-1)/2)=  8.167  mean|D|/q=0.628  {6: 26364, 7: 26364, 8: 52728, 9: 26364, 11: 26364}
+   b2     q=13: bound/q^6=0.0355  bound/(q^4(q-1)/2)=  1.000  mean|D|/q=0.858  {1: 24336, 13: 133848}
+   a2e    q=13: bound/q^6=0.4615  bound/(q^4(q-1)/2)= 13.000  mean|D|/q=1.000  {13: 158184}
+   a2p    q=13: bound/q^6=0.3954  bound/(q^4(q-1)/2)= 11.138  mean|D|/q=0.859  min=6 max=13 (#|D|=1: 0/158184)
+   rand   q=13: bound/q^6=0.2958  bound/(q^4(q-1)/2)=  8.331  mean|D|/q=0.646  min=4 max=13 (#|D|=1: 0/158184)
+--- K3  block-separable alpha  <=>  F_p-affine alpha
+   q=5: kernel dim of sampled separability system = 4; F_p-affine basis size = 4; violations of affine basis on 3000 fresh conditions = 0
+   q=7: kernel dim of sampled separability system = 4; F_p-affine basis size = 4; violations of affine basis on 3000 fresh conditions = 0
+   q=9: kernel dim of sampled separability system = 7; F_p-affine basis size = 7; violations of affine basis on 3000 fresh conditions = 0
+--- K4  Theorem B (pigeonhole with voltage images): bound/q^6
+   q=5 alpha=const: bound/q^6 = 0.1200
+   q=5 alpha=e    : bound/q^6 = 0.3200
+   q=5 alpha=k2   : bound/q^6 = 0.3200
+   q=5 alpha=a2   : bound/q^6 = 0.3000
+   q=5 alpha=a3   : bound/q^6 = 0.3200
+   q=5 alpha=rand : bound/q^6 = 0.3114
+   q=7 alpha=const: bound/q^6 = 0.0816
+   q=7 alpha=e    : bound/q^6 = 0.3673
+   q=7 alpha=k2   : bound/q^6 = 0.2755
+   q=7 alpha=a2   : bound/q^6 = 0.2857
+   q=7 alpha=a3   : bound/q^6 = 0.3163
+   q=7 alpha=rand : bound/q^6 = 0.3154
+--- K5  star example alpha = 1 on the Wenger star of the origin, 0 elsewhere (lifts X0 of the origin)
+   q=5: per lift X0: (#X3 off time 0 with W>=2, #X3 at time 0 with W>=2, values of W there) = [(0, 16, (5,))];  (q-1)^2 = 16
+   q=7: per lift X0: (#X3 off time 0 with W>=2, #X3 at time 0 with W>=2, values of W there) = [(0, 36, (7,))];  (q-1)^2 = 36
+--- K6  Theorem C on search colourings: sum_X0 |U_X0| = 2(q-1) I_RB and U_X0 independent
+        (all-collisions must be 0 for 2+2-free colourings; same-star-colour collisions must be 0 for
+         RRBB-free colourings: Theorem C' gives I_RB <= (1/(q-1)) sum_X0 alpha(G_X0) in that case)
+   a2     q=5 mode=22  : I_RB=2500  sum|U_X0|=20000  2(q-1)I_RB=20000  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=2.000
+   a2     q=5 mode=pair: I_RB=2240  sum|U_X0|=17920  2(q-1)I_RB=17920  all-collisions=4556  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=1.792
+   a2     q=7 mode=22  : I_RB=14406  sum|U_X0|=172872  2(q-1)I_RB=172872  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=2.000
+   a2     q=7 mode=pair: I_RB=9030  sum|U_X0|=108360  2(q-1)I_RB=108360  all-collisions=22392  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.833  mean|U_X0|/(q-1)^2=1.254
+   a3     q=5 mode=22  : I_RB=2050  sum|U_X0|=16400  2(q-1)I_RB=16400  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=1.640
+   a3     q=5 mode=pair: I_RB=3750  sum|U_X0|=30000  2(q-1)I_RB=30000  all-collisions=11816  same-star-colour collisions=0  max|U_X0|/(q-1)^2=3.312  mean|U_X0|/(q-1)^2=3.000
+   a3     q=7 mode=22  : I_RB=9604  sum|U_X0|=115248  2(q-1)I_RB=115248  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.333  mean|U_X0|/(q-1)^2=1.333
+   a3     q=7 mode=pair: I_RB=20237  sum|U_X0|=242844  2(q-1)I_RB=242844  all-collisions=148176  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.889  mean|U_X0|/(q-1)^2=2.810
+   const  q=5 mode=22  : I_RB=594  sum|U_X0|=4752  2(q-1)I_RB=4752  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=0.875  mean|U_X0|/(q-1)^2=0.475
+   const  q=5 mode=pair: I_RB=2180  sum|U_X0|=17440  2(q-1)I_RB=17440  all-collisions=19572  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=1.744
+   const  q=7 mode=22  : I_RB=1864  sum|U_X0|=22368  2(q-1)I_RB=22368  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=0.722  mean|U_X0|/(q-1)^2=0.259
+   const  q=7 mode=pair: I_RB=8904  sum|U_X0|=106848  2(q-1)I_RB=106848  all-collisions=143100  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.806  mean|U_X0|/(q-1)^2=1.236
+   fa1    q=5 mode=22  : I_RB=2050  sum|U_X0|=16400  2(q-1)I_RB=16400  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=1.640
+   fa1    q=7 mode=22  : I_RB=9604  sum|U_X0|=115248  2(q-1)I_RB=115248  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.333  mean|U_X0|/(q-1)^2=1.333
+   k2     q=5 mode=22  : I_RB=2500  sum|U_X0|=20000  2(q-1)I_RB=20000  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=2.000
+   k2     q=7 mode=22  : I_RB=14406  sum|U_X0|=172872  2(q-1)I_RB=172872  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.000  mean|U_X0|/(q-1)^2=2.000
+   rand1  q=5 mode=22  : I_RB=1201  sum|U_X0|=9608  2(q-1)I_RB=9608  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.812  mean|U_X0|/(q-1)^2=0.961
+   rand1  q=5 mode=pair: I_RB=1944  sum|U_X0|=15552  2(q-1)I_RB=15552  all-collisions=3440  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.562  mean|U_X0|/(q-1)^2=1.555
+   rand1  q=7 mode=22  : I_RB=4150  sum|U_X0|=49800  2(q-1)I_RB=49800  all-collisions=0  same-star-colour collisions=0  max|U_X0|/(q-1)^2=1.333  mean|U_X0|/(q-1)^2=0.576
+   rand1  q=7 mode=pair: I_RB=8811  sum|U_X0|=105732  2(q-1)I_RB=105732  all-collisions=21544  same-star-colour collisions=0  max|U_X0|/(q-1)^2=2.222  mean|U_X0|/(q-1)^2=1.223
+done in 21.1s

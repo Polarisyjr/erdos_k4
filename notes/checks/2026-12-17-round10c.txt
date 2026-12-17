@@ -1,0 +1,144 @@
+# round10c referee checks (2026-12-17). Scripts: experiments/round10c_common.py, round10c_wenger.py, round10c_slope.py, round10c_v5.py, round10c_v5deg.py
+# All code written from scratch; no import of authors' scripts. Python 3.8 + numpy 1.17.
+
+## python3 experiments/round10c_wenger.py
+=== round10c: item 1 (round8 Lemma 2.1) ===
+[L2.1] Wenger q=3: lines=27 triangles=0 quadrilaterals=81
+[L2.1] Wenger q=3: 20 greedy 2+2-free colourings: max mixed 2-paths per pair = 1, violations = 0  (0.0s)
+[L2.1] Wenger q=3: contrapositive: 13 pairs of mixed 2-paths with common endpoints, non-genuine-2+2 = 0
+[L2.1] Wenger q=5: lines=125 triangles=0 quadrilaterals=12500
+[L2.1] Wenger q=5: 8 greedy 2+2-free colourings: max mixed 2-paths per pair = 1, violations = 0  (0.7s)
+[L2.1] Wenger q=5: contrapositive: 2435 pairs of mixed 2-paths with common endpoints, non-genuine-2+2 = 0
+[L2.1] F_alpha random q=3: lines=81 triangles=0 quadrilaterals=60
+[L2.1] F_alpha random q=3: 6 greedy 2+2-free colourings: max mixed 2-paths per pair = 1, violations = 0  (0.0s)
+[L2.1] F_alpha random q=3: contrapositive: 11 pairs of mixed 2-paths with common endpoints, non-genuine-2+2 = 0
+[L2.1 neg. control] AG(2,3) (triangles=72): max mixed paths per pair in 2+2-free colourings = 2 (lemma needs triangle-free)
+[N2] q=3: N2 = 216, formula q^3(q+1)(q-1)^2/2 = 216, match=True
+[N2] q=5: N2 = 6000, formula q^3(q+1)(q-1)^2/2 = 6000, match=True
+[N2] q=7: N2 = 49392, formula q^3(q+1)(q-1)^2/2 = 49392, match=True
+=== round10c: item 2 (round9a) ===
+[9a L2.1] q=3: intersect <=> difference in Q : mismatches = 0
+[9a L2.2] q=3: max |hat1_Q - formula| = 2.07e-15; max nontrivial |hat1_Q| = 3.0000 (q=3)
+[9a L2.1] q=5: intersect <=> difference in Q : mismatches = 0
+[9a L2.2] q=5: max |hat1_Q - formula| = 3.64e-15; max nontrivial |hat1_Q| = 5.0000 (q=5)
+[9a L2.1] q=7: intersect <=> difference in Q : mismatches = 0
+[9a L2.2] q=7: max |hat1_Q - formula| = 4.05e-15; max nontrivial |hat1_Q| = 7.0000 (q=7)
+[9a L2.2] q=9: max |hat1_Q - formula| = 1.87e-14; max nontrivial |hat1_Q| = 9.0000 (q=9)
+[9a L2.2] q=11: max |hat1_Q - formula| = 3.56e-14; max nontrivial |hat1_Q| = 11.0000 (q=11)
+[9a L2.2] q=13: max |hat1_Q - formula| = 3.57e-14; max nontrivial |hat1_Q| = 13.0000 (q=13)
+[9a T3.2] q=5: quadrilaterals=12500 (0.4s)
+  seed=0 kind=0 theta=1 |S|=36 |R|=16 |B|=30 T=360 (T==spectral form: True) lowerSpec=-254.5 lower(3.2)=-360.1 upper=1783.0 | (a)=127<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=0 kind=0 theta=2 |S|=5 |R|=16 |B|=30 T=20 (T==spectral form: True) lowerSpec=-34.0 lower(3.2)=-34.0 upper=112.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=1 kind=1 theta=1 |S|=34 |R|=29 |B|=15 T=375 (T==spectral form: True) lowerSpec=-224.8 lower(3.2)=-367.5 upper=1683.0 | (a)=118<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=1 kind=1 theta=2 |S|=5 |R|=29 |B|=15 T=30 (T==spectral form: True) lowerSpec=-37.2 lower(3.2)=-46.5 upper=137.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=2 kind=2 theta=1 |S|=34 |R|=18 |B|=25 T=293 (T==spectral form: True) lowerSpec=-256.1 lower(3.2)=-332.5 upper=1613.0 | (a)=102<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=3 kind=0 theta=1 |S|=42 |R|=18 |B|=32 T=465 (T==spectral form: True) lowerSpec=-261.8 lower(3.2)=-422.8 upper=2292.0 | (a)=164<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=3 kind=0 theta=2 |S|=5 |R|=18 |B|=32 T=20 (T==spectral form: True) lowerSpec=-34.0 lower(3.2)=-34.0 upper=112.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=4 kind=1 theta=1 |S|=35 |R|=19 |B|=21 T=398 (T==spectral form: True) lowerSpec=-252.7 lower(3.2)=-391.5 upper=1787.5 | (a)=139<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=4 kind=1 theta=2 |S|=5 |R|=19 |B|=21 T=30 (T==spectral form: True) lowerSpec=-37.2 lower(3.2)=-46.5 upper=137.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=5 kind=2 theta=1 |S|=32 |R|=33 |B|=13 T=278 (T==spectral form: True) lowerSpec=-238.2 lower(3.2)=-306.2 upper=1452.0 | (a)=99<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+[9a T3.2] q=7: quadrilaterals=280917 (9.9s)
+  seed=0 kind=0 theta=1 |S|=72 |R|=31 |B|=50 T=1039 (T==spectral form: True) lowerSpec=-916.5 lower(3.2)=-1241.2 upper=6344.0 | (a)=423<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=0 kind=0 theta=2 |S|=7 |R|=31 |B|=50 T=63 (T==spectral form: True) lowerSpec=-93.0 lower(3.2)=-123.0 upper=318.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=0 kind=0 theta=3 |S|=7 |R|=31 |B|=50 T=63 (T==spectral form: True) lowerSpec=-93.0 lower(3.2)=-93.0 upper=318.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=1 kind=1 theta=1 |S|=60 |R|=45 |B|=26 T=883 (T==spectral form: True) lowerSpec=-701.9 lower(3.2)=-1092.2 upper=4866.0 | (a)=302<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=1 kind=1 theta=2 |S|=7 |R|=45 |B|=26 T=84 (T==spectral form: True) lowerSpec=-97.7 lower(3.2)=-147.5 upper=367.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=1 kind=1 theta=3 |S|=7 |R|=45 |B|=26 T=84 (T==spectral form: True) lowerSpec=-97.7 lower(3.2)=-117.5 upper=367.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=2 kind=2 theta=1 |S|=71 |R|=83 |B|=18 T=1091 (T==spectral form: True) lowerSpec=-949.4 lower(3.2)=-1426.7 upper=6608.5 | (a)=423<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=3 kind=0 theta=1 |S|=70 |R|=49 |B|=30 T=971 (T==spectral form: True) lowerSpec=-848.4 lower(3.2)=-1178.0 upper=6006.0 | (a)=384<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=3 kind=0 theta=2 |S|=7 |R|=49 |B|=30 T=63 (T==spectral form: True) lowerSpec=-93.0 lower(3.2)=-123.0 upper=318.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=3 kind=0 theta=3 |S|=7 |R|=49 |B|=30 T=63 (T==spectral form: True) lowerSpec=-93.0 lower(3.2)=-93.0 upper=318.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=4 kind=1 theta=1 |S|=68 |R|=52 |B|=25 T=1036 (T==spectral form: True) lowerSpec=-761.2 lower(3.2)=-1204.8 upper=5854.0 | (a)=365<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=4 kind=1 theta=2 |S|=7 |R|=52 |B|=25 T=84 (T==spectral form: True) lowerSpec=-97.7 lower(3.2)=-147.5 upper=367.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=4 kind=1 theta=3 |S|=7 |R|=52 |B|=25 T=84 (T==spectral form: True) lowerSpec=-97.7 lower(3.2)=-117.5 upper=367.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=5 kind=2 theta=1 |S|=78 |R|=32 |B|=40 T=960 (T==spectral form: True) lowerSpec=-919.8 lower(3.2)=-1197.5 upper=6927.0 | (a)=428<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+  seed=5 kind=2 theta=2 |S|=1 |R|=32 |B|=40 T=4 (T==spectral form: True) lowerSpec=-13.5 lower(3.2)=-13.5 upper=28.5 | (a)=0<=C(|S|,2) True; (b),(c) ok True; L3.1 identity True, bound True, triple-count True, Lambda True; chain lower<=T<=upper: True
+
+## python3 experiments/round10c_slope.py
+=== round10c: item 3 (round9b) ===
+[C1] q=5: |V|=80 (q(q-1)^2=80); v->Lbar injective True, disjoint from star True, formula True; #cliques=16 (=(q-1)^2: True), sizes={5}, within-clique complete & x4 const & s distinct: True
+[C1] q=5: edges=400 formula q(q-1)^2(q^2-4q+5)/2=400; two-time=160 (=(q-1)^2 C(q,2)=160); four-time=240 (=240); clique pairs with edges=48 (=(q-1)^2(q-2)(q-3)/2=48); all perfect matchings: True; edges between same-star-time cliques: 0; fraction=0.5000 vs (q-3)/(q-1)=0.5000
+[C1] q=7: |V|=252 (q(q-1)^2=252); v->Lbar injective True, disjoint from star True, formula True; #cliques=36 (=(q-1)^2: True), sizes={7}, within-clique complete & x4 const & s distinct: True
+[C1] q=7: edges=3276 formula q(q-1)^2(q^2-4q+5)/2=3276; two-time=756 (=(q-1)^2 C(q,2)=756); four-time=2520 (=2520); clique pairs with edges=360 (=(q-1)^2(q-2)(q-3)/2=360); all perfect matchings: True; edges between same-star-time cliques: 0; fraction=0.6667 vs (q-3)/(q-1)=0.6667
+[C1] q=11: |V|=1100 (q(q-1)^2=1100); v->Lbar injective True, disjoint from star True, formula True; #cliques=100 (=(q-1)^2: True), sizes={11}, within-clique complete & x4 const & s distinct: True
+[C1] q=11: edges=45100 formula q(q-1)^2(q^2-4q+5)/2=45100; two-time=5500 (=(q-1)^2 C(q,2)=5500); four-time=39600 (=39600); clique pairs with edges=3600 (=(q-1)^2(q-2)(q-3)/2=3600); all perfect matchings: True; edges between same-star-time cliques: 0; fraction=0.8000 vs (q-3)/(q-1)=0.8000
+[C/D label model] q=5 alpha=a^2: 40 base points, mismatches (edge sets or C(d) identity) = 0
+[C/D label model] q=5 alpha=two-valued: 40 base points, mismatches (edge sets or C(d) identity) = 0
+[C/D label model] q=5 alpha=random: 40 base points, mismatches (edge sets or C(d) identity) = 0
+[C/D label model] q=5 alpha=random: 40 base points, mismatches (edge sets or C(d) identity) = 0
+[C/D label model] q=7 alpha=a^2: 15 base points, mismatches (edge sets or C(d) identity) = 0
+[C/D label model] q=7 alpha=two-valued: 15 base points, mismatches (edge sets or C(d) identity) = 0
+[C/D label model] q=7 alpha=random: 15 base points, mismatches (edge sets or C(d) identity) = 0
+[F_alpha] q=5 alpha=a^2: lines=625 triangles=0 quadrilaterals=12500 (1.1s)
+[Thm A] q=5 alpha=a^2: geometric #(time-u pairs with common time-t neighbour) == q*S(t,u) for all t!=u: True
+   colouring 0: |R|=121 |B|=177 I_RB=568; max mixed paths/pair=1; Thm A violations=0; sum|U_X0|=4544 vs 2(q-1)I=4544; U independent violations=0
+   colouring 1: |R|=153 |B|=136 I_RB=578; max mixed paths/pair=1; Thm A violations=0; sum|U_X0|=4624 vs 2(q-1)I=4624; U independent violations=0
+[F_alpha] q=5 alpha=random: lines=625 triangles=0 quadrilaterals=12450 (1.1s)
+[Thm A] q=5 alpha=random: geometric #(time-u pairs with common time-t neighbour) == q*S(t,u) for all t!=u: True
+   colouring 0: |R|=268 |B|=79 I_RB=590; max mixed paths/pair=1; Thm A violations=0; sum|U_X0|=4720 vs 2(q-1)I=4720; U independent violations=0
+   colouring 1: |R|=70 |B|=292 I_RB=546; max mixed paths/pair=1; Thm A violations=0; sum|U_X0|=4368 vs 2(q-1)I=4368; U independent violations=0
+[F_alpha] q=5 alpha=two-valued: lines=625 triangles=0 quadrilaterals=15360 (1.2s)
+[Thm A] q=5 alpha=two-valued: geometric #(time-u pairs with common time-t neighbour) == q*S(t,u) for all t!=u: True
+   colouring 0: |R|=132 |B|=143 I_RB=506; max mixed paths/pair=1; Thm A violations=0; sum|U_X0|=4048 vs 2(q-1)I=4048; U independent violations=0
+   colouring 1: |R|=71 |B|=292 I_RB=529; max mixed paths/pair=1; Thm A violations=0; sum|U_X0|=4232 vs 2(q-1)I=4232; U independent violations=0
+[F_alpha] q=7 random alpha: triangles = 0
+[A1] q=5 u0=0: max |D| over the blocks used = 3, |A-A| = 3, ok=True
+[A1] q=5 u0=4: max |D| over the blocks used = 3, |A-A| = 3, ok=True
+[A1] q=5 u0=4: max |D| over the blocks used = 3, |A-A| = 3, ok=True
+[A1] q=7 u0=2: max |D| over the blocks used = 3, |A-A| = 3, ok=True
+[A1] q=7 u0=5: max |D| over the blocks used = 3, |A-A| = 3, ok=True
+[A1] q=7 u0=4: max |D| over the blocks used = 3, |A-A| = 3, ok=True
+[A3] q=5: solution space of all-blocks-separable system has dimension 4 (F_p-affine: 3r+1 = 4)
+[A3] q=7: solution space of all-blocks-separable system has dimension 4 (F_p-affine: 3r+1 = 4)
+
+## python3 experiments/round10c_v5.py
+=== round10c: item 4 (round6 v5) ===
+[v5 L3.1] q=5: max|lambda| nontrivial = 2.0000 <= 2sqrt(q)+1 = 5.4721: True; min lambda = -2.0000; max|S_a,chi| = 2.9021 <= 2sqrt(q) = 4.4721: True; identity (3.2) err 9.1e-16; boundary formula err 5.2e-16; Hoffman (3.4) = 14.65 < 2q^1.5 = 22.36
+[v5 L3.1] q=7: max|lambda| nontrivial = 3.6301 <= 2sqrt(q)+1 = 6.2915: True; min lambda = -3.4438; max|S_a,chi| = 4.6301 <= 2sqrt(q) = 5.2915: True; identity (3.2) err 8.5e-15; boundary formula err 4.4e-15; Hoffman (3.4) = 25.68 < 2q^1.5 = 37.04
+[v5 L3.1] q=9: max|lambda| nontrivial = 5.0781 <= 2sqrt(q)+1 = 7.0000: True; min lambda = -5.0781; max|S_a,chi| = 5.4641 <= 2sqrt(q) = 6.0000: True; identity (3.2) err 8.9e-15; boundary formula err 3.6e-15; Hoffman (3.4) = 38.77 < 2q^1.5 = 54.00
+[v5 L3.1] q=11: max|lambda| nontrivial = 6.4863 <= 2sqrt(q)+1 = 7.6332: True; min lambda = -6.4863; max|S_a,chi| = 5.7170 <= 2sqrt(q) = 6.6332: True; identity (3.2) err 1.3e-14; boundary formula err 7.5e-15; Hoffman (3.4) = 53.71 < 2q^1.5 = 72.97
+[v5 L3.1] q=13: max|lambda| nontrivial = 7.1186 <= 2sqrt(q)+1 = 8.2111: True; min lambda = -7.1186; max|S_a,chi| = 6.9296 <= 2sqrt(q) = 7.2111: True; identity (3.2) err 5.2e-14; boundary formula err 2.5e-14; Hoffman (3.4) = 70.34 < 2q^1.5 = 93.74
+[v5 L3.1] q=17: max|lambda| nontrivial = 8.4206 <= 2sqrt(q)+1 = 9.2462: True; min lambda = -8.4206; max|S_a,chi| = 8.1478 <= 2sqrt(q) = 8.2462: True; identity (3.2) err 6.0e-14; boundary formula err 2.9e-14; Hoffman (3.4) = 108.19 < 2q^1.5 = 140.19
+[v5 L3.1] q=19: max|lambda| nontrivial = 9.1342 <= 2sqrt(q)+1 = 9.7178: True; min lambda = -9.1342; max|S_a,chi| = 8.6770 <= 2sqrt(q) = 8.7178: True; identity (3.2) err 8.8e-14; boundary formula err 2.0e-14; Hoffman (3.4) = 129.23 < 2q^1.5 = 165.64
+[v5 L3.1] q=23: max|lambda| nontrivial = 9.9160 <= 2sqrt(q)+1 = 10.5917: True; min lambda = -9.9160; max|S_a,chi| = 9.3272 <= 2sqrt(q) = 9.5917: True; identity (3.2) err 1.3e-13; boundary formula err 4.8e-14; Hoffman (3.4) = 175.19 < 2q^1.5 = 220.61
+[v5 L3.1] q=25: max|lambda| nontrivial = 10.8113 <= 2sqrt(q)+1 = 11.0000: True; min lambda = -10.8113; max|S_a,chi| = 9.9692 <= 2sqrt(q) = 10.0000: True; identity (3.2) err 1.7e-13; boundary formula err 6.6e-14; Hoffman (3.4) = 200.00 < 2q^1.5 = 250.00
+[v5 L3.1] q=27: max|lambda| nontrivial = 10.3888 <= 2sqrt(q)+1 = 11.3923: True; min lambda = -10.3888; max|S_a,chi| = 9.9334 <= 2sqrt(q) = 10.3923: True; identity (3.2) err 1.3e-13; boundary formula err 3.4e-14; Hoffman (3.4) = 225.96 < 2q^1.5 = 280.59
+[v5 L3.1] q=29: max|lambda| nontrivial = 11.3965 <= 2sqrt(q)+1 = 11.7703: True; min lambda = -11.3965; max|S_a,chi| = 10.6855 <= 2sqrt(q) = 10.7703: True; identity (3.2) err 2.5e-13; boundary formula err 1.1e-13; Hoffman (3.4) = 253.04 < 2q^1.5 = 312.34
+[v5 L3.1] q=31: max|lambda| nontrivial = 12.1124 <= 2sqrt(q)+1 = 12.1355: True; min lambda = -12.1124; max|S_a,chi| = 11.1124 <= 2sqrt(q) = 11.1355: True; identity (3.2) err 1.6e-13; boundary formula err 7.1e-14; Hoffman (3.4) = 281.20 < 2q^1.5 = 345.20
+[v5 L3.1] q=37: max|lambda| nontrivial = 12.7727 <= 2sqrt(q)+1 = 13.1655: True; min lambda = -12.7727; max|S_a,chi| = 12.1174 <= 2sqrt(q) = 12.1655: True; identity (3.2) err 2.6e-13; boundary formula err 1.6e-13; Hoffman (3.4) = 371.81 < 2q^1.5 = 450.12
+[v5 L3.1] q=41: max|lambda| nontrivial = 13.3850 <= 2sqrt(q)+1 = 13.8062: True; min lambda = -13.3850; max|S_a,chi| = 12.7407 <= 2sqrt(q) = 12.8062: True; identity (3.2) err 2.5e-13; boundary formula err 1.2e-13; Hoffman (3.4) = 437.06 < 2q^1.5 = 525.06
+[v5 L3.1] q=43: max|lambda| nontrivial = 13.6210 <= 2sqrt(q)+1 = 14.1149: True; min lambda = -13.6210; max|S_a,chi| = 12.8579 <= 2sqrt(q) = 13.1149: True; identity (3.2) err 4.2e-13; boundary formula err 2.8e-13; Hoffman (3.4) = 471.06 < 2q^1.5 = 563.94
+[v5 L3.1] q=47: max|lambda| nontrivial = 14.4431 <= 2sqrt(q)+1 = 14.7113: True; min lambda = -14.4431; max|S_a,chi| = 13.6170 <= 2sqrt(q) = 13.7113: True; identity (3.2) err 5.0e-13; boundary formula err 1.7e-13; Hoffman (3.4) = 541.73 < 2q^1.5 = 644.43
+[v5 L3.1] q=53: max|lambda| nontrivial = 15.3083 <= 2sqrt(q)+1 = 15.5602: True; min lambda = -15.3083; max|S_a,chi| = 14.3942 <= 2sqrt(q) = 14.5602: True; identity (3.2) err 4.5e-13; boundary formula err 1.6e-13; Hoffman (3.4) = 654.12 < 2q^1.5 = 771.69
+[v5 L3.1] q=59: max|lambda| nontrivial = 16.3135 <= 2sqrt(q)+1 = 16.3623: True; min lambda = -16.3135; max|S_a,chi| = 15.3135 <= 2sqrt(q) = 15.3623: True; identity (3.2) err 5.6e-13; boundary formula err 3.7e-13; Hoffman (3.4) = 773.77 < 2q^1.5 = 906.38
+[v5 L3.1] q=61: max|lambda| nontrivial = 16.5773 <= 2sqrt(q)+1 = 16.6205: True; min lambda = -16.5773; max|S_a,chi| = 15.5773 <= 2sqrt(q) = 15.6205: True; identity (3.2) err 7.9e-13; boundary formula err 2.2e-13; Hoffman (3.4) = 815.21 < 2q^1.5 = 952.85
+[v5 L3.1] q=67: max|lambda| nontrivial = 17.1625 <= 2sqrt(q)+1 = 17.3707: True; min lambda = -17.1625; max|S_a,chi| = 16.3224 <= 2sqrt(q) = 16.3707: True; identity (3.2) err 7.0e-13; boundary formula err 2.9e-13; Hoffman (3.4) = 943.99 < 2q^1.5 = 1096.84
+[v5 L3.1] q=71: max|lambda| nontrivial = 17.7049 <= 2sqrt(q)+1 = 17.8523: True; min lambda = -17.7049; max|S_a,chi| = 16.7968 <= 2sqrt(q) = 16.8523: True; identity (3.2) err 8.2e-13; boundary formula err 2.3e-13; Hoffman (3.4) = 1033.47 < 2q^1.5 = 1196.51
+[v5 L3.1] q=73: max|lambda| nontrivial = 18.0439 <= 2sqrt(q)+1 = 18.0880: True; min lambda = -18.0439; max|S_a,chi| = 17.0439 <= 2sqrt(q) = 17.0880: True; identity (3.2) err 8.6e-13; boundary formula err 2.9e-13; Hoffman (3.4) = 1079.27 < 2q^1.5 = 1247.42
+[v5 Hoffman] q=5: eigen range [-2.0000, 2.0000] (2nd largest 1.9021); exact-spectrum Hoffman 10.00; exact alpha(G_q) = 10
+[v5 Hoffman] q=7: eigen range [-3.4438, 4.0000] (2nd largest 3.6301); exact-spectrum Hoffman 19.43; exact alpha(G_q) = 16
+[v5 Hoffman] q=11: eigen range [-6.4863, 8.0000] (2nd largest 4.7170); exact-spectrum Hoffman 49.25
+[v5 Hoffman] q=13: eigen range [-7.1186, 10.0000] (2nd largest 5.9296); exact-spectrum Hoffman 64.87
+[v5 L2.1] q=5: 160 closure quadruples, non-quadrilaterals = 0
+[v5 L2.1] q=7: 1008 closure quadruples, non-quadrilaterals = 0
+[v5 L2.1] q=11: 8800 closure quadruples, non-quadrilaterals = 0
+[v5 L1.2/L2.2] q=5 colouring 0: |R|=142 |B|=149 I_RB=582; sum|A^k(X0)|=4656 vs 2(q-1)I=4656; edges inside slices=0; max slice=7
+[v5 L1.2/L2.2] q=5 colouring 1: |R|=70 |B|=285 I_RB=523; sum|A^k(X0)|=4184 vs 2(q-1)I=4184; edges inside slices=0; max slice=7
+[v5 L1.2/L2.2] q=5 colouring 2: |R|=62 |B|=312 I_RB=508; sum|A^k(X0)|=4064 vs 2(q-1)I=4064; edges inside slices=0; max slice=7
+[v5 q=3] max d_R*d_B with d_R+d_B<=3 is 2; 3^4*2=162 < 3^5.5=420.89
+=== round10c: item 5 (Behrend probe Theorem 2.1) ===
+[Behrend 2.1] q=3: all non-vertical lines 729, quadrilaterals 1080378 (22.8s)
+   trial 0 mode=0: |S|=80 |E_0(S)|=27 |S-S+S|=729 bound=273.0 maxB_h=11 E_u injective on B_h: True ok=True
+   trial 1 mode=1: |S|=34 |E_0(S)|=9 |S-S+S|=81 bound=73.3 maxB_h=15 E_u injective on B_h: True ok=True
+   trial 2 mode=2: |S|=64 |E_0(S)|=27 |S-S+S|=243 bound=129.5 maxB_h=15 E_u injective on B_h: True ok=True
+   trial 3 mode=0: |S|=81 |E_0(S)|=27 |S-S+S|=729 bound=270.0 maxB_h=12 E_u injective on B_h: True ok=True
+   trial 4 mode=1: |S|=33 |E_0(S)|=25 |S-S+S|=81 bound=91.3 maxB_h=8 E_u injective on B_h: True ok=True
+   trial 5 mode=2: |S|=64 |E_0(S)|=27 |S-S+S|=243 bound=129.5 maxB_h=15 E_u injective on B_h: True ok=True
+   trial 6 mode=0: |S|=82 |E_0(S)|=27 |S-S+S|=729 bound=267.0 maxB_h=12 E_u injective on B_h: True ok=True
+   trial 7 mode=1: |S|=35 |E_0(S)|=9 |S-S+S|=81 bound=71.5 maxB_h=22 E_u injective on B_h: True ok=True
+   trial 8 mode=2: |S|=63 |E_0(S)|=26 |S-S+S|=243 bound=130.1 maxB_h=15 E_u injective on B_h: True ok=True
+[Behrend 2.1] all trials/all t satisfy Theorem 2.1 and step (a): True
+
+## python3 experiments/round10c_v5deg.py
+[9b v5 regularity] q=5: degree distribution of G_X0 over 5 base points: {2: 400} (claim q-3=2)
+[9b v5 regularity] q=7: degree distribution of G_X0 over 5 base points: {4: 1260} (claim q-3=4)

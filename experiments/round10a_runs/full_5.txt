@@ -1,0 +1,4 @@
+q=5 b0=sq: full labelling (U=V) ILP status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal))  [0s]
+q=5 b0=sq: max labelled independent set: incumbent=79.99999999999999 dual bound=79.99999999999999 status=0 |V|=80  [12s]
+q=5 b0=rand: full labelling (U=V) ILP status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal))  [0s]
+q=5 b0=rand: max labelled independent set: incumbent=79.99999999999979 dual bound=79.99999999999979 status=0 |V|=80  [11s]

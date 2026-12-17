@@ -1,0 +1,441 @@
+# round12: constant improvement M_4 <= (1-c)q^4 -- checks. 2026-12-17
+# python: ~/miniconda3/envs/owl/bin/python (numpy 1.26, scipy 1.10, sympy 1.14, mpmath)
+# scripts: experiments/round12_pentagon.py, round12_structure.py, round12_lp.py, round12_checks.py
+# round12_structure imports only the line builders (FiniteField, build_K_q_lines, build_odd_contact_arc_with_padding) from redteam_falsification_probe.py; all counting/C4 checks are independent.
+
+## 1. round12_pentagon.py (exact GP(q-1,q-1) parameters, Krein, bound expansions)
+v_pent = q**4 - 3*q**3 + 4*q**2 - 2*q + 1 = q**4 - 3*q**3 + 4*q**2 - 2*q + 1
+q^4 - v_pent = 3*q**3 - 4*q**2 + 2*q - 1
+discriminant = 5*(q - 1)**2
+f = sqrt(5)*q*(-2*q + (-q + sqrt(5)*(q - 1) + 3)*(q**3 - 3*q**2 + 4*q - 2) + 2)/(10*(q - 1))
+g = q*(sqrt(5)*q**3 + 5*q**3 - 15*q**2 - 5*sqrt(5)*q**2 + 8*sqrt(5)*q + 20*q - 10 - 4*sqrt(5))/10
+f-g = -sqrt(5)*q*(q - 2)**2*(q - 1)/5    (irrational unless numerator vanishes)
+2k+(v-1)(lam-mu) = q*(q - 2)**2*(q - 1)**2 ; zero only at q=2: [1, 2]
+asymptotic f/v -> sqrt(5)*(-1 + sqrt(5))/10 = 1/2 - sqrt(5)/10 numeric 0.276393202250021
+
+Krein / absolute bound for real parameters, q=3..2000 (sampled):
+  q=3: v=31 f=13.658 g=16.342 Krein1=-1.829e+01 Krein2=-3.171e+01 abs: v-f(f+3)/2=-8.276e+01
+  q=5: v=341 f=129.751 g=210.249 Krein1=-2.368e+02 Krein2=-6.392e+02 abs: v-f(f+3)/2=-8.271e+03
+  q=11: v=11111 f=3562.663 g=7547.337 Krein1=-6.283e+03 Krein2=-2.621e+04 abs: v-f(f+3)/2=-6.341e+06
+  q=101: v=101010101 f=28370190.730 g=72639909.270 Krein1=-4.080e+07 Krein2=-2.621e+08 abs: v-f(f+3)/2=-4.024e+14
+  q=2003: v=16072124098031 f=4445816091475.118 g=11626308006554.883 Krein1=-6.157e+12 Krein2=-4.206e+13 abs: v-f(f+3)/2=-9.883e+24
+  failures: []
+
+Trivial bound: u^2 - u/q <= (1-q^-4)/(1-5/q+7/q^2); expansion of u_max:
+  u_max = 1 + 3*eps + 6*eps**2 + O(eps**3)
+  triangle-free u_max = 1 + 3*eps/2 + 9*eps**2/8 + O(eps**3)
+  regular girth-10 Moore degree d_max ~ -1/eps - 1/2 - 13*eps/8 + O(eps**2)
+  regular girth-10 Moore degree d_max ~ 1/eps + 3/2 + 5*eps/8 + O(eps**2)
+  q=2: trivial bound M <= 2.2026 q^4 = 35.2
+  q=3: trivial bound M <= 3.1527 q^4 = 255.4
+  q=4: trivial bound M <= 2.4333 q^4 = 622.9
+  q=5: trivial bound M <= 1.9910 q^4 = 1244.3
+  q=7: trivial bound M <= 1.6003 q^4 = 3842.3
+  q=8: trivial bound M <= 1.5005 q^4 = 6146.2
+  q=9: trivial bound M <= 1.4291 q^4 = 9376.1
+  q=11: trivial bound M <= 1.3337 q^4 = 19526.2
+  q=13: trivial bound M <= 1.2729 q^4 = 36356.6
+
+## 2. round12_structure.py (near-pentagon statistics of explicit families; r_hist[i] = #ordered pairs with r=i, i>=1; Z0 separate)
+====================================================================================================
+  name                         q3_K3(m^2+c^2)
+  q                            3
+  M                            81
+  u                            1.0
+  M_over_q35                   1.73205
+  dmean_over_q                 1.0
+  Var_over_q6                  0.0
+  dmin                         3
+  dmax                         3
+  deg_hist                     [0, 0, 0, 81]
+  P2_over_q6                   0.66667
+  Z0_frac                      0.7
+  reach2_mean                  0.3
+  reach2_min                   0.3
+  r_hist                       [0, 1944]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        0
+  6(q-2)T                      0
+  C4_pairs                     0
+  identity_E                   True
+  pent_v                       31
+  lam_max                      6.0
+  lam_2                        3.41147
+  lam_min                      -3.0
+  theta                        [2.23606797749979, -2.23606797749979]
+  frac_within_q/4_of_theta     0.15
+  rms_ptil_nontriv_over_q2     0.48908
+  frac_ev_pos                  0.4
+  eig_bins                     [-3.0, -2.47, -1.93, -1.4, -0.86, -0.33, 0.21, 0.74, 1.27, 1.81, 2.34, 2.88, 3.41]
+  eig_hist                     [14, 12, 0, 12, 0, 18, 0, 0, 0, 0, 0, 24]
+  secs                         0.0
+====================================================================================================
+  name                         q3_96
+  q                            3
+  M                            96
+  u                            1.18519
+  M_over_q35                   2.0528
+  dmean_over_q                 1.18519
+  Var_over_q6                  0.02743
+  dmin                         3
+  dmax                         4
+  deg_hist                     [0, 0, 0, 36, 45]
+  P2_over_q6                   1.03704
+  Z0_frac                      0.55
+  reach2_mean                  0.45
+  reach2_min                   0.375
+  r_hist                       [0, 2808, 108]
+  Psi                          0
+  T                            18
+  T_over_I                     0.04762
+  sumC2                        108
+  6(q-2)T                      108
+  C4_pairs                     0
+  identity_E                   True
+  pent_v                       31
+  lam_max                      7.24795
+  lam_2                        4.27624
+  lam_min                      -3.48
+  theta                        [2.23606797749979, -2.23606797749979]
+  frac_within_q/4_of_theta     0.45
+  rms_ptil_nontriv_over_q2     0.58447
+  frac_ev_pos                  0.4
+  eig_bins                     [-3.48, -2.83, -2.19, -1.54, -0.89, -0.25, 0.4, 1.04, 1.69, 2.34, 2.98, 3.63, 4.28]
+  eig_hist                     [12, 11, 8, 8, 9, 0, 6, 0, 2, 11, 6, 7]
+  secs                         0.0
+====================================================================================================
+  name                         q4_K4(mb)_host
+  q                            4
+  M                            256
+  u                            1.0
+  M_over_q35                   2.0
+  dmean_over_q                 1.0
+  Var_over_q6                  0.0
+  dmin                         4
+  dmax                         4
+  deg_hist                     [0, 0, 0, 0, 256]
+  P2_over_q6                   0.75
+  Z0_frac                      0.57647
+  reach2_mean                  0.42353
+  reach2_min                   0.42353
+  r_hist                       [0, 27648]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        0
+  6(q-2)T                      0
+  C4_pairs                     0
+  identity_E                   True
+  pent_v                       121
+  lam_max                      12.0
+  lam_2                        6.0
+  lam_min                      -4.0
+  theta                        [3.8541019662496847, -2.8541019662496847]
+  frac_within_q/4_of_theta     0.72941
+  rms_ptil_nontriv_over_q2     0.50023
+  frac_ev_pos                  0.40392
+  eig_bins                     [-4.0, -3.17, -2.33, -1.5, -0.67, 0.17, 1.0, 1.83, 2.67, 3.5, 4.33, 5.17, 6.0]
+  eig_hist                     [69, 0, 72, 0, 24, 0, 0, 0, 48, 18, 0, 24]
+  secs                         0.6
+====================================================================================================
+  name                         q4_272
+  q                            4
+  M                            272
+  u                            1.0625
+  M_over_q35                   2.125
+  dmean_over_q                 1.0625
+  Var_over_q6                  0.01172
+  dmin                         4
+  dmax                         5
+  deg_hist                     [0, 0, 0, 0, 192, 64]
+  P2_over_q6                   0.875
+  Z0_frac                      0.50588
+  reach2_mean                  0.49412
+  reach2_min                   0.47059
+  r_hist                       [0, 32256]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        0
+  6(q-2)T                      0
+  C4_pairs                     0
+  identity_E                   True
+  pent_v                       121
+  lam_max                      12.86546
+  lam_2                        5.772
+  lam_min                      -4.0
+  theta                        [3.8541019662496847, -2.8541019662496847]
+  frac_within_q/4_of_theta     0.66275
+  rms_ptil_nontriv_over_q2     0.50533
+  frac_ev_pos                  0.40392
+  eig_bins                     [-4.0, -3.19, -2.37, -1.56, -0.74, 0.07, 0.89, 1.7, 2.51, 3.33, 4.14, 4.96, 5.77]
+  eig_hist                     [59, 33, 49, 0, 18, 0, 0, 0, 30, 33, 0, 33]
+  secs                         0.7
+====================================================================================================
+  name                         q5_425
+  q                            5
+  M                            425
+  u                            0.68
+  M_over_q35                   1.52053
+  dmean_over_q                 0.68
+  Var_over_q6                  0.0096
+  dmin                         3
+  dmax                         4
+  deg_hist                     [0, 0, 0, 375, 250]
+  P2_over_q6                   0.336
+  Z0_frac                      0.78462
+  reach2_mean                  0.21538
+  reach2_min                   0.19231
+  r_hist                       [0, 84000]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        0
+  6(q-2)T                      0
+  C4_pairs                     0
+  identity_E                   True
+  pent_v                       341
+  lam_max                      13.86546
+  lam_2                        8.10304
+  lam_min                      -3.87104
+  theta                        [5.47213595499958, -3.472135954999579]
+  frac_within_q/4_of_theta     0.55128
+  rms_ptil_nontriv_over_q2     0.48556
+  frac_ev_pos                  0.39263
+  eig_bins                     [-3.87, -2.87, -1.88, -0.88, 0.12, 1.12, 2.12, 3.11, 4.11, 5.11, 6.11, 7.11, 8.1]
+  eig_hist                     [222, 54, 76, 27, 49, 44, 12, 12, 12, 76, 20, 20]
+  secs                         9.3
+====================================================================================================
+  name                         q5_v5host
+  q                            5
+  M                            625
+  u                            1.0
+  M_over_q35                   2.23607
+  dmean_over_q                 1.0
+  Var_over_q6                  0.0
+  dmin                         5
+  dmax                         5
+  deg_hist                     [0, 0, 0, 0, 0, 625]
+  P2_over_q6                   0.8
+  Z0_frac                      0.61538
+  reach2_mean                  0.38462
+  reach2_min                   0.38462
+  r_hist                       [0, 100000, 50000]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        50000
+  6(q-2)T                      0
+  C4_pairs                     50000
+  ordered_C4_records_pairs     50000
+  identity_E                   True
+  pent_v                       341
+  lam_max                      20.0
+  lam_2                        8.09017
+  lam_min                      -5.0
+  theta                        [5.47213595499958, -3.472135954999579]
+  frac_within_q/4_of_theta     0.25641
+  rms_ptil_nontriv_over_q2     0.71044
+  frac_ev_pos                  0.42308
+  eig_bins                     [-5.0, -3.91, -2.82, -1.73, -0.64, 0.45, 1.55, 2.64, 3.73, 4.82, 5.91, 7.0, 8.09]
+  eig_hist                     [164, 80, 0, 0, 220, 0, 0, 0, 0, 80, 0, 80]
+  secs                         9.5
+====================================================================================================
+  name                         q7_1470
+  q                            7
+  M                            1470
+  u                            0.61224
+  M_over_q35                   1.61985
+  dmean_over_q                 0.61224
+  Var_over_q6                  0.00416
+  dmin                         4
+  dmax                         5
+  deg_hist                     [0, 0, 0, 0, 1715, 686]
+  P2_over_q6                   0.29155
+  Z0_frac                      0.78571
+  reach2_mean                  0.21429
+  reach2_min                   0.2
+  r_hist                       [0, 1234800]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        0
+  6(q-2)T                      0
+  C4_pairs                     0
+  identity_E                   True
+  pent_v                       1555
+  lam_max                      26.0
+  lam_2                        12.31603
+  lam_min                      -4.93023
+  theta                        [8.70820393249937, -4.708203932499369]
+  frac_within_q/4_of_theta     0.55833
+  rms_ptil_nontriv_over_q2     0.52582
+  frac_ev_pos                  0.35292
+  eig_bins                     [-4.93, -3.49, -2.06, -0.62, 0.82, 2.26, 3.69, 5.13, 6.57, 8.0, 9.44, 10.88, 12.32]
+  eig_hist                     [976, 228, 150, 295, 85, 146, 36, 94, 94, 56, 210, 30]
+  secs                         72.3
+====================================================================================================
+  name                         q7_v5host
+  q                            7
+  M                            2401
+  u                            1.0
+  M_over_q35                   2.64575
+  dmean_over_q                 1.0
+  Var_over_q6                  0.0
+  dmin                         7
+  dmax                         7
+  deg_hist                     [0, 0, 0, 0, 0, 0, 0, 2401]
+  P2_over_q6                   0.85714
+  Z0_frac                      0.58
+  reach2_mean                  0.42
+  reach2_min                   0.42
+  r_hist                       [0, 1210104, 1210104]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        1210104
+  6(q-2)T                      0
+  C4_pairs                     1210104
+  ordered_C4_records_pairs     1210104
+  identity_E                   True
+  pent_v                       1555
+  lam_max                      42.0
+  lam_2                        15.4765
+  lam_min                      -7.0
+  theta                        [8.70820393249937, -4.708203932499369]
+  frac_within_q/4_of_theta     0.525
+  rms_ptil_nontriv_over_q2     0.80517
+  frac_ev_pos                  0.41083
+  eig_bins                     [-7.0, -5.13, -3.25, -1.38, 0.49, 2.37, 4.24, 6.11, 7.98, 9.86, 11.73, 13.6, 15.48]
+  eig_hist                     [846, 252, 0, 378, 252, 0, 0, 504, 0, 0, 84, 84]
+  secs                         64.2
+====================================================================================================
+  name                         q8_2120
+  q                            8
+  M                            2120
+  u                            0.51758
+  M_over_q35                   1.46393
+  dmean_over_q                 0.51758
+  Var_over_q6                  0.00238
+  dmin                         4
+  dmax                         6
+  deg_hist                     [0, 0, 0, 0, 3584, 448, 64]
+  P2_over_q6                   0.20557
+  Z0_frac                      0.84257
+  reach2_mean                  0.15743
+  reach2_min                   0.15043
+  r_hist                       [0, 2640512]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        0
+  6(q-2)T                      0
+  C4_pairs                     0
+  identity_E                   True
+  pent_v                       2801
+  lam_max                      29.28807
+  lam_2                        14.39278
+  lam_min                      -5.15315
+  theta                        [10.326237921249264, -5.326237921249263]
+  frac_within_q/4_of_theta     0.61661
+  rms_ptil_nontriv_over_q2     0.5531
+  frac_ev_pos                  0.38315
+  eig_bins                     [-5.15, -3.52, -1.9, -0.27, 1.36, 2.99, 4.62, 6.25, 7.88, 9.51, 11.14, 12.76, 14.39]
+  eig_hist                     [2021, 8, 490, 468, 2, 126, 441, 7, 35, 224, 251, 22]
+  secs                         14.8
+====================================================================================================
+  name                         q9_3078
+  q                            9
+  M                            3078
+  u                            0.46914
+  M_over_q35                   1.40741
+  dmean_over_q                 0.46914
+  Var_over_q6                  0.00213
+  dmin                         4
+  dmax                         5
+  deg_hist                     [0, 0, 0, 0, 5103, 1458]
+  P2_over_q6                   0.1701
+  Z0_frac                      0.86558
+  reach2_mean                  0.13442
+  reach2_min                   0.12683
+  r_hist                       [0, 5785344]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        0
+  6(q-2)T                      0
+  C4_pairs                     0
+  identity_E                   True
+  pent_v                       4681
+  secs                         2.2
+====================================================================================================
+  name                         q11_8228
+  q                            11
+  M                            8228
+  u                            0.56198
+  M_over_q35                   1.86389
+  dmean_over_q                 0.56198
+  Var_over_q6                  0.00123
+  dmin                         6
+  dmax                         7
+  deg_hist                     [0, 0, 0, 0, 0, 0, 11979, 2662]
+  P2_over_q6                   0.26597
+  Z0_frac                      0.78018
+  reach2_mean                  0.21982
+  reach2_min                   0.21311
+  r_hist                       [0, 47117400]
+  Psi                          0
+  T                            0
+  T_over_I                     0.0
+  sumC2                        0
+  6(q-2)T                      0
+  C4_pairs                     0
+  identity_E                   True
+  pent_v                       11111
+  secs                         12.4
+
+## 3. round12_checks.py (hyperplane 2nd-moment identity, line-side identity)
+q3_96: q=3 M=96 #H=120 sum M_H=1248 (=M(q^2+q+1)=1248) sumM_H^2=13914 formula=13914 ok=True meanM_H/q^2=1.1556 maxM_H/q^2=2.0000 sd(M_H)/q^2=0.3101 Pi=426 P2=756
+   line side: sum s=3948 formula=3948 ok=True; sum C(s,2)=216; frac of ordered line pairs with s>=1: 0.4092
+q5_425: q=5 M=425 #H=780 sum M_H=13175 (=M(q^2+q+1)=13175) sumM_H^2=270625 formula=270625 ok=True meanM_H/q^2=0.6756 maxM_H/q^2=2.2000 sd(M_H)/q^2=0.3141 Pi=10200 P2=5250
+   line side: sum s=51750 formula=51750 ok=True; sum C(s,2)=0; frac of ordered line pairs with s>=1: 0.2872
+q5_v5host: q=5 M=625 #H=780 sum M_H=19375 (=M(q^2+q+1)=19375) sumM_H^2=546875 formula=546875 ok=True meanM_H/q^2=0.9936 maxM_H/q^2=2.0000 sd(M_H)/q^2=0.3668 Pi=15000 P2=12500
+   line side: sum s=200000 formula=200000 ok=True; sum C(s,2)=50000; frac of ordered line pairs with s>=1: 0.3846
+q7_1470: q=7 M=1470 #H=2800 sum M_H=83790 (=M(q^2+q+1)=83790) sumM_H^2=2977240 formula=2977240 ok=True meanM_H/q^2=0.6107 maxM_H/q^2=2.1429 sd(M_H)/q^2=0.2644 Pi=70560 P2=34300
+   line side: sum s=686000 formula=686000 ok=True; sum C(s,2)=0; frac of ordered line pairs with s>=1: 0.3177
+
+## 4. round12_lp.py: grid LP + exact (mpmath 60 digits) re-weighting on the LP support
+{'q': 3, 'lp_status': 0, 'grid': 18334, 'support': [-4.12, -2.509, -2.0, -0.004, 3.272], 'weights_over_N': [0.01178819420929767, 0.33855950973682336, 0.04984385348122105, 0.304925657010585, 0.28253710654972725], 'min_weight': 0.9548437309531113, 'moment_err': 3.982729777831131e-59, 'worst_word': ('A', 'A2', 'A2'), 'worst_rel_trace': 0.6283264630025877, 'support_ok': True, 'certified': True, 'theta': [2.236, -2.236]}
+{'q': 4, 'lp_status': 0, 'grid': 18334, 'support': [-3.212, -0.139, 3.857, 4.926, 6.872], 'weights_over_N': [0.4607651021833762, 0.19903634747423893, 0.2561960225515478, 0.03984679687847607, 0.04024948091236104], 'min_weight': 10.200780000889875, 'moment_err': 6.372367644529809e-58, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.5776646308258826, 'support_ok': True, 'certified': True, 'theta': [3.854, -2.854]}
+{'q': 5, 'lp_status': 0, 'grid': 17435, 'support': [-4.182, -3.914, 0.834, 5.302, 6.826], 'weights_over_N': [0.06015735205121683, 0.433782711651277, 0.24896962096823272, 0.022450115908031858, 0.23304019942124155], 'min_weight': 14.031322442519912, 'moment_err': 7.46761833343337e-60, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.755864039486692, 'support_ok': True, 'certified': True, 'theta': [5.472, -3.472]}
+{'q': 7, 'lp_status': 0, 'grid': 14214, 'support': [-5.674, -5.309, -0.13, 0.668, 9.95], 'weights_over_N': [0.12978481865017708, 0.38443676793550086, 0.021652213307495952, 0.19943649042190084, 0.26427321655706193], 'min_weight': 51.986964151297784, 'moment_err': 2.987047333373348e-59, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.8497877587577943, 'support_ok': True, 'certified': True, 'theta': [8.708, -4.708]}
+{'q': 8, 'lp_status': 0, 'grid': 13152, 'support': [-6.311, -6.003, 0.762, 1.198, 11.603], 'weights_over_N': [0.07800204717312552, 0.4578575752003263, 0.16132137093877544, 0.03906598891328116, 0.26350887714949156], 'min_weight': 160.01429058879964, 'moment_err': 9.359414977903157e-58, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.8653771710140155, 'support_ok': True, 'certified': True, 'theta': [10.326, -5.326]}
+{'q': 9, 'lp_status': 0, 'grid': 12298, 'support': [-6.739, 0.497, 0.85, 11.844, 13.349], 'weights_over_N': [0.5430155468699466, 0.10366205549681488, 0.0854352926949941, 0.03289840229719021, 0.23483628685077837], 'min_weight': 215.84641747186495, 'moment_err': 6.372367644529809e-58, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.882510655996494, 'support_ok': True, 'certified': True, 'theta': [11.944, -5.944]}
+{'q': 11, 'lp_status': 0, 'grid': 10992, 'support': [-8.107, 0.198, 0.352, 16.159, 16.456], 'weights_over_N': [0.5542396882318077, 0.03160877127634023, 0.14440220476756618, 0.031148855358085384, 0.23853217902066406], 'min_weight': 456.0503912977281, 'moment_err': 1.305060893599705e-54, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.9106316211212877, 'support_ok': True, 'certified': True, 'theta': [15.18, -7.18]}
+{'q': 13, 'lp_status': 0, 'grid': 10030, 'support': [-9.438, -0.078, 0.078, 19.453, 19.812], 'weights_over_N': [0.5655900432390821, 0.07981377333889021, 0.08313890881450213, 0.12569781894616833, 0.14572444288169262], 'min_weight': 2279.5611803320435, 'moment_err': 6.033835613414163e-57, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.9267302384873145, 'support_ok': True, 'certified': True, 'theta': [18.416, -8.416]}
+{'q': 17, 'lp_status': 0, 'grid': 8680, 'support': [-11.832, 1.197, 2.013, 24.725, 26.411], 'weights_over_N': [0.6123166576509352, 0.07300285255179473, 0.04498405660436325, 0.03494420647926211, 0.23474025367692342], 'min_weight': 2918.5750693544505, 'moment_err': 4.176194859519056e-53, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.9368250383140595, 'support_ok': True, 'certified': True, 'theta': [24.889, -10.889]}
+{'q': 23, 'lp_status': 0, 'grid': 7398, 'support': [-16.04, -14.269, -1.316, 35.572, 36.179], 'weights_over_N': [0.5384444750312041, 0.07226504954657023, 0.11516203660463874, 0.16459648344695918, 0.10952838191284277], 'min_weight': 20222.723730161757, 'moment_err': 1.0691058840368783e-50, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.9610919923655052, 'support_ok': True, 'certified': True, 'theta': [34.597, -14.597]}
+{'q': 31, 'lp_status': 0, 'grid': 6332, 'support': [-20.646, 0.651, 2.139, 48.825, 49.755], 'weights_over_N': [0.6512261674634984, 0.029315235589026423, 0.04681359721418265, 0.25850338849278853, 0.014140528428093697], 'min_weight': 13059.07495444152, 'moment_err': 5.5989215216750035e-55, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.9667845545816269, 'support_ok': True, 'certified': True, 'theta': [47.541, -19.541]}
+{'q': 47, 'lp_status': 0, 'grid': 5112, 'support': [-30.7, -0.865, 0.865, 74.157, 75.021], 'weights_over_N': [0.6668378853715348, 0.051044193278504534, 0.007634603662959707, 0.09576783981314935, 0.17871527294242268], 'min_weight': 37254.43043667489, 'moment_err': 1.782669848557214e-54, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.9793687439307124, 'support_ok': True, 'certified': True, 'theta': [73.43, -29.43]}
+{'q': 64, 'lp_status': 0, 'grid': 4367, 'support': [-42.336, -40.723, 2.016, 100.397, 103.219], 'weights_over_N': [0.1661364281136606, 0.5190726413676255, 0.04001304303908293, 0.09616049536794172, 0.1786173325070444], 'min_weight': 671307.4658839907, 'moment_err': 4.3790577010150533e-47, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.983852194187689, 'support_ok': True, 'certified': True, 'theta': [100.936, -39.936]}
+{'q': 101, 'lp_status': 0, 'grid': 3466, 'support': [-64.64, -63.63, 2.02, 161.6, 163.62], 'weights_over_N': [0.28926617163574275, 0.4084403654345184, 0.027007666320477706, 0.2028154587628605, 0.0724703282365972], 'min_weight': 2810428.587383105, 'moment_err': 2.11205753210296e-53, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.9899480442349282, 'support_ok': True, 'certified': True, 'theta': [160.803, -62.803]}
+{'q': 127, 'lp_status': 0, 'grid': 3087, 'support': [-83.21, -80.01, 3.2, 201.625, 204.826], 'weights_over_N': [0.0229046887912556, 0.6801572775980473, 0.021442058784296447, 0.05374957321017879, 0.22174639777220642], 'min_weight': 5578036.684741695, 'moment_err': 4.3790577010150533e-47, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.9919261051230944, 'support_ok': True, 'certified': True, 'theta': [202.872, -78.872]}
+{'q': 199, 'lp_status': 0, 'grid': 2463, 'support': [-126.086, -118.206, -3.94, 315.216, 323.096], 'weights_over_N': [0.5742869295357226, 0.13568657838725348, 0.01394099917177375, 0.08864832329464807, 0.18743716897294432], 'min_weight': 21862821.402284127, 'moment_err': 2.0506126143273457e-51, 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel_trace': 0.9950105561804244, 'support_ok': True, 'certified': True, 'theta': [319.371, -123.371]}
+{'q': 401, 'lp_status': 2, 'grid': 1732}
+{'q': 1009, 'lp_status': 2, 'grid': 1091}
+{'q': 401, 'lp_status': 2, 'grid': 8661}
+{'q': 1009, 'lp_status': 2, 'grid': 10912}
+{'q': 2003, 'lp_status': 2, 'grid': 11614}
+
+## 5. round12_lp.certify_sqrt_scaled: 5-atom witnesses theta_pm + o_i sqrt(q), mid*sqrt(q), weights solved exactly
+offs [-0.19248040308082162, 0.3661179864657467, -0.29452098475990546, 0.2640774047866629] mid -0.27929919477328435
+{'q': 199, 'weights_over_N': [0.5743192665423955, 0.13565398559172945, 0.013941295921640423, 0.08863798633143212, 0.18744746497514467], 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel': 0.9950105457107616, 'support_ok': True, 'certified': True}
+{'q': 401, 'weights_over_N': [0.5458321018324072, 0.17109722044075498, 0.00683127233281545, 0.1011256541198516, 0.17511375123549647], 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel': 0.9975120607477362, 'support_ok': True, 'certified': True}
+{'q': 1009, 'weights_over_N': [0.5198479009072172, 0.201140094724716, 0.0026804796858750377, 0.11206877869414529, 0.1642627459870816], 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel': 0.9990078091404625, 'support_ok': True, 'certified': True}
+{'q': 4001, 'weights_over_N': [0.4973048453693257, 0.2256497257497913, 0.0006679326606099988, 0.12133326445513974, 0.15504423176512935], 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel': 0.9997491827425307, 'support_ok': True, 'certified': True}
+{'q': 10007, 'weights_over_N': [0.4888616052057356, 0.23448569850842227, 0.00026579920576044383, 0.124765441559435, 0.15162145552064654], 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel': 0.9998996417060659, 'support_ok': True, 'certified': True}
+{'q': 100003, 'weights_over_N': [0.47889299983092304, 0.244687985845196, 2.644623825647955e-05, 0.12879896703323562, 0.1475936010523889], 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel': 0.999989949302808, 'support_ok': True, 'certified': True}
+{'q': 1000003, 'weights_over_N': [0.4757314466498927, 0.24787277481074949, 2.6398143985549925e-06, 0.13007484624281299, 0.14631829248214628], 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel': 0.9999989946647305, 'support_ok': True, 'certified': True}
+{'q': 100000007, 'weights_over_N': [0.474414571131243, 0.2491922008766574, 2.6377782961966315e-08, 0.1306058900655193, 0.14578731154879734], 'worst_word': ('A', 'A', 'A', 'B'), 'worst_rel': 0.9999999899456528, 'support_ok': True, 'certified': True}

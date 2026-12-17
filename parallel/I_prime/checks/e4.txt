@@ -1,0 +1,2 @@
+p=5: admissible 4-cycles 66560, with E4=0: 19200, ratio 0.2885 (1/p=0.2000)
+p=7: admissible 4-cycles 1687392, with E4=0: 301896, ratio 0.1789 (1/p=0.1429)

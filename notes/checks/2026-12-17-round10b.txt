@@ -1,0 +1,195 @@
+# Round 10b checks (2026-12-17). Scripts: experiments/round10b_*
+
+## S1-S6: experiments/round10b_structure.py
+S1 q=3: |Gamma|=24 (q^3-q=24), meeting pairs=2916, mismatches=0
+S1 q=5: |Gamma|=120 (q^3-q=120), meeting pairs=187500, mismatches=0
+S2 q=3: spectrum={-3: 170, 6: 66, 15: 6, 24: 1} formula_ok=True dense_ok=True
+S2 q=5: spectrum={-5: 2544, 20: 540, 45: 40, 120: 1} formula_ok=True dense_ok=True
+S2 q=7: spectrum={-7: 14538, 42: 2142, 91: 126, 336: 1} formula_ok=True dense_ok=None
+S3 q=5: Ghat_gamma formula_ok=True svd_ok=True top |eig| values=[5.0, 8.0902, 10.0, 25.0] two-copy components (|A|,|B|)->count: {(5, 5): 25}
+S3 q=7: Ghat_gamma formula_ok=True svd_ok=True top |eig| values=[8.7289, 12.6136, 14.0, 49.0] two-copy components (|A|,|B|)->count: {(7, 7): 49}
+S4 q=3: triangles=486 formula=486 not-in-one-plane=0
+S5 q=3: cross-plane far-end checks=17496, repeated far ends=0
+S5 q=5: cross-plane far-end checks=5000000, repeated far ends=0
+S6 q=5: W(X0,Z) distribution over Z!=X0: {0: 40, 12: 100, 15: 400, 25: 80, 100: 4}
+time 35.3s
+EXIT 0
+
+## V1: experiments/round10b_verify.cpp (direct quadrilateral enumeration)
+q=3 constr=KC lines R=54 B=27 maxdeg=3 (maxdeg/q=1.000)
+  I_RB=162  cross-copy=162 same-copy=0 in-plane=0   I/q^5=0.6667 I/q^6=0.2222
+  quadrilaterals by pattern: RRRR=0 BBBB=0 3R1B=0 1R3B=0 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+  cross-plane mixed 2-paths=648  (=(q-1)^2*I_crossplane? I_crossplane=162)
+  unordered point pairs=3240  with>=1 mixed path: 648 (frac 0.2000)  with>=2: 0  max per orientation=1  max per pair=1  pairs with both orientations=0
+q=5 constr=KC lines R=500 B=250 maxdeg=6 (maxdeg/q=1.200)
+  I_RB=5000  cross-copy=5000 same-copy=0 in-plane=0   I/q^5=1.6000 I/q^6=0.3200
+  quadrilaterals by pattern: RRRR=20000 BBBB=2500 3R1B=0 1R3B=0 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+  cross-plane mixed 2-paths=80000  (=(q-1)^2*I_crossplane? I_crossplane=5000)
+  unordered point pairs=195000  with>=1 mixed path: 80000 (frac 0.4103)  with>=2: 0  max per orientation=1  max per pair=1  pairs with both orientations=0
+q=7 constr=KC lines R=2058 B=1029 maxdeg=9 (maxdeg/q=1.286)
+  I_RB=43218  cross-copy=43218 same-copy=0 in-plane=0   I/q^5=2.5714 I/q^6=0.3673
+  quadrilaterals by pattern: RRRR=950796 BBBB=172872 3R1B=0 1R3B=0 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+  cross-plane mixed 2-paths=1555848  (=(q-1)^2*I_crossplane? I_crossplane=43218)
+  unordered point pairs=2881200  with>=1 mixed path: 1555848 (frac 0.5400)  with>=2: 0  max per orientation=1  max per pair=1  pairs with both orientations=0
+q=9 constr=KC lines R=5832 B=2916 maxdeg=12 (maxdeg/q=1.333)
+  I_RB=209952  cross-copy=209952 same-copy=0 in-plane=0   I/q^5=3.5556 I/q^6=0.3951
+  quadrilaterals by pattern: RRRR=13856832 BBBB=3779136 3R1B=0 1R3B=0 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+  cross-plane mixed 2-paths=13436928  (=(q-1)^2*I_crossplane? I_crossplane=209952)
+  unordered point pairs=21520080  with>=1 mixed path: 13436928 (frac 0.6244)  with>=2: 0  max per orientation=1  max per pair=1  pairs with both orientations=0
+q=5 constr=KC lines R=500 B=250 maxdeg=6 (maxdeg/q=1.200)
+  I_RB=5000  cross-copy=5000 same-copy=0 in-plane=0   I/q^5=1.6000 I/q^6=0.3200
+  quadrilaterals by pattern: RRRR=20000 BBBB=2500 3R1B=0 1R3B=0 RRBB=0 RBRB=15000
+  2+2 quadrilaterals = 15000 
+  cross-plane mixed 2-paths=80000  (=(q-1)^2*I_crossplane? I_crossplane=5000)
+  unordered point pairs=195000  with>=1 mixed path: 50000 (frac 0.2564)  with>=2: 30000  max per orientation=1  max per pair=2  pairs with both orientations=30000
+q=7 constr=KC lines R=2058 B=1029 maxdeg=9 (maxdeg/q=1.286)
+  I_RB=43218  cross-copy=43218 same-copy=0 in-plane=0   I/q^5=2.5714 I/q^6=0.3673
+  quadrilaterals by pattern: RRRR=950796 BBBB=172872 3R1B=0 1R3B=0 RRBB=0 RBRB=216090
+  2+2 quadrilaterals = 216090 
+  cross-plane mixed 2-paths=1555848  (=(q-1)^2*I_crossplane? I_crossplane=43218)
+  unordered point pairs=2881200  with>=1 mixed path: 1123668 (frac 0.3900)  with>=2: 432180  max per orientation=1  max per pair=2  pairs with both orientations=432180
+q=5 constr=A4 lines R=625 B=500 maxdeg=9 (maxdeg/q=1.800)
+  I_RB=12500  cross-copy=10000 same-copy=2500 in-plane=0   I/q^5=4.0000 I/q^6=0.8000
+  quadrilaterals by pattern: RRRR=212500 BBBB=20000 3R1B=0 1R3B=35000 RRBB=0 RBRB=37500
+  2+2 quadrilaterals = 37500 
+  cross-plane mixed 2-paths=200000  (=(q-1)^2*I_crossplane? I_crossplane=12500)
+  unordered point pairs=195000  with>=1 mixed path: 125000 (frac 0.6410)  with>=2: 75000  max per orientation=1  max per pair=2  pairs with both orientations=75000
+q=5 constr=A4 lines R=625 B=500 maxdeg=9 (maxdeg/q=1.800)
+  I_RB=12500  cross-copy=10000 same-copy=2500 in-plane=0   I/q^5=4.0000 I/q^6=0.8000
+  quadrilaterals by pattern: RRRR=212500 BBBB=2500 3R1B=0 1R3B=35000 RRBB=0 RBRB=37500
+  2+2 quadrilaterals = 37500 
+  cross-plane mixed 2-paths=200000  (=(q-1)^2*I_crossplane? I_crossplane=12500)
+  unordered point pairs=195000  with>=1 mixed path: 125000 (frac 0.6410)  with>=2: 75000  max per orientation=1  max per pair=2  pairs with both orientations=75000
+q=7 constr=A4 lines R=2401 B=2058 maxdeg=13 (maxdeg/q=1.857)
+  I_RB=100842  cross-copy=86436 same-copy=14406 in-plane=0   I/q^5=6.0000 I/q^6=0.8571
+  quadrilaterals by pattern: RRRR=10285884 BBBB=950796 3R1B=0 1R3B=907578 RRBB=0 RBRB=756315
+  2+2 quadrilaterals = 756315 
+  cross-plane mixed 2-paths=3630312  (=(q-1)^2*I_crossplane? I_crossplane=100842)
+  unordered point pairs=2881200  with>=1 mixed path: 2117682 (frac 0.7350)  with>=2: 1512630  max per orientation=1  max per pair=2  pairs with both orientations=1512630
+q=7 constr=A4 lines R=2401 B=2058 maxdeg=13 (maxdeg/q=1.857)
+  I_RB=100842  cross-copy=86436 same-copy=14406 in-plane=0   I/q^5=6.0000 I/q^6=0.8571
+  quadrilaterals by pattern: RRRR=10285884 BBBB=129654 3R1B=0 1R3B=907578 RRBB=0 RBRB=756315
+  2+2 quadrilaterals = 756315 
+  cross-plane mixed 2-paths=3630312  (=(q-1)^2*I_crossplane? I_crossplane=100842)
+  unordered point pairs=2881200  with>=1 mixed path: 2117682 (frac 0.7350)  with>=2: 1512630  max per orientation=1  max per pair=2  pairs with both orientations=1512630
+q=5 constr=K2 lines R=625 B=125 maxdeg=6 (maxdeg/q=1.200)
+  I_RB=3125  cross-copy=2500 same-copy=625 in-plane=0   I/q^5=1.0000 I/q^6=0.2000
+  quadrilaterals by pattern: RRRR=22500 BBBB=0 3R1B=10000 1R3B=0 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+  cross-plane mixed 2-paths=50000  (=(q-1)^2*I_crossplane? I_crossplane=3125)
+  unordered point pairs=195000  with>=1 mixed path: 50000 (frac 0.2564)  with>=2: 0  max per orientation=1  max per pair=1  pairs with both orientations=0
+q=7 constr=K2 lines R=2401 B=343 maxdeg=8 (maxdeg/q=1.143)
+  I_RB=16807  cross-copy=14406 same-copy=2401 in-plane=0   I/q^5=1.0000 I/q^6=0.1429
+  quadrilaterals by pattern: RRRR=972405 BBBB=0 3R1B=100842 1R3B=0 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+  cross-plane mixed 2-paths=605052  (=(q-1)^2*I_crossplane? I_crossplane=16807)
+  unordered point pairs=2881200  with>=1 mixed path: 605052 (frac 0.2100)  with>=2: 0  max per orientation=1  max per pair=1  pairs with both orientations=0
+q=11 constr=KC lines R=13310 B=6655 maxdeg=15 (maxdeg/q=1.364)
+  I_RB=732050  cross-copy=732050 same-copy=0 in-plane=0   I/q^5=4.5455 I/q^6=0.4132
+  quadrilaterals by pattern: RRRR=108343400 BBBB=40994800 3R1B=0 1R3B=0 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+  cross-plane mixed 2-paths=73205000  (=(q-1)^2*I_crossplane? I_crossplane=732050)
+  unordered point pairs=107172120  with>=1 mixed path: 73205000 (frac 0.6831)  with>=2: 0  max per orientation=1  max per pair=1  pairs with both orientations=0
+29.28s 473464KB
+q=13 constr=KC lines R=26364 B=13182 maxdeg=18 (maxdeg/q=1.385)
+  I_RB=2056392  cross-copy=2056392 same-copy=0 in-plane=0   I/q^5=5.5385 I/q^6=0.4260
+  quadrilaterals by pattern: RRRR=575789760 BBBB=282753900 3R1B=0 1R3B=0 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+149.28s 112952KB
+
+## B1: experiments/round10b_bounds.py (two-slice injection, Theorem 2.1 / Cor 2.3)
+KC: q=5 classes=[0, 1, 2] I_RB=5000 I_cross=5000  max mult per unordered pair=1 per ordered pair=1  bound all=7500 (=(q^6-q^4)/2)  cross bound q^5|D|/2=6250  I_cross<=bound: True
+A4: q=5 classes=[0, 1, 2, 3, 4] I_RB=12500 I_cross=10000  max mult per unordered pair=2 per ordered pair=1  bound all=7500 (=(q^6-q^4)/2)  cross bound q^5|D|/2=6250  I_cross<=bound: False
+K2: q=5 classes=[0, 1] I_RB=3125 I_cross=2500  max mult per unordered pair=1 per ordered pair=1  bound all=7500 (=(q^6-q^4)/2)  cross bound q^5|D|/2=3125  I_cross<=bound: True
+KC: q=7 classes=[0, 1, 2, 3] I_RB=43218 I_cross=43218  max mult per unordered pair=1 per ordered pair=1  bound all=57624 (=(q^6-q^4)/2)  cross bound q^5|D|/2=50421  I_cross<=bound: True
+A4: q=7 classes=[0, 1, 2, 3, 4, 5, 6] I_RB=100842 I_cross=86436  max mult per unordered pair=2 per ordered pair=1  bound all=57624 (=(q^6-q^4)/2)  cross bound q^5|D|/2=50421  I_cross<=bound: False
+K2: q=7 classes=[0, 1] I_RB=16807 I_cross=14406  max mult per unordered pair=1 per ordered pair=1  bound all=57624 (=(q^6-q^4)/2)  cross bound q^5|D|/2=16807  I_cross<=bound: True
+q5_c01_K3_rand_s1.col: q=5 classes=[0, 1] I_RB=2925 I_cross=2625  max mult per unordered pair=1 per ordered pair=1  bound all=7500 (=(q^6-q^4)/2)  cross bound q^5|D|/2=3125  I_cross<=bound: True
+q5_c012_K3_KC_s3.col: q=5 classes=[0, 1, 2] I_RB=5450 I_cross=5250  max mult per unordered pair=1 per ordered pair=1  bound all=7500 (=(q^6-q^4)/2)  cross bound q^5|D|/2=6250  I_cross<=bound: True
+q5_c01234_K2_K2_s4.col: q=5 classes=[0, 1, 2, 3, 4] I_RB=5731 I_cross=5271  max mult per unordered pair=1 per ordered pair=1  bound all=7500 (=(q^6-q^4)/2)  cross bound q^5|D|/2=6250  I_cross<=bound: True
+q7_c01_K3_KC_s3.col: q=7 classes=[0, 1] I_RB=15400 I_cross=14749  max mult per unordered pair=1 per ordered pair=1  bound all=57624 (=(q^6-q^4)/2)  cross bound q^5|D|/2=16807  I_cross<=bound: True
+q7_c0123456_K2_K2_s4.col: q=7 classes=[0, 1, 2, 3, 4, 5, 6] I_RB=46137 I_cross=44289  max mult per unordered pair=1 per ordered pair=1  bound all=57624 (=(q^6-q^4)/2)  cross bound q^5|D|/2=50421  I_cross<=bound: True
+
+## N1: experiments/round10b_search.cpp via round10b_run_batch.sh (logs and colourings in experiments/round10b_out/)
+q=5 classes=0,1 K0=3.00 init=A4 seed=5 it=37785400 best_cross=2625  best/q^5=0.8400 best/q^6=0.1680 
+q=5 classes=0,1 K0=3.00 init=K2 seed=4 it=37166200 best_cross=2625  best/q^5=0.8400 best/q^6=0.1680 
+q=5 classes=0,1 K0=3.00 init=KC seed=3 it=37003000 best_cross=2625  best/q^5=0.8400 best/q^6=0.1680 
+q=5 classes=0,1 K0=3.00 init=rand seed=1 it=37260600 best_cross=2625  best/q^5=0.8400 best/q^6=0.1680 
+q=5 classes=0,1 K0=3.00 init=rand seed=2 it=37241000 best_cross=2625  best/q^5=0.8400 best/q^6=0.1680 
+q=5 classes=0,1,2 K0=3.00 init=A4 seed=5 it=23909200 best_cross=5250  best/q^5=1.6800 best/q^6=0.3360 
+q=5 classes=0,1,2 K0=3.00 init=K2 seed=4 it=24092600 best_cross=5250  best/q^5=1.6800 best/q^6=0.3360 
+q=5 classes=0,1,2 K0=3.00 init=KC seed=3 it=23982800 best_cross=5250  best/q^5=1.6800 best/q^6=0.3360 
+q=5 classes=0,1,2 K0=3.00 init=rand seed=1 it=14856800 best_cross=1760  best/q^5=0.5632 best/q^6=0.1126 
+q=5 classes=0,1,2 K0=3.00 init=rand seed=2 it=14827200 best_cross=1750  best/q^5=0.5600 best/q^6=0.1120 
+q=5 classes=0,1,2,3,4 K0=2.00 init=A4 seed=5 it=19395800 best_cross=5262  best/q^5=1.6838 best/q^6=0.3368 
+q=5 classes=0,1,2,3,4 K0=2.00 init=K2 seed=4 it=18055800 best_cross=5271  best/q^5=1.6867 best/q^6=0.3373 
+q=5 classes=0,1,2,3,4 K0=2.00 init=KC seed=3 it=19220600 best_cross=5265  best/q^5=1.6848 best/q^6=0.3370 
+q=5 classes=0,1,2,3,4 K0=2.00 init=rand seed=1 it=5524200 best_cross=2126  best/q^5=0.6803 best/q^6=0.1361 
+q=5 classes=0,1,2,3,4 K0=2.00 init=rand seed=2 it=5556400 best_cross=2139  best/q^5=0.6845 best/q^6=0.1369 
+q=7 classes=0,1 K0=3.00 init=A4 seed=5 it=10416800 best_cross=14749  best/q^5=0.8776 best/q^6=0.1254 
+q=7 classes=0,1 K0=3.00 init=K2 seed=4 it=11066000 best_cross=14749  best/q^5=0.8776 best/q^6=0.1254 
+q=7 classes=0,1 K0=3.00 init=KC seed=3 it=8823400 best_cross=14749  best/q^5=0.8776 best/q^6=0.1254 
+q=7 classes=0,1 K0=3.00 init=rand seed=1 it=10354600 best_cross=11542  best/q^5=0.6867 best/q^6=0.0981 
+q=7 classes=0,1 K0=3.00 init=rand seed=2 it=8393200 best_cross=14749  best/q^5=0.8776 best/q^6=0.1254 
+q=7 classes=0,1,2 K0=3.00 init=A4 seed=5 it=8371800 best_cross=29498  best/q^5=1.7551 best/q^6=0.2507 
+q=7 classes=0,1,2 K0=3.00 init=K2 seed=4 it=8882600 best_cross=29498  best/q^5=1.7551 best/q^6=0.2507 
+q=7 classes=0,1,2 K0=3.00 init=KC seed=3 it=8983200 best_cross=29498  best/q^5=1.7551 best/q^6=0.2507 
+q=7 classes=0,1,2 K0=3.00 init=rand seed=1 it=5499600 best_cross=5158  best/q^5=0.3069 best/q^6=0.0438 
+q=7 classes=0,1,2 K0=3.00 init=rand seed=2 it=5141000 best_cross=5076  best/q^5=0.3020 best/q^6=0.0431 
+q=7 classes=0,1,2,3,4,5,6 K0=2.00 init=A4 seed=5 it=4227800 best_cross=43460  best/q^5=2.5858 best/q^6=0.3694 
+q=7 classes=0,1,2,3,4,5,6 K0=2.00 init=K2 seed=4 it=4691600 best_cross=44289  best/q^5=2.6352 best/q^6=0.3765 
+q=7 classes=0,1,2,3,4,5,6 K0=2.00 init=KC seed=3 it=4661600 best_cross=44287  best/q^5=2.6350 best/q^6=0.3764 
+q=7 classes=0,1,2,3,4,5,6 K0=2.00 init=rand seed=1 it=1573400 best_cross=7566  best/q^5=0.4502 best/q^6=0.0643 
+q=7 classes=0,1,2,3,4,5,6 K0=2.00 init=rand seed=2 it=1582800 best_cross=7949  best/q^5=0.4730 best/q^6=0.0676 
+
+## N1 independent re-verification of all 30 search solutions (round10b_verify FILE)
+q5_c01234_K2_A4_s5.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c01234_K2_K2_s4.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c01234_K2_KC_s3.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c01234_K2_rand_s1.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c01234_K2_rand_s2.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c012_K3_A4_s5.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c012_K3_K2_s4.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c012_K3_KC_s3.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c012_K3_rand_s1.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c012_K3_rand_s2.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c01_K3_A4_s5.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c01_K3_K2_s4.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c01_K3_KC_s3.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c01_K3_rand_s1.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q5_c01_K3_rand_s2.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c0123456_K2_A4_s5.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c0123456_K2_K2_s4.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c0123456_K2_KC_s3.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c0123456_K2_rand_s1.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c0123456_K2_rand_s2.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c012_K3_A4_s5.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c012_K3_K2_s4.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c012_K3_KC_s3.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c012_K3_rand_s1.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c012_K3_rand_s2.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c01_K3_A4_s5.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c01_K3_K2_s4.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c01_K3_KC_s3.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c01_K3_rand_s1.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q7_c01_K3_rand_s2.col   2+2 quadrilaterals = 0 (2+2-FREE)
+q=7 constr=FILE lines R=2176 B=347 maxdeg=10 (maxdeg/q=1.429)
+  I_RB=15400  cross-copy=14749 same-copy=651 in-plane=343   I/q^5=0.9163 I/q^6=0.1309
+  quadrilaterals by pattern: RRRR=1084032 BBBB=63 3R1B=32358 1R3B=84 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+q=7 constr=FILE lines R=2107 B=705 maxdeg=9 (maxdeg/q=1.286)
+  I_RB=30296  cross-copy=29498 same-copy=798 in-plane=686   I/q^5=1.8026 I/q^6=0.2575
+  quadrilaterals by pattern: RRRR=1082730 BBBB=25676 3R1B=51984 1R3B=11753 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+q=7 constr=FILE lines R=2107 B=1073 maxdeg=11 (maxdeg/q=1.571)
+  I_RB=46137  cross-copy=44289 same-copy=1848 in-plane=1071   I/q^5=2.7451 I/q^6=0.3922
+  quadrilaterals by pattern: RRRR=977331 BBBB=224616 3R1B=141894 1R3B=67029 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)
+q=7 constr=FILE lines R=2281 B=343 maxdeg=9 (maxdeg/q=1.286)
+  I_RB=15967  cross-copy=14749 same-copy=1218 in-plane=343   I/q^5=0.9500 I/q^6=0.1357
+  quadrilaterals by pattern: RRRR=1087133 BBBB=0 3R1B=54277 1R3B=0 RRBB=0 RBRB=0
+  2+2 quadrilaterals = 0 (2+2-FREE)

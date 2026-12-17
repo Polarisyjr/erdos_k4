@@ -1,0 +1,8 @@
+GF(3) planted=False F=25 T=18 excluded=1 closed=0 trace*q^4=-840 centred_negative_pairs=72 nuclear_bound_OK mean_correction_OK exact_identities_OK
+GF(3) planted=True F=26 T=20 excluded=0 closed=8 trace*q^4=624 centred_negative_pairs=67 nuclear_bound_OK mean_correction_OK exact_identities_OK
+GF(4) planted=False F=29 T=22 excluded=2 closed=0 trace*q^4=-432 centred_negative_pairs=202 nuclear_bound_OK mean_correction_OK exact_identities_OK
+GF(4) planted=True F=30 T=24 excluded=0 closed=4 trace*q^4=1720 centred_negative_pairs=238 nuclear_bound_OK mean_correction_OK exact_identities_OK
+GF(5) planted=False F=25 T=28 excluded=1 closed=0 trace*q^4=-640 centred_negative_pairs=493 nuclear_bound_OK mean_correction_OK exact_identities_OK
+GF(5) planted=True F=26 T=30 excluded=0 closed=2 trace*q^4=2250 centred_negative_pairs=490 nuclear_bound_OK mean_correction_OK exact_identities_OK
+GF(7) planted=False F=26 T=28 excluded=1 closed=0 trace*q^4=-1512 centred_negative_pairs=1204 nuclear_bound_OK mean_correction_OK exact_identities_OK
+GF(7) planted=True F=27 T=30 excluded=0 closed=2 trace*q^4=29582 centred_negative_pairs=984 nuclear_bound_OK mean_correction_OK exact_identities_OK

@@ -1,0 +1,34 @@
+OK   delta = rt(u-v)^2/(uv(ru-tv))
+OK   delta alt form
+height gap / R = (-r*t*u + r*t*v)/(r - t)
+G is polynomial: True
+OK   [t^2]G = -u Psi(v)
+OK   G(0,t) = A u t (r-t)
+OK   G(v,0) formula
+OK   (2) R|_{t=r}
+Case I (D!=0): G/r^2 free of r after s->J: True
+OK   Case I coefficient of J
+OK   Case I const at T=u/v
+Case I (D=0): G/r^2 free of r,s after H->rJ: True
+Case II form mod 2: True
+Case II derivative identity mod 2: True
+bracket identity mod 2: True
+d/du[h Psi(u)Psi(h/u)] == hB[Psi(v)+(v/u)Psi(u)] mod 2 ?: True
+OK   small delta
+OK   wR leading order
+OK   boundary slope l
+odd 4-walk: equations at solution: [0, 0, 0, 0]
+odd 4-walk Jacobian det at solution = -A**2*n**2*(-l + s1 - s2)**4/(4*l**3*(l + s1 - s2))
+  ab: L-Mk^2 = -4*l**2*(s1 - s2)/(-l + s1 - s2)**2  unchosen L-Mk = 2*l*(s1 - s2)/(-l + s1 - s2)
+  bc: k=g/h = l/n  L-M = l - n  L-Mk^2 = -l*(l - n)/n
+char2 5-walk: eqs at sol (numerators mod 2): [True, True, True, True, True, True]
+char2 5-walk Jacobian numerator mod 2 nonzero: True  denominator mod 2 nonzero: True
+   numerator mod 2 = A**3*n**2*p**4*s1**3 + A**3*n**2*p**4*s1**2*s2 + A**3*n**2*p**4*s1*s2**2 + A**3*n**2*p**4*s2**3 + A**3*n**2*s1**3 + A**3*n**2*s1**2*s2 + A**3*n**2*s1*s2**2 + A**3*n**2*s2**3
+HD trial 0: gap/R = (-r*t*u + r*t*v)/(r - t)
+OK   HD (*) E|z=0
+OK   HD (*) E|L=0
+OK   HD P(m,0,u)=g-uh
+HD trial 1: gap/R = (-r*t*u + r*t*v)/(r - t)
+OK   HD (*) E|z=0
+OK   HD (*) E|L=0
+OK   HD P(m,0,u)=g-uh

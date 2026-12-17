@@ -1,0 +1,6 @@
+p=5 seed=0: 220 lines, density 0.352
+p=5 seed=1: 217 lines, density 0.347
+p=5 seed=2: 216 lines, density 0.346
+p=7 seed=0: 589 lines, density 0.245
+p=7 seed=1: 582 lines, density 0.242
+p=7 seed=2: 579 lines, density 0.241
