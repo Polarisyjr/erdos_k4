@@ -1,0 +1,52 @@
+[quadric ell q=5 k=random seed=0 dirs=26] lines=650 covered_points=622/625 lines/point(min/max/mean over covered)=1/12/5.23 meets/line(min/max)=25/25
+    quads=23700 crossings=8125 C-edges=47400 doubled_edges=0 deg(min/mean/max/std)=0/11.67/28/4.56 isolated=7 regular=False
+    lam_min=-7.7262 lam_max=15.2183 hoffman=0.3367 haemers=nan mu_min(normalised)=-0.7022 vol_hoffman=0.4125 |lam_min|/q=1.545 |lam_min|/(2sqrt(meandeg))=1.131 hoffman*q=1.684 meandeg/q^2=0.467  (eigsh; enum 0.0s eig 0.2s total 0.2s)
+    class n_v'(v)!=0: crossings=8125 deg(min/mean/max)=0/11.67/28 share of total degree=1.000
+[quadric ell q=5 k=random seed=1 dirs=26] lines=650 covered_points=621/625 lines/point(min/max/mean over covered)=1/14/5.23 meets/line(min/max)=25/25
+    quads=25500 crossings=8125 C-edges=51000 doubled_edges=0 deg(min/mean/max/std)=0/12.55/34/5.52 isolated=33 regular=False
+    lam_min=-8.1440 lam_max=17.3973 hoffman=0.3189 haemers=nan mu_min(normalised)=-0.7623 vol_hoffman=0.4326 |lam_min|/q=1.629 |lam_min|/(2sqrt(meandeg))=1.149 hoffman*q=1.594 meandeg/q^2=0.502  (eigsh; enum 0.0s eig 0.3s total 0.4s)
+    class n_v'(v)!=0: crossings=8125 deg(min/mean/max)=0/12.55/34 share of total degree=1.000
+[quadric ell q=5 k=random seed=2 dirs=26] lines=650 covered_points=624/625 lines/point(min/max/mean over covered)=1/14/5.21 meets/line(min/max)=25/25
+    quads=24780 crossings=8125 C-edges=49560 doubled_edges=0 deg(min/mean/max/std)=0/12.20/40/5.58 isolated=21 regular=False
+    lam_min=-8.2846 lam_max=17.8951 hoffman=0.3165 haemers=nan mu_min(normalised)=-0.7200 vol_hoffman=0.4186 |lam_min|/q=1.657 |lam_min|/(2sqrt(meandeg))=1.186 hoffman*q=1.582 meandeg/q^2=0.488  (eigsh; enum 0.0s eig 0.1s total 0.1s)
+    class n_v'(v)!=0: crossings=8125 deg(min/mean/max)=0/12.20/40 share of total degree=1.000
+[quadric ell q=5 k=zero seed=0 dirs=26] lines=650 covered_points=625/625 lines/point(min/max/mean over covered)=1/26/5.20 meets/line(min/max)=25/25
+    quads=117000 crossings=8125 C-edges=234000 doubled_edges=0 deg(min/mean/max/std)=0/57.60/60/11.76 isolated=325 regular=False
+    lam_min=-12.0000 lam_max=60.0000 hoffman=0.1667 haemers=nan mu_min(normalised)=-0.2000 vol_hoffman=0.1667 |lam_min|/q=2.400 |lam_min|/(2sqrt(meandeg))=0.791 hoffman*q=0.833 meandeg/q^2=2.304  (eigsh; enum 0.0s eig 0.1s total 0.1s)
+    class n_v'(v)!=0: crossings=8125 deg(min/mean/max)=0/57.60/60 share of total degree=1.000
+[quadric ell q=5 k=01 seed=0 dirs=26] lines=650 covered_points=621/625 lines/point(min/max/mean over covered)=1/16/5.23 meets/line(min/max)=25/25
+    quads=27960 crossings=8125 C-edges=55920 doubled_edges=0 deg(min/mean/max/std)=0/13.76/38/7.73 isolated=39 regular=False
+    lam_min=-8.8045 lam_max=22.5866 hoffman=0.2805 haemers=nan mu_min(normalised)=-0.7968 vol_hoffman=0.4435 |lam_min|/q=1.761 |lam_min|/(2sqrt(meandeg))=1.187 hoffman*q=1.402 meandeg/q^2=0.551  (eigsh; enum 0.0s eig 0.2s total 0.2s)
+    class n_v'(v)!=0: crossings=8125 deg(min/mean/max)=0/13.76/38 share of total degree=1.000
+[quadric ell q=5 k=01 seed=1 dirs=26] lines=650 covered_points=624/625 lines/point(min/max/mean over covered)=1/15/5.21 meets/line(min/max)=25/25
+    quads=24840 crossings=8125 C-edges=49680 doubled_edges=0 deg(min/mean/max/std)=0/12.23/36/6.63 isolated=57 regular=False
+    lam_min=-8.4753 lam_max=19.8166 hoffman=0.2996 haemers=nan mu_min(normalised)=-0.8319 vol_hoffman=0.4541 |lam_min|/q=1.695 |lam_min|/(2sqrt(meandeg))=1.212 hoffman*q=1.498 meandeg/q^2=0.489  (eigsh; enum 0.0s eig 0.1s total 0.1s)
+    class n_v'(v)!=0: crossings=8125 deg(min/mean/max)=0/12.23/36 share of total degree=1.000
+[quadric ell q=5 k=01 seed=2 dirs=26] lines=650 covered_points=619/625 lines/point(min/max/mean over covered)=1/15/5.25 meets/line(min/max)=25/25
+    quads=25620 crossings=8125 C-edges=51240 doubled_edges=0 deg(min/mean/max/std)=0/12.61/36/6.39 isolated=10 regular=False
+    lam_min=-8.4159 lam_max=19.8033 hoffman=0.2982 haemers=nan mu_min(normalised)=-0.7504 vol_hoffman=0.4287 |lam_min|/q=1.683 |lam_min|/(2sqrt(meandeg))=1.185 hoffman*q=1.491 meandeg/q^2=0.505  (eigsh; enum 0.0s eig 0.1s total 0.1s)
+    class n_v'(v)!=0: crossings=8125 deg(min/mean/max)=0/12.61/36 share of total degree=1.000
+[quadric ell q=7 k=random seed=0 dirs=50] lines=2450 covered_points=2401/2401 lines/point(min/max/mean over covered)=1/15/7.14 meets/line(min/max)=49/49
+    quads=425124 crossings=60025 C-edges=850248 doubled_edges=0 deg(min/mean/max/std)=4/28.33/58/6.79 isolated=0 regular=False
+    lam_min=-11.1826 lam_max=30.5122 hoffman=0.2682 haemers=0.9552 mu_min(normalised)=-0.4059 vol_hoffman=0.2887 |lam_min|/q=1.598 |lam_min|/(2sqrt(meandeg))=1.050 hoffman*q=1.877 meandeg/q^2=0.578  (eigsh; enum 0.1s eig 6.3s total 6.4s)
+    class n_v'(v)!=0: crossings=60025 deg(min/mean/max)=4/28.33/58 share of total degree=1.000
+[quadric ell q=7 k=random seed=1 dirs=50] lines=2450 covered_points=2401/2401 lines/point(min/max/mean over covered)=1/18/7.14 meets/line(min/max)=49/49
+    quads=445032 crossings=60025 C-edges=890064 doubled_edges=0 deg(min/mean/max/std)=6/29.66/62/7.85 isolated=0 regular=False
+    lam_min=-11.6536 lam_max=32.6889 hoffman=0.2628 haemers=0.9137 mu_min(normalised)=-0.4130 vol_hoffman=0.2923 |lam_min|/q=1.665 |lam_min|/(2sqrt(meandeg))=1.070 hoffman*q=1.840 meandeg/q^2=0.605  (eigsh; enum 0.1s eig 6.5s total 6.6s)
+    class n_v'(v)!=0: crossings=60025 deg(min/mean/max)=6/29.66/62 share of total degree=1.000
+[quadric ell q=7 k=random seed=2 dirs=50] lines=2450 covered_points=2400/2401 lines/point(min/max/mean over covered)=1/18/7.15 meets/line(min/max)=49/49
+    quads=453978 crossings=60025 C-edges=907956 doubled_edges=0 deg(min/mean/max/std)=4/30.25/68/8.55 isolated=0 regular=False
+    lam_min=-12.2411 lam_max=34.3911 hoffman=0.2625 haemers=0.9634 mu_min(normalised)=-0.3950 vol_hoffman=0.2831 |lam_min|/q=1.749 |lam_min|/(2sqrt(meandeg))=1.113 hoffman*q=1.838 meandeg/q^2=0.617  (eigsh; enum 0.1s eig 5.0s total 5.1s)
+    class n_v'(v)!=0: crossings=60025 deg(min/mean/max)=4/30.25/68 share of total degree=1.000
+[quadric ell q=7 k=zero seed=0 dirs=50] lines=2450 covered_points=2401/2401 lines/point(min/max/mean over covered)=1/50/7.14 meets/line(min/max)=49/49
+    quads=3087000 crossings=60025 C-edges=6174000 doubled_edges=0 deg(min/mean/max/std)=0/205.71/210/29.69 isolated=1225 regular=False
+    lam_min=-30.0000 lam_max=210.0000 hoffman=0.1250 haemers=nan mu_min(normalised)=-0.1429 vol_hoffman=0.1250 |lam_min|/q=4.286 |lam_min|/(2sqrt(meandeg))=1.046 hoffman*q=0.875 meandeg/q^2=4.198  (eigsh; enum 0.1s eig 2.0s total 2.4s)
+    class n_v'(v)!=0: crossings=60025 deg(min/mean/max)=0/205.71/210 share of total degree=1.000
+[quadric ell q=7 k=01 seed=0 dirs=50] lines=2450 covered_points=2396/2401 lines/point(min/max/mean over covered)=1/26/7.16 meets/line(min/max)=49/49
+    quads=548100 crossings=60025 C-edges=1096200 doubled_edges=0 deg(min/mean/max/std)=2/36.52/94/19.74 isolated=0 regular=False
+    lam_min=-15.4732 lam_max=58.1661 hoffman=0.2101 haemers=0.9956 mu_min(normalised)=-0.6084 vol_hoffman=0.3783 |lam_min|/q=2.210 |lam_min|/(2sqrt(meandeg))=1.280 hoffman*q=1.471 meandeg/q^2=0.745  (eigsh; enum 0.1s eig 8.3s total 8.5s)
+    class n_v'(v)!=0: crossings=60025 deg(min/mean/max)=2/36.52/94 share of total degree=1.000
+[quadric ell q=7 k=01 seed=1 dirs=50] lines=2450 covered_points=2400/2401 lines/point(min/max/mean over covered)=1/28/7.15 meets/line(min/max)=49/49
+    quads=579348 crossings=60025 C-edges=1158696 doubled_edges=0 deg(min/mean/max/std)=0/38.61/96/23.26 isolated=49 regular=False
+    lam_min=-16.3074 lam_max=64.4208 hoffman=0.2020 haemers=nan mu_min(normalised)=-0.6199 vol_hoffman=0.3827 |lam_min|/q=2.330 |lam_min|/(2sqrt(meandeg))=1.312 hoffman*q=1.414 meandeg/q^2=0.788  (eigsh; enum 0.1s eig 6.5s total 6.7s)
+    class n_v'(v)!=0: crossings=60025 deg(min/mean/max)=0/38.61/96 share of total degree=1.000

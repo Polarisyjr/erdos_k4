@@ -18,16 +18,28 @@ def opt(name, default):
     return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
 
 
+def pair_label(cls, D, N, q):
+    """label of a crossing {l, l'}: 0 if n_{v'}(v) = 0 ("tangent pair": the two classes are not in
+    bijection, the lines lie in H_v ∩ H_v'), 1 if n_{v'}(v) != 0 ("transversal pair")."""
+    def f(ci, cj):
+        return ((D[cls[ci]] * N[cls[cj]]).sum(1) % q != 0).astype(np.int64)
+    return f
+
+
+LABELS = ['n_v\'(v)=0', 'n_v\'(v)!=0']
+
+
 def row(r, tag):
     q = r['q']
     sd = 2 * np.sqrt(r['deg_mean']) if r['deg_mean'] > 0 else float('nan')
     return (f"{tag:34s} {r['lines']:6d} {r['lpp_min']:3d}/{r['lpp_max']:<4d} {r['quads']:10d} {r['crossings']:8d} "
             f"{r['deg_min']:5d}/{r['deg_mean']:8.2f}/{r['deg_max']:<5d} {r['isolated']:6d} {r['lam_min']:9.3f} {r['lam_max']:9.3f} "
-            f"{r['hoffman']:7.4f} {r['hoffman']*q:6.3f} {-r['lam_min']/q:6.3f} {-r['lam_min']/sd:6.3f} {r['deg_mean']/q/q:6.3f}")
+            f"{r['hoffman']:7.4f} {r['hoffman']*q:6.3f} {-r['lam_min']/q:6.3f} {-r['lam_min']/sd:6.3f} {r['deg_mean']/q/q:6.3f} "
+            f"{r['mu_min']:7.4f} {r['vol_hoffman']:7.4f}")
 
 
 HEAD = (f"{'host':34s} {'lines':>6s} {'l/pt':>8s} {'quads':>10s} {'cross':>8s} {'deg min/mean/max':>20s} {'isol':>6s} "
-        f"{'lam_min':>9s} {'lam_max':>9s} {'hoffman':>7s} {'hof*q':>6s} {'|lm|/q':>6s} {'|lm|/2sD':>6s} {'D/q^2':>6s}")
+        f"{'lam_min':>9s} {'lam_max':>9s} {'hoffman':>7s} {'hof*q':>6s} {'|lm|/q':>6s} {'|lm|/2sD':>6s} {'D/q^2':>6s} {'mu_min':>7s} {'volHof':>7s}")
 
 mode = sys.argv[1]
 rows = []
@@ -57,7 +69,7 @@ elif mode == 'quadric':
                 lines, cls, _ = hyperplane_host(q, D, N, ks)
                 assert len(lines) == len(D) * q * q
                 tag = f'quadric {kind} q={q} k={k_of} seed={seed}'
-                r = analyze_host(lines, name=tag + f' dirs={len(D)}', q=q)
+                r = analyze_host(lines, name=tag + f' dirs={len(D)}', q=q, crossing_label=pair_label(cls, D, N, q), label_names=LABELS)
                 rows.append(row(r, tag))
 elif mode == 'typeA':
     qs = [int(s) for s in sys.argv[2].split(',')]
@@ -74,10 +86,10 @@ elif mode == 'typeA':
                     lines, cls, _ = hyperplane_host(q, D, N, ks, drop_origin_lines=drop)
                     assert len(lines) == q ** 4 - (q * q if drop else 0)
                     tag = f'typeA q={q} D={kind} s={seed} {"drop0" if drop else "keep0"}'
-                    r = analyze_host(lines, name=tag, q=q)
+                    r = analyze_host(lines, name=tag, q=q, crossing_label=pair_label(cls, D, N, q), label_names=LABELS)
                     rows.append(row(r, tag))
 if rows:
-    print('\nSUMMARY TABLE  (l/pt = lines per covered point min/max; D = mean degree of C; |lm|/2sD = |lam_min|/(2 sqrt(D)))')
+    print('\nSUMMARY TABLE  (l/pt = lines per covered point min/max; D = mean degree of C; |lm|/2sD = |lam_min|/(2 sqrt(D));\n   hoffman = -lam_min/(lam_max-lam_min); mu_min = min eigenvalue of D^-1/2 A D^-1/2; volHof = -mu_min/(1-mu_min))')
     print(HEAD)
     for s in rows:
         print(s)

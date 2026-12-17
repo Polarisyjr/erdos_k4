@@ -18,6 +18,6 @@ SELFCHECK [typeA zero q=5 origin_lines=kept] lines=625 crossings=7500 quads C-co
 SELFCHECK [typeA zero q=5 origin_lines=dropped] lines=600 crossings=6800 quads C-core=91400 reference=91400 adjacency entries=352400 identical=True: PASS
 ALL SELFCHECKS PASSED
 
-real	0m26.042s
-user	0m28.688s
-sys	0m0.651s
+real	0m28.551s
+user	0m32.278s
+sys	0m0.730s

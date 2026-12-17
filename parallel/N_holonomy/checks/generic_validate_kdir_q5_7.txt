@@ -1,9 +1,9 @@
 q=5 alpha=random: FOURIER types=250 crossings=6250 quads=13050 mean deg=8.3520 lam_min=-5.770319 at xi=(0, 4)  lam_max=9.439011 at xi=(0, 0)
 [kdir q=5 alpha=random] lines=625 covered_points=625/625 lines/point(min/max/mean over covered)=5/5/5.00 meets/line(min/max)=20/20
     quads=13050 crossings=6250 C-edges=26100 doubled_edges=0 deg(min/mean/max/std)=2/8.35/14/2.43 isolated=0 regular=False
-    lam_min=-5.7703 lam_max=9.4390 hoffman=0.3794 haemers=0.9316 |lam_min|/q=1.154 |lam_min|/(2sqrt(meandeg))=0.998 hoffman*q=1.897 meandeg/q^2=0.334  (dense; enum 0.0s eig 3.9s)
-    reference took 4s
-    generic lam_min=-5.770319 fourier lam_min=-5.770319 diff=1.15e-14; generic lam_max=9.439011 fourier lam_max=9.439011 diff=2.84e-14
+    lam_min=-5.7703 lam_max=9.4390 hoffman=0.3794 haemers=0.9316 mu_min(normalised)=-0.6781 vol_hoffman=0.4041 |lam_min|/q=1.154 |lam_min|/(2sqrt(meandeg))=0.998 hoffman*q=1.897 meandeg/q^2=0.334  (dense; enum 0.0s eig 10.9s total 10.9s)
+    reference took 7s
+    generic lam_min=-5.770319 fourier lam_min=-5.770319 diff=8.88e-16; generic lam_max=9.439011 fourier lam_max=9.439011 diff=3.38e-14
     CHECK lines=q^4: PASS
     CHECK crossings: PASS
     CHECK quads: PASS
@@ -18,46 +18,4 @@ q=5 alpha=random: FOURIER types=250 crossings=6250 quads=13050 mean deg=8.3520 l
 q=5 alpha=a^2: FOURIER types=250 crossings=6250 quads=12500 mean deg=8.0000 lam_min=-6.472136 at xi=(0, 0)  lam_max=8.000000 at xi=(0, 0)
 [kdir q=5 alpha=a^2] lines=625 covered_points=625/625 lines/point(min/max/mean over covered)=5/5/5.00 meets/line(min/max)=20/20
     quads=12500 crossings=6250 C-edges=25000 doubled_edges=0 deg(min/mean/max/std)=8/8.00/8/0.00 isolated=0 regular=True
-    lam_min=-6.4721 lam_max=8.0000 hoffman=0.4472 haemers=0.4472 |lam_min|/q=1.294 |lam_min|/(2sqrt(meandeg))=1.144 hoffman*q=2.236 meandeg/q^2=0.320  (dense; enum 0.0s eig 3.7s)
-    reference took 4s
-    generic lam_min=-6.472136 fourier lam_min=-6.472136 diff=7.11e-15; generic lam_max=8.000000 fourier lam_max=8.000000 diff=1.78e-14
-    CHECK lines=q^4: PASS
-    CHECK crossings: PASS
-    CHECK quads: PASS
-    CHECK mean degree: PASS
-    CHECK lam_min: PASS
-    CHECK lam_max: PASS
-    CHECK full spectrum (all 6250 eigenvalues): PASS
-    CHECK hyperplane_host builder gives same line set: PASS
-    CHECK pure-Python reference: quads: PASS
-    CHECK pure-Python reference: crossings: PASS
-    CHECK pure-Python reference: full spectrum: PASS
-q=7 alpha=random: FOURIER types=1029 crossings=50421 quads=280329 mean deg=22.2391 lam_min=-9.767938 at xi=(0, 2)  lam_max=23.330509 at xi=(0, 0)
-[kdir q=7 alpha=random] lines=2401 covered_points=2401/2401 lines/point(min/max/mean over covered)=7/7/7.00 meets/line(min/max)=42/42
-    quads=280329 crossings=50421 C-edges=560658 doubled_edges=0 deg(min/mean/max/std)=7/22.24/39/4.30 isolated=0 regular=False
-    lam_min=-9.7679 lam_max=23.3305 hoffman=0.2951 haemers=0.8230 |lam_min|/q=1.395 |lam_min|/(2sqrt(meandeg))=1.036 hoffman*q=2.066 meandeg/q^2=0.454  (eigsh; enum 0.0s eig 0.3s)
-    generic lam_min=-9.767938 fourier lam_min=-9.767938 diff=1.42e-14; generic lam_max=23.330509 fourier lam_max=23.330509 diff=1.07e-14
-    CHECK lines=q^4: PASS
-    CHECK crossings: PASS
-    CHECK quads: PASS
-    CHECK mean degree: PASS
-    CHECK lam_min: PASS
-    CHECK lam_max: PASS
-    CHECK hyperplane_host builder gives same line set: PASS
-q=7 alpha=a^2: FOURIER types=1029 crossings=50421 quads=302526 mean deg=24.0000 lam_min=-13.481878 at xi=(0, 0)  lam_max=24.000000 at xi=(0, 0)
-[kdir q=7 alpha=a^2] lines=2401 covered_points=2401/2401 lines/point(min/max/mean over covered)=7/7/7.00 meets/line(min/max)=42/42
-    quads=302526 crossings=50421 C-edges=605052 doubled_edges=0 deg(min/mean/max/std)=24/24.00/24/0.00 isolated=0 regular=True
-    lam_min=-13.4819 lam_max=24.0000 hoffman=0.3597 haemers=0.3597 |lam_min|/q=1.926 |lam_min|/(2sqrt(meandeg))=1.376 hoffman*q=2.518 meandeg/q^2=0.490  (eigsh; enum 0.0s eig 0.2s)
-    generic lam_min=-13.481878 fourier lam_min=-13.481878 diff=2.84e-14; generic lam_max=24.000000 fourier lam_max=24.000000 diff=4.26e-14
-    CHECK lines=q^4: PASS
-    CHECK crossings: PASS
-    CHECK quads: PASS
-    CHECK mean degree: PASS
-    CHECK lam_min: PASS
-    CHECK lam_max: PASS
-    CHECK hyperplane_host builder gives same line set: PASS
-ALL CHECKS PASSED
-
-real	0m32.214s
-user	6m39.514s
-sys	0m1.931s
+    lam_min=-6.4721 lam_max=8.0000 hoffman=0.4472 haemers=0.4472 mu_min(normalised)=-0.8090 vol_hoffman=0.4472 |lam_min|/q=1.294 |lam_min|/(2sqrt(meandeg))=1.144 hoffman*q=2.236 meandeg/q^2=0.320  (dense; enum 0.0s eig 10.9s total 10.9s)

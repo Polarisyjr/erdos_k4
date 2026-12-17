@@ -14,8 +14,10 @@ is the same normalisation as kdir_collision_spectrum.py (weight 1 per quadrilate
 analyze_host returns: #lines, lines per point (min/max), #true quadrilaterals, #crossings, degree
 statistics of C, lam_min, lam_max and the Hoffman ratio -lam_min/(lam_max-lam_min).
 NOTE: the ratio -lam_min/(lam_max-lam_min) is a proven bound on the independence ratio only when
-C is regular (lam_max = degree); the tool reports whether C is regular, and also Haemers' bound
--lam_min*lam_max/(dmin^2 - lam_min*lam_max), valid for any graph with minimum degree dmin > 0.
+C is regular (lam_max = degree); the tool reports whether C is regular, and also
+  haemers     = -lam_min*lam_max/(dmin^2 - lam_min*lam_max)  (bound on |S|/|V| for any graph, dmin>0),
+  mu_min      = smallest eigenvalue of D^-1/2 A D^-1/2,
+  vol_hoffman = -mu_min/(1-mu_min)  (bound on vol(S)/vol(C) = degree-weighted density, any graph).
 
 Core enumeration is in quadcore.c (libquadcore.so); `reference_analyze` is an independent slow
 pure-Python implementation (dict based, same style as kdir_bruteforce_check.py) for self-checks.
@@ -131,15 +133,18 @@ def collision_graph(lines):
 
 # ----------------------------------------------------------------------------- spectrum
 def extreme_eigs(indptr, indices, nv, dense_max=6000, tol=1e-7, full=False):
-    """(lam_min, lam_max, method, full_spectrum_or_None) of the multiplicity adjacency matrix."""
+    """(lam_min, lam_max, mu_min, method, full_spectrum_or_None) of the multiplicity adjacency matrix A.
+    mu_min = smallest eigenvalue of D^-1/2 A D^-1/2 (D = weighted degrees; isolated vertices dropped)."""
     if nv == 0 or len(indices) == 0:
-        return 0.0, 0.0, 'empty', (np.zeros(nv) if full else None)
+        return 0.0, 0.0, 0.0, 'empty', (np.zeros(nv) if full else None)
+    deg = np.diff(indptr).astype(np.float64)
+    isd = np.where(deg > 0, 1.0 / np.sqrt(np.maximum(deg, 1.0)), 0.0)
     if nv <= dense_max or full:
         A = sp.csr_matrix((np.ones(len(indices)), indices, indptr), shape=(nv, nv)).toarray()
         assert (A == A.T).all()
         w = np.linalg.eigvalsh(A)
-        return float(w[0]), float(w[-1]), 'dense', w
-    x64 = np.zeros(nv); y64 = np.zeros(nv)
+        mu = np.linalg.eigvalsh(A * isd[:, None] * isd[None, :])
+        return float(w[0]), float(w[-1]), float(mu[0]), 'dense', w
 
     def mv(x):
         x = np.ascontiguousarray(x, dtype=np.float64).reshape(nv)
@@ -147,20 +152,44 @@ def extreme_eigs(indptr, indices, nv, dense_max=6000, tol=1e-7, full=False):
         _lib.pattern_matvec(nv, indptr, indices, x, y)
         return y
     op = LinearOperator((nv, nv), matvec=mv, dtype=np.float64)
+    opn = LinearOperator((nv, nv), matvec=lambda x: isd * mv(isd * np.asarray(x).reshape(nv)), dtype=np.float64)
     rng = np.random.default_rng(12345)
     lo = eigsh(op, k=2, which='SA', ncv=48, tol=tol, v0=rng.standard_normal(nv), return_eigenvectors=False)
     hi = eigsh(op, k=2, which='LA', ncv=48, tol=tol, v0=rng.standard_normal(nv), return_eigenvectors=False)
-    return float(lo.min()), float(hi.max()), 'eigsh', None
+    mu = eigsh(opn, k=2, which='SA', ncv=48, tol=tol, v0=rng.standard_normal(nv), return_eigenvectors=False)
+    return float(lo.min()), float(hi.max()), float(mu.min()), 'eigsh', None
 
 
-def analyze_host(lines, name='', q=None, npoints=None, dense_max=6000, full=False, verbose=True):
-    """Main entry.  `npoints` (or q, then npoints=q^4) is used only to report uncovered points."""
+def induced_extremes(indptr, indices, nv, mask, dense_max=6000, tol=1e-7):
+    """lam_min, lam_max, mean degree of the subgraph of C induced on the crossings with mask True."""
+    A = sp.csr_matrix((np.ones(len(indices), dtype=np.float64), indices, indptr), shape=(nv, nv))
+    idx = np.flatnonzero(mask)
+    S = A[idx][:, idx].tocsr()
+    S.sum_duplicates()
+    m = S.shape[0]
+    d = np.asarray(S.sum(1)).ravel()
+    if m == 0 or S.nnz == 0:
+        return 0.0, 0.0, 0.0, 0.0, 0.0
+    if m <= dense_max:
+        w = np.linalg.eigvalsh(S.toarray())
+        return float(w[0]), float(w[-1]), float(d.mean()), float(d.min()), float(d.max())
+    rng = np.random.default_rng(999)
+    lo = eigsh(S, k=2, which='SA', ncv=48, tol=tol, v0=rng.standard_normal(m), return_eigenvectors=False)
+    hi = eigsh(S, k=2, which='LA', ncv=48, tol=tol, v0=rng.standard_normal(m), return_eigenvectors=False)
+    return float(lo.min()), float(hi.max()), float(d.mean()), float(d.min()), float(d.max())
+
+
+def analyze_host(lines, name='', q=None, npoints=None, dense_max=6000, full=False, verbose=True,
+                 crossing_label=None, label_names=None, induced_max_nnz=400_000_000):
+    """Main entry.  `npoints` (or q, then npoints=q^4) is used only to report uncovered points.
+    crossing_label(ci, cj) -> integer label per crossing (optional): per-label degree statistics and
+    the extreme eigenvalues of the subgraph of C induced on each label class."""
     t0 = time.time()
     g = collision_graph(lines)
     t1 = time.time()
     nc = len(g['ci'])
     deg = g['deg']
-    lam_min, lam_max, method, spec = extreme_eigs(g['indptr'], g['indices'], nc, dense_max=dense_max, full=full)
+    lam_min, lam_max, mu_min, method, spec = extreme_eigs(g['indptr'], g['indices'], nc, dense_max=dense_max, full=full)
     t2 = time.time()
     nnz = len(g['indices'])
     multi = None
@@ -181,12 +210,24 @@ def analyze_host(lines, name='', q=None, npoints=None, dense_max=6000, full=Fals
         deg_min=int(deg.min()) if nc else 0, deg_max=int(deg.max()) if nc else 0,
         deg_mean=float(deg.mean()) if nc else 0.0, deg_std=float(deg.std()) if nc else 0.0,
         isolated=int((deg == 0).sum()), regular=bool(nc and deg.min() == deg.max()),
-        lam_min=lam_min, lam_max=lam_max, method=method, spectrum=spec,
-        t_enum=t1 - t0, t_eig=t2 - t1,
+        lam_min=lam_min, lam_max=lam_max, mu_min=mu_min, method=method, spectrum=spec,
+        t_enum=t1 - t0, t_eig=t2 - t1, classes=[],
     )
     res['hoffman'] = -lam_min / (lam_max - lam_min) if lam_max > lam_min else float('nan')
+    res['vol_hoffman'] = -mu_min / (1 - mu_min)
     dmin = res['deg_min']
     res['haemers'] = (-lam_min * lam_max / (dmin * dmin - lam_min * lam_max)) if dmin > 0 else float('nan')
+    if crossing_label is not None and nc:
+        lab = np.asarray(crossing_label(g['ci'], g['cj']))
+        for L in np.unique(lab):
+            m = lab == L
+            c = dict(label=(label_names[L] if label_names else str(L)), count=int(m.sum()),
+                     deg_min=int(deg[m].min()), deg_mean=float(deg[m].mean()), deg_max=int(deg[m].max()),
+                     vol_share=float(deg[m].sum() / max(deg.sum(), 1)))
+            if nnz <= induced_max_nnz and len(np.unique(lab)) > 1:
+                c['ind'] = induced_extremes(g['indptr'], g['indices'], nc, m, dense_max=dense_max)
+            res['classes'].append(c)
+    res['t_total'] = time.time() - t0
     if verbose:
         print(format_result(res), flush=True)
     return res
@@ -201,12 +242,20 @@ def format_result(r):
          f"deg(min/mean/max/std)={r['deg_min']}/{r['deg_mean']:.2f}/{r['deg_max']}/{r['deg_std']:.2f} "
          f"isolated={r['isolated']} regular={r['regular']}\n"
          f"    lam_min={r['lam_min']:.4f} lam_max={r['lam_max']:.4f} hoffman={r['hoffman']:.4f} "
-         f"haemers={r['haemers']:.4f}")
+         f"haemers={r['haemers']:.4f} mu_min(normalised)={r['mu_min']:.4f} vol_hoffman={r['vol_hoffman']:.4f}")
     if q:
         sd = 2 * np.sqrt(r['deg_mean']) if r['deg_mean'] > 0 else float('nan')
         s += (f" |lam_min|/q={-r['lam_min']/q:.3f} |lam_min|/(2sqrt(meandeg))={-r['lam_min']/sd:.3f} "
               f"hoffman*q={r['hoffman']*q:.3f} meandeg/q^2={r['deg_mean']/q/q:.3f}")
-    s += f"  ({r['method']}; enum {r['t_enum']:.1f}s eig {r['t_eig']:.1f}s)"
+    s += f"  ({r['method']}; enum {r['t_enum']:.1f}s eig {r['t_eig']:.1f}s total {r.get('t_total', 0):.1f}s)"
+    for c in r['classes']:
+        s += (f"\n    class {c['label']}: crossings={c['count']} deg(min/mean/max)={c['deg_min']}/{c['deg_mean']:.2f}/{c['deg_max']} "
+              f"share of total degree={c['vol_share']:.3f}")
+        if 'ind' in c:
+            lo, hi, dm, dmin, dmax = c['ind']
+            sd = 2 * np.sqrt(dm) if dm > 0 else float('nan')
+            s += (f"; induced subgraph: deg(min/mean/max)={dmin:.0f}/{dm:.2f}/{dmax:.0f} lam_min={lo:.4f} lam_max={hi:.4f} "
+                  f"hoffman={(-lo/(hi-lo) if hi > lo else float('nan')):.4f} |lam_min|/(2sqrt(meandeg))={-lo/sd:.3f}")
     return s
 
 
